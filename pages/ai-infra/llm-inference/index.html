@@ -15,9 +15,9 @@
 <div class="app-shell">
 <aside class="app-sidebar"><div class="side-head"><div><div class="side-kicker">Study Map</div><div class="side-title">学习主题</div></div><button class="side-collapse" type="button" aria-pressed="false" title="折叠学习主题">‹</button></div><div class="side-section"><div class="side-section-title" title="计算机与系统基础">系统基础</div><a class="side-link" href="../../../pages/cs-basics/index.html" data-initial="计算" title="计算机与系统基础"><span>计算机与系统基础</span><small>cs-basics · overview</small></a><a class="side-link" href="../../../pages/cs-basics/math-interview/index.html" data-initial="概率" title="概率与数学面试题"><span>概率与数学面试题</span><small>probability · math</small></a><a class="side-link" href="../../../pages/cs-basics/os/index.html" data-initial="操作" title="操作系统基础"><span>操作系统基础</span><small>os · linux</small></a><a class="side-link" href="../../../pages/cs-basics/computer-architecture/index.html" data-initial="计算" title="计算机组成原理"><span>计算机组成原理</span><small>computer-architecture · cpu</small></a><a class="side-link" href="../../../pages/cs-basics/networking/index.html" data-initial="计算" title="计算机网络基础"><span>计算机网络基础</span><small>networking · tcp</small></a><a class="side-link" href="../../../pages/cs-basics/programming-systems/index.html" data-initial="编程" title="编程语言与工程基础 (C/C++)"><span>编程语言与工程基础 (C/C++)</span><small>cpp · binary</small></a><a class="side-link" href="../../../pages/cs-basics/golang/index.html" data-initial="Go" title="Go 语言基础与工程"><span>Go 语言基础与工程</span><small>golang · gmp</small></a><a class="side-link" href="../../../pages/cs-basics/linux-container/index.html" data-initial="Li" title="Linux 与容器基础"><span>Linux 与容器基础</span><small>linux · container</small></a><a class="side-link" href="../../../pages/cs-basics/linux-kernel-ai/index.html" data-initial="Li" title="Linux 内核与大模型系统"><span>Linux 内核与大模型系统</span><small>linux · kernel</small></a><a class="side-link" href="../../../pages/cs-basics/distributed-ai/index.html" data-initial="分布" title="分布式与 AI Infra 基础"><span>分布式与 AI Infra 基础</span><small>distributed · gpu</small></a></div><div class="side-section"><div class="side-section-title" title="AI Infra 核心系统">核心系统</div><a class="side-link" href="../../../pages/ai-infra/gpu/index.html" data-initial="GP" title="GPU 硬件与资源共享"><span>GPU 硬件与资源共享</span><small>gpu · hardware</small></a><a class="side-link" href="../../../pages/ai-infra/transformer/index.html" data-initial="Tr" title="Transformer 与大模型基础"><span>Transformer 与大模型基础</span><small>transformer · attention</small></a></div><div class="side-section"><div class="side-section-title" title="调度与集群">调度集群</div><a class="side-link" href="../../../pages/ai-infra/kubernetes/index.html" data-initial="Ku" title="Kubernetes 核心"><span>Kubernetes 核心</span><small>k8s · scheduler</small></a><a class="side-link" href="../../../pages/ai-infra/scheduling/index.html" data-initial="任务" title="任务调度理论"><span>任务调度理论</span><small>scheduling · theory</small></a><a class="side-link" href="../../../pages/ai-infra/cluster-management/index.html" data-initial="GP" title="GPU 集群管理"><span>GPU 集群管理</span><small>cluster · volcano</small></a></div><div class="side-section"><div class="side-section-title" title="推理 / 训练 / 性能">推理训练</div><a class="side-link active" href="../../../pages/ai-infra/llm-inference/index.html" data-initial="LL" title="LLM 推理系统"><span>LLM 推理系统</span><small>llm · inference</small></a><a class="side-link" href="../../../pages/ai-infra/distributed-training/index.html" data-initial="分布" title="分布式训练"><span>分布式训练</span><small>training · parallelism</small></a><a class="side-link" href="../../../pages/ai-infra/performance-prediction/index.html" data-initial="性能" title="性能预测与建模"><span>性能预测与建模</span><small>prediction · ml-for-systems</small></a></div><div class="side-section"><div class="side-section-title" title="论文项目与 Agent">项目表达</div><a class="side-link" href="../../../pages/ai-infra/papers/index.html" data-initial="论文" title="论文工作"><span>论文工作</span><small>papers · maestro</small></a><a class="side-link" href="../../../pages/ai-infra/agent/index.html" data-initial="AI" title="AI Agent"><span>AI Agent</span><small>agent · llm</small></a></div></aside><div class="side-resizer" role="separator" aria-orientation="vertical" aria-label="拖动调整学习主题宽度" title="拖动调整学习主题宽度"></div>
   <main class="wrap">
-  <section class="topic-hero" aria-label="主题概览"><div class="hero-copy"><h1>LLM 推理系统</h1><p class="sub">推理总览 · 请求生命周期 · Prefill/Decode · KV Cache · 量化 · 投机解码 · 多 LoRA · 性能优化 · 引擎选型 · 部署运维</p></div></section>
+  <section class="topic-hero" aria-label="主题概览"><div class="hero-copy"><h1>LLM 推理系统</h1><p class="sub">硬件与算子 · Prefill 与 Decode · KV Cache · vLLM V1 · SGLang · 推理性能诊断 · 量化与投机解码 · 分布式服务</p></div></section>
 
-<section class="tabs-shell" data-tabs data-tabs-id="llm-inference-tabs"><div class="tabs-toolbar"><button class="module-toggle" type="button" aria-pressed="false">折叠模块</button><div class="module-current"><span>当前模块</span><strong></strong></div><div class="module-progress"><span class="module-progress-label">学习进度</span><span class="module-progress-bar"><span class="module-progress-fill" style="width:0%"></span></span><span class="module-progress-text">0 / 6</span></div><div class="module-actions"><button type="button" class="module-action" data-action="export" title="导出本页学习进度为 JSON">导出</button><button type="button" class="module-action" data-action="import" title="从 JSON 文件导入学习进度">导入</button><button type="button" class="module-action module-action-danger" data-action="reset" title="清空本页学习进度">重置</button><input type="file" class="module-import-input" accept="application/json,.json" hidden></div></div><div class="tabs-nav"><div class="module-resizer" role="separator" aria-orientation="vertical" aria-label="拖动调整模块导航宽度" title="拖动调整宽度"></div><button class="module-collapse" type="button" aria-pressed="false" title="折叠模块导航">‹</button><div class="tabs-nav-head"><div><div class="tabs-kicker">Module Switcher</div><div class="tabs-title">LLM 推理系统化模块</div></div><input class="tabs-filter" type="search" placeholder="搜索模块..." aria-label="搜索内容模块"></div><div class="tabs-list" role="tablist" aria-label="LLM 推理系统化模块"><div class="tab-group tab-group-flat"><button class="tab-button active" type="button" role="tab" id="llm-inference-tabs-tab-1" data-initial="01" data-mid="llm-inference-tabs::00-e2e-pipeline-md" data-search="端到端链路 Prompt 进模型后内部发生了什么：6 阶段完整流程、Tokenization、Continuous Batching、请求生命周期 全景：6 阶段端到端推理 请求封装 → Tokenization(BPE) → 调度(Continuous Batching) → Prefill → Decode → 流式返回 请求生命周期与调度 从 API 接入到 KV Cache 回收：scheduler 职责、PagedAttention、常见问题定位" title="端到端链路" aria-controls="llm-inference-tabs-panel-1" aria-selected="true"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">端到端链路</span><span class="tab-desc">Prompt 进模型后内部发生了什么：6 阶段完整流程、Tokenization、Continuous Batching、请求生命周期</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-2" data-initial="02" data-mid="llm-inference-tabs::03-prefill-md" data-search="Prefill 与 Decode Prefill 阶段 · Decode 阶段 Prefill 阶段 计算密集、TTFT、首 token 延迟 Decode 阶段 逐 token 生成、memory-bound、TPOT" title="Prefill 与 Decode" aria-controls="llm-inference-tabs-panel-2" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">Prefill 与 Decode</span><span class="tab-desc">Prefill 阶段 · Decode 阶段</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-3" data-initial="03" data-mid="llm-inference-tabs::05-kv-cache-attention-md" data-search="KV Cache 与 Attention KV Cache 与 Attention · KV Cache 显存预算实算 · PagedAttention 图解 等 6 项 KV Cache 与 Attention KV 缓存、PagedAttention、FlashAttention、GQA KV Cache 显存预算实算 320KB/token 推导、GQA/MQA 缩小倍数、KV 量化 trade-off PagedAttention 图解 用 SVG 示意图 + 例子讲透 block、block table、与 OS 分页类比 图解：tiling 与 online softmax 标准 attention 慢在哪、什么是 tiling、SRAM/HBM 层级、经典追问 与 vLLM 深入 FlashAttention V1/V2、复杂度对比、vLLM 抢占/swapping/recomputation KV 面试：原理与计算 8 道缓存机制、显存估算、并行分片与量化追问 KV 面试：系统设计 8 道前缀复用、准入回收、VMM 与效果验证追问" title="KV Cache 与 Attention" aria-controls="llm-inference-tabs-panel-3" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">KV Cache 与 Attention</span><span class="tab-desc">KV Cache 与 Attention · KV Cache 显存预算实算 · PagedAttention 图解 等 6 项</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-4" data-initial="04" data-mid="llm-inference-tabs::06-performance-bottlenecks-md" data-search="性能与优化 性能指标与瓶颈 · 优化技术概览 · 投机解码 等 4 项 指标与瓶颈总览 TTFT、TPOT、吞吐、显存与利用率的端到端解释 Decode 为何 Memory-bound 70B FP16 batch=1 Decode 的 FLOPs、访存量和算术强度实算 逐算子 Bound 分类 QKV、FFN、Softmax、Norm 和 KV Cache 在 Prefill/Decode 的瓶颈差异 优化技术概览 Batching、量化、投机解码、Prefix Cache 投机解码 Draft+Verify、拒绝采样、Medusa/EAGLE/Lookahead、Tree Attention 模型量化 W4A16/W8A8、GPTQ/AWQ/SmoothQuant/FP8、per-tensor/channel/group、KV cache 量化" title="性能与优化" aria-controls="llm-inference-tabs-panel-4" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">性能与优化</span><span class="tab-desc">性能指标与瓶颈 · 优化技术概览 · 投机解码 等 4 项</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-5" data-initial="05" data-mid="llm-inference-tabs::08-serving-engines-md" data-search="多模型服务与引擎 推理引擎对比 · 多 LoRA 服务 · 系统设计：多模型 LLM 推理 等 7 项 推理引擎对比 AI Infra 视角 · 学习路线 · 13 题面试清单 多 LoRA 服务 LoRA 原理、Punica BGMV、S-LoRA、权重管理、vLLM 多 LoRA 配置 系统设计：多模型 LLM 推理 模型驻留、内存管理、请求路由、排队策略 系统设计：KV 缓存管理 分页管理、前缀共享、层级存储 部署运维与SLO TTFT/TPOT分位数、弹性扩缩容、CUDA Graph、生产Checklist、5 道深度面试题 分布式推理与训推问答 10 道副本选型、PD 分离、KV 传输、混部与版本切换题 KServe 模型服务平台 InferenceService、Runtime、设备准备与上线状态 推理服务扩缩容 外部指标、冷启动、PD 容量与缩容排空" title="多模型服务与引擎" aria-controls="llm-inference-tabs-panel-5" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">多模型服务与引擎</span><span class="tab-desc">推理引擎对比 · 多 LoRA 服务 · 系统设计：多模型 LLM 推理 等 7 项</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-6" data-initial="06" data-mid="llm-inference-tabs::22-vllm-runtime-md" data-search="请求路由与分布式缓存 vLLM 请求执行 · PD 分离与编排 · Kthena 路由实现 等 5 项 vLLM 请求执行 V1 进程、迭代调度、APC 块生命周期与显存计算 PD 分离与编排 P/D 选址、代理串联、KV 传输、租约与失败清理 Kthena 路由实现 ModelRoute/ModelServer、两类缓存索引与 PD 分组 llm-d 缓存路由 EPP、KV events、热点控制与跨副本 P2P 共享 缓存路由实验与排障 对照分组、冷热缓存、指标分母与故障诊断" title="请求路由与分布式缓存" aria-controls="llm-inference-tabs-panel-6" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">请求路由与分布式缓存</span><span class="tab-desc">vLLM 请求执行 · PD 分离与编排 · Kthena 路由实现 等 5 项</span></span></button></div></div></div><div class="tabs-panels"><article class="tab-panel active" role="tabpanel" id="llm-inference-tabs-panel-1" aria-labelledby="llm-inference-tabs-tab-1" data-mid="llm-inference-tabs::00-e2e-pipeline-md" data-subtabs ><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>端到端链路</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-1-sub-1" aria-controls="llm-inference-tabs-panel-1-subpanel-1" aria-selected="true" title="全景：6 阶段端到端推理"><span class="subtab-title">全景：6 阶段端到端推理</span><span class="subtab-desc">请求封装 → Tokenization(BPE) → 调度(Continuous Batching) → Prefill → Decode → 流式返回</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-1-sub-2" aria-controls="llm-inference-tabs-panel-1-subpanel-2" aria-selected="false" title="请求生命周期与调度"><span class="subtab-title">请求生命周期与调度</span><span class="subtab-desc">从 API 接入到 KV Cache 回收：scheduler 职责、PagedAttention、常见问题定位</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-1-subpanel-1" aria-labelledby="llm-inference-tabs-panel-1-sub-1" ><h3>完整推理链路概览</h3>
+<section class="tabs-shell" data-tabs data-tabs-id="llm-inference-tabs"><div class="tabs-toolbar"><button class="module-toggle" type="button" aria-pressed="false">折叠模块</button><div class="module-current"><span>当前模块</span><strong></strong></div><div class="module-progress"><span class="module-progress-label">学习进度</span><span class="module-progress-bar"><span class="module-progress-fill" style="width:0%"></span></span><span class="module-progress-text">0 / 10</span></div><div class="module-actions"><button type="button" class="module-action" data-action="export" title="导出本页学习进度为 JSON">导出</button><button type="button" class="module-action" data-action="import" title="从 JSON 文件导入学习进度">导入</button><button type="button" class="module-action module-action-danger" data-action="reset" title="清空本页学习进度">重置</button><input type="file" class="module-import-input" accept="application/json,.json" hidden></div></div><div class="tabs-nav"><div class="module-resizer" role="separator" aria-orientation="vertical" aria-label="拖动调整模块导航宽度" title="拖动调整宽度"></div><button class="module-collapse" type="button" aria-pressed="false" title="折叠模块导航">‹</button><div class="tabs-nav-head"><div><div class="tabs-kicker">Module Switcher</div><div class="tabs-title">LLM 推理系统化模块</div></div><input class="tabs-filter" type="search" placeholder="搜索模块..." aria-label="搜索内容模块"></div><div class="tabs-list" role="tablist" aria-label="LLM 推理系统化模块"><div class="tab-group tab-group-flat"><button class="tab-button active" type="button" role="tab" id="llm-inference-tabs-tab-1" data-initial="01" data-mid="llm-inference-tabs::00-e2e-pipeline-md" data-search="端到端链路 Prompt 进模型后内部发生了什么：6 阶段完整流程、Tokenization、Continuous Batching、请求生命周期 全景：6 阶段端到端推理 请求封装 → Tokenization(BPE) → 调度(Continuous Batching) → Prefill → Decode → 流式返回 请求生命周期与调度 从 API 接入到 KV Cache 回收：scheduler 职责、PagedAttention、常见问题定位" title="端到端链路" aria-controls="llm-inference-tabs-panel-1" aria-selected="true"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">端到端链路</span><span class="tab-desc">Prompt 进模型后内部发生了什么：6 阶段完整流程、Tokenization、Continuous Batching、请求生命周期</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-2" data-initial="02" data-mid="llm-inference-tabs::29-chip-to-token-md" data-search="硬件与推理性能 从一个 token 到显存读写、内核执行和异构专家 一个 token 的旅程 输入、权重、激活与逐层增长的 KV 带宽与算力实算 改变批大小和历史长度，估算每轮数据量与时间下界 内核融合与图重放 从中间结果的读写到在线 softmax、CPU 提交开销 MoE 与异构访存 专家放置、激活传输、NUMA 和同步等待" title="硬件与推理性能" aria-controls="llm-inference-tabs-panel-2" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">硬件与推理性能</span><span class="tab-desc">从一个 token 到显存读写、内核执行和异构专家</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-3" data-initial="03" data-mid="llm-inference-tabs::03-prefill-md" data-search="Prefill 与 Decode Prefill 阶段 · Decode 阶段 Prefill 阶段 计算密集、TTFT、首 token 延迟 Decode 阶段 逐 token 生成、memory-bound、TPOT" title="Prefill 与 Decode" aria-controls="llm-inference-tabs-panel-3" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">Prefill 与 Decode</span><span class="tab-desc">Prefill 阶段 · Decode 阶段</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-4" data-initial="04" data-mid="llm-inference-tabs::05-kv-cache-attention-md" data-search="KV Cache 与 Attention KV Cache 与 Attention · KV Cache 显存预算实算 · PagedAttention 图解 等 6 项 KV Cache 与 Attention KV 缓存、PagedAttention、FlashAttention、GQA KV Cache 显存预算实算 320KB/token 推导、GQA/MQA 缩小倍数、KV 量化 trade-off PagedAttention 图解 用 SVG 示意图 + 例子讲透 block、block table、与 OS 分页类比 图解：tiling 与 online softmax 标准 attention 慢在哪、什么是 tiling、SRAM/HBM 层级、经典追问 与 vLLM 深入 FlashAttention 的访存复杂度与 vLLM 不同版本的抢占机制 KV 面试：原理与计算 8 道缓存机制、显存估算、并行分片与量化追问 KV 面试：系统设计 8 道前缀复用、准入回收、VMM 与效果验证追问" title="KV Cache 与 Attention" aria-controls="llm-inference-tabs-panel-4" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">KV Cache 与 Attention</span><span class="tab-desc">KV Cache 与 Attention · KV Cache 显存预算实算 · PagedAttention 图解 等 6 项</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-5" data-initial="05" data-mid="llm-inference-tabs::06-performance-bottlenecks-md" data-search="性能与优化 性能指标与瓶颈 · 优化技术概览 · 投机解码 等 4 项 指标与瓶颈总览 TTFT、TPOT、吞吐、显存与利用率的端到端解释 Decode 为何 Memory-bound 70B FP16 batch=1 Decode 的 FLOPs、访存量和算术强度实算 逐算子 Bound 分类 QKV、FFN、Softmax、Norm 和 KV Cache 在 Prefill/Decode 的瓶颈差异 优化技术概览 Batching、量化、投机解码、Prefix Cache 投机解码 Draft+Verify、拒绝采样、Medusa/EAGLE/Lookahead、Tree Attention 模型量化 W4A16/W8A8、GPTQ/AWQ/SmoothQuant/FP8、per-tensor/channel/group、KV cache 量化" title="性能与优化" aria-controls="llm-inference-tabs-panel-5" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">性能与优化</span><span class="tab-desc">性能指标与瓶颈 · 优化技术概览 · 投机解码 等 4 项</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-6" data-initial="06" data-mid="llm-inference-tabs::33-vllm-scheduler-md" data-search="vLLM V1 源码 调度器如何分配计算，GPU 如何找到每个位置 逐轮调度 新问题插入解码批次后，如何分配有限预算 缓存块与抢占 相同提示词的命中边界、引用计数与恢复 GPU 批次执行 手算每条请求的起点、逻辑位置和物理写槽" title="vLLM V1 源码" aria-controls="llm-inference-tabs-panel-6" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">vLLM V1 源码</span><span class="tab-desc">调度器如何分配计算，GPU 如何找到每个位置</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-7" data-initial="07" data-mid="llm-inference-tabs::36-sglang-batches-md" data-search="SGLang 源码 从前缀树、批次构造到容量保护与重叠执行 批次构造 追加输入与继续解码什么时候同批运行 前缀树与 KV 池 沿公共前缀拆节点，比较两种引擎的复用粒度 准入与回收 为什么命中缓存后，调度器还要再检查一次容量 重叠执行与撤回 如何隐藏主机开销，生成超出预计后如何恢复" title="SGLang 源码" aria-controls="llm-inference-tabs-panel-7" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">SGLang 源码</span><span class="tab-desc">从前缀树、批次构造到容量保护与重叠执行</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-8" data-initial="08" data-mid="llm-inference-tabs::40-engine-compare-md" data-search="推理实验与诊断 同一批请求对比两种引擎，再看非语言模型的性能瓶颈 引擎对照 同样的工作在两个框架中如何执行 延迟排障实验 用固定到达轨迹拆解长输入干扰、前缀复用与用户停顿 3D 生成优化 图像编码、迭代采样和几何提取如何分别计时" title="推理实验与诊断" aria-controls="llm-inference-tabs-panel-8" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">推理实验与诊断</span><span class="tab-desc">同一批请求对比两种引擎，再看非语言模型的性能瓶颈</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-9" data-initial="09" data-mid="llm-inference-tabs::08-serving-engines-md" data-search="多模型服务与引擎 推理引擎对比 · 多 LoRA 服务 · 系统设计：多模型 LLM 推理 等 7 项 推理引擎对比 推理引擎的组件分工、执行路径和性能取舍 多 LoRA 服务 LoRA 原理、Punica BGMV、S-LoRA、权重管理、vLLM 多 LoRA 配置 系统设计：多模型 LLM 推理 模型驻留、内存管理、请求路由、排队策略 系统设计：KV 缓存管理 分页管理、前缀共享、层级存储 部署运维与SLO TTFT/TPOT分位数、弹性扩缩容、CUDA Graph、生产Checklist、5 道深度面试题 分布式推理与训推问答 10 道副本选型、PD 分离、KV 传输、混部与版本切换题 KServe 模型服务平台 InferenceService、Runtime、设备准备与上线状态 推理服务扩缩容 外部指标、冷启动、PD 容量与缩容排空" title="多模型服务与引擎" aria-controls="llm-inference-tabs-panel-9" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">多模型服务与引擎</span><span class="tab-desc">推理引擎对比 · 多 LoRA 服务 · 系统设计：多模型 LLM 推理 等 7 项</span></span></button><button class="tab-button" type="button" role="tab" id="llm-inference-tabs-tab-10" data-initial="10" data-mid="llm-inference-tabs::22-vllm-runtime-md" data-search="请求路由与分布式缓存 vLLM 请求执行 · PD 分离与编排 · Kthena 路由实现 等 5 项 vLLM 请求执行 V1 进程、迭代调度、APC 块生命周期与显存计算 PD 分离与编排 P/D 选址、代理串联、KV 传输、租约与失败清理 Kthena 路由实现 ModelRoute/ModelServer、两类缓存索引与 PD 分组 llm-d 缓存路由 EPP、KV events、热点控制与跨副本 P2P 共享 缓存路由实验与排障 对照分组、冷热缓存、指标分母与故障诊断" title="请求路由与分布式缓存" aria-controls="llm-inference-tabs-panel-10" aria-selected="false"><span class="tab-progress" aria-hidden="true"></span><span class="tab-text"><span class="tab-title">请求路由与分布式缓存</span><span class="tab-desc">vLLM 请求执行 · PD 分离与编排 · Kthena 路由实现 等 5 项</span></span></button></div></div></div><div class="tabs-panels"><article class="tab-panel active" role="tabpanel" id="llm-inference-tabs-panel-1" aria-labelledby="llm-inference-tabs-tab-1" data-mid="llm-inference-tabs::00-e2e-pipeline-md" data-subtabs ><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>端到端链路</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-1-sub-1" aria-controls="llm-inference-tabs-panel-1-subpanel-1" aria-selected="true" title="全景：6 阶段端到端推理"><span class="subtab-title">全景：6 阶段端到端推理</span><span class="subtab-desc">请求封装 → Tokenization(BPE) → 调度(Continuous Batching) → Prefill → Decode → 流式返回</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-1-sub-2" aria-controls="llm-inference-tabs-panel-1-subpanel-2" aria-selected="false" title="请求生命周期与调度"><span class="subtab-title">请求生命周期与调度</span><span class="subtab-desc">从 API 接入到 KV Cache 回收：scheduler 职责、PagedAttention、常见问题定位</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-1-subpanel-1" aria-labelledby="llm-inference-tabs-panel-1-sub-1" ><h3>完整推理链路概览</h3>
 <p>一个 prompt 从输入到输出，大体会经历 <strong>6 个阶段</strong>。核心本质是：模型先并行"读懂"整段输入，建立上下文状态和 KV cache，然后再进入自回归生成循环，每次只预测下一个 token。</p>
 <img src="../../../resources/images/llm-inference/e2e-inference-pipeline.svg" alt="LLM 端到端推理链路" style="width:100%;max-width:1040px;margin:12px 0 8px 0;border-radius:8px;" loading="lazy"/>
 <p style="font-size:0.85em;color:var(--text-secondary);margin:0 0 20px 0;">示意图：6 阶段推理端到端链路（Prefill/Decode 两阶段、KV Cache 增长、SLO 指标标注）</p>
@@ -248,12 +248,120 @@
 <li><strong>&quot;vLLM 和 TensorRT-LLM 在调度上有什么差异？&quot;</strong>——vLLM 纯 Python scheduler，灵活易扩展；TRT-LLM 用 C++ runtime + in-flight batching，性能更强但黑盒程度高。两者都实现了 Continuous Batching + PagedAttention 类机制（TRT-LLM 叫 paged KV cache）。</li>
 <li><strong>&quot;Prefix Caching 怎么实现的？&quot;</strong>——相同 system prompt 或常见前缀的请求通过 hash 前缀匹配，可以直接引用已存在的物理 block（reference count++），不需要重新 prefill，大幅降低多轮对话和 RAG 场景的 TTFT。</li>
 </ul>
-</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::00-e2e-pipeline-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::00-e2e-pipeline-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-next" data-step-target="2"><span class="tab-step-label">下一篇</span><span class="tab-step-title">Prefill 与 Decode</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-2" aria-labelledby="llm-inference-tabs-tab-2" data-mid="llm-inference-tabs::03-prefill-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>Prefill 与 Decode</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-2-sub-1" aria-controls="llm-inference-tabs-panel-2-subpanel-1" aria-selected="true" title="Prefill 阶段"><span class="subtab-title">Prefill 阶段</span><span class="subtab-desc">计算密集、TTFT、首 token 延迟</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-2-sub-2" aria-controls="llm-inference-tabs-panel-2-subpanel-2" aria-selected="false" title="Decode 阶段"><span class="subtab-title">Decode 阶段</span><span class="subtab-desc">逐 token 生成、memory-bound、TPOT</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-2-subpanel-1" aria-labelledby="llm-inference-tabs-panel-2-sub-1" ><h2>Prefill 阶段</h2>
-<p>Prefill 阶段一次性处理完整 Prompt，计算所有输入 token 的 attention，并生成后续 Decode 所需的 KV Cache。它主要影响 <code>TTFT</code>，也就是用户看到第一个 token 前的等待时间。</p>
+</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::00-e2e-pipeline-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::00-e2e-pipeline-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-next" data-step-target="2"><span class="tab-step-label">下一篇</span><span class="tab-step-title">硬件与推理性能</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-2" aria-labelledby="llm-inference-tabs-tab-2" data-mid="llm-inference-tabs::29-chip-to-token-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>硬件与推理性能</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-2-sub-1" aria-controls="llm-inference-tabs-panel-2-subpanel-1" aria-selected="true" title="一个 token 的旅程"><span class="subtab-title">一个 token 的旅程</span><span class="subtab-desc">输入、权重、激活与逐层增长的 KV</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-2-sub-2" aria-controls="llm-inference-tabs-panel-2-subpanel-2" aria-selected="false" title="带宽与算力实算"><span class="subtab-title">带宽与算力实算</span><span class="subtab-desc">改变批大小和历史长度，估算每轮数据量与时间下界</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-2-sub-3" aria-controls="llm-inference-tabs-panel-2-subpanel-3" aria-selected="false" title="内核融合与图重放"><span class="subtab-title">内核融合与图重放</span><span class="subtab-desc">从中间结果的读写到在线 softmax、CPU 提交开销</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-2-sub-4" aria-controls="llm-inference-tabs-panel-2-subpanel-4" aria-selected="false" title="MoE 与异构访存"><span class="subtab-title">MoE 与异构访存</span><span class="subtab-desc">专家放置、激活传输、NUMA 和同步等待</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-2-subpanel-1" aria-labelledby="llm-inference-tabs-panel-2-sub-1" ><div id="hardware"><h2>用户已经看到了第一个字，GPU 接下来读什么？</h2></div>
+<p>假设输入是三个 token，编号为 A、B、C。模型读完它们，利用 C 位置的输出算出下一个 token 的概率，采样得到 D。这时屏幕可以显示 D，但缓存里只有 A、B、C 的键和值。<strong>下一轮输入是 D，目标是预测 E。</strong> 这里每个字母代表一个 token，真实分词可能把一个词切成几段。</p>
+<div class="table-scroll"><table>
+<tr><th>时刻</th><th>新送入模型</th><th>各层已有的 KV</th><th>此轮新增 KV</th><th>可发给用户</th></tr>
+<tr><td>预填充 prefill</td><td>A B C</td><td>空</td><td>A B C</td><td>D</td></tr>
+<tr><td>第一次解码 decode</td><td>D</td><td>A B C</td><td>D</td><td>E</td></tr>
+<tr><td>第二次解码</td><td>E</td><td>A B C D</td><td>E</td><td>F</td></tr>
+</table></div>
+<p>键（Key）决定历史位置和当前问题有多相关，值（Value）提供要汇总的内容。每层都存自己的 K 和 V。当前查询向量 Q 只为当前输出服务，旧 Q 在普通因果解码中不用再算一遍。</p>
+<h2>跟着 D 穿过一层 Transformer</h2>
+<div class="flow flow-long" role="list"><div class="flow-step"><div class="flow-index">01</div><div class="flow-title">读输入</div><div class="flow-desc">从词嵌入表取出 D 对应的向量。后续层接收前一层输出的向量。</div></div><div class="flow-step"><div class="flow-index">02</div><div class="flow-title">线性投影</div><div class="flow-desc">用模型权重算出 D 的 Q、K、V，按模型的位置编码规则处理，写入这一层的 K、V。</div></div><div class="flow-step"><div class="flow-index">03</div><div class="flow-title">注意力</div><div class="flow-desc">用 D 的 Q 和 A 到 D 的 K 计算相关性，归一化后对对应的 V 加权求和。</div></div><div class="flow-step"><div class="flow-index">04</div><div class="flow-title">输出与前馈</div><div class="flow-desc">用输出投影以及前馈网络变换特征。残差连接把原来的信息加回来。</div></div><div class="flow-step"><div class="flow-index">05</div><div class="flow-title">采样</div><div class="flow-desc">走完所有层，最后的输出投影产生词表分数 logits。采样得到 E，再交给下一轮。</div></div></div>
+<p><strong>三类数据的寿命不同。</strong> 权重通常在模型加载时常驻，一批请求可以共用。KV 跟着上下文增长，只有前缀兼容时才能跨请求共享。激活是这次前向的中间结果，消费完就能复用空间。内存优化前先问清自己在压缩哪一种。</p>
+<h2>一个矩阵乘为什么需要这么多级存储？</h2>
+<p>取一层 <code>4096 × 4096</code> 的 FP16 权重，体积 32 MiB。一个长度 4096 的 FP16 输入向量只有 8 KiB。单条请求算这次投影，绝大部分数据是权重。把 32 个请求的向量叠成 32 行，乘的还是这份权重。</p>
+<div class="table-scroll"><table>
+<tr><th>GPU 上的位置</th><th>在这个算子中做什么</th><th>可能的浪费</th></tr>
+<tr><td>显存 HBM</td><td>保存完整权重、输入输出和历史 KV</td><td>多个小算子来回读写同一中间结果</td></tr>
+<tr><td>二级缓存 L2</td><td>不同计算单元可复用近期访问的数据</td><td>工作集过大，刚读过的数据很快被挤掉</td></tr>
+<tr><td>流式多处理器 SM 内的共享内存</td><td>一个线程块协作搬入矩阵小块，多次使用</td><td>分块过大，同一 SM 可驻留的线程块变少</td></tr>
+<tr><td>寄存器与矩阵计算单元 Tensor Core</td><td>保存局部累加结果，完成小矩阵乘加</td><td>寄存器压力过高，发生溢出或并行度下降</td></tr>
+</table></div>
+<p>把矩阵切成小块后，每次从显存搬进一小块权重，让多行输入反复使用。硬件能做多少次乘加，与软件能否持续把数据送进计算单元是两回事。即使面板显示 GPU 利用率接近 100%，也可能只是采样期间一直有内核在运行。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：已经有了 KV Cache，为什么长对话还是越来越慢？</div>
+<div class="qa-a"><p>缓存省下的是历史位置的投影和前面各层的重复计算。普通全注意力下，每一步的新查询仍要访问越来越多的历史键和值。窗口注意力、压缩 KV 等会改变这个成本。</p></div>
+</div>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：显存更大的卡，单请求就一定更快吗？</div>
+<div class="qa-a"><p>容量先决定能否放下模型和上下文。两张卡都能放下时，还要看带宽、实际算子吞吐和传输。如果大显存让模型从跨卡变成单卡，省下的通信才可能直接改善延迟。</p></div>
+</div>
+<p>硬件执行细节见 <a href="https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/index.html">NVIDIA GPU 性能基础</a>，模型并行与生成阶段的分析见 <a href="https://arxiv.org/abs/2211.05102">Efficiently Scaling Transformer Inference</a>。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-2-subpanel-2" aria-labelledby="llm-inference-tabs-panel-2-sub-2" hidden><div id="roofline"><h2>算力翻倍，为什么每个字仍要等十几毫秒？</h2></div>
+<p>把一轮工作想成两件事。计算单元要做 F 次浮点运算，显存要传输 D 字节。峰值算力记为 P，峰值带宽记为 B。即使两件事可以完美重叠，也至少需要较慢的那一项所用的时间。</p>
+<pre><code class="language-text">计算时间下界 = F / P          访存时间下界 = D / B
+整轮时间下界 ≥ max(F / P, D / B)
+每字节运算次数 F / D 越低，越容易先碰到带宽上限。</code></pre>
+<p>这就是 Roofline（屋顶线模型）的直觉。假设有张卡提供 200 TFLOP/s 和 1 TB/s，分界点是每字节 200 次运算。拿一层权重只用一次时，FP16 每读 2 字节做一次乘加，约 1 FLOP/字节。批内复用 32 次，理想情况下这部分能达到 32 FLOP/字节。</p>
+<h2>把同一批请求放到不同的卡上</h2>
+<p>用一个简化的稠密模型做估算。每步用到 70 亿个线性层参数，约 14 GB 权重。每个请求每步约 14 GFLOP 的线性层计算。缓存按 32 层、8 个 KV 头、每头 128 维、K 和 V 各 2 字节计算，每个历史 token 占 <code>32 × 8 × 128 × 2 × 2 = 131072</code> 字节，即 128 KiB。</p>
+<div class="card card-m" data-lab="roof">
+<link rel="stylesheet" href="../../../assets/inference-lab.css">
+<h3>解码一轮要搬多少数据？</h3>
+<p><label>同批请求数 <select name="batch"><option>1</option><option>8</option><option>32</option><option>64</option></select></label>　<label>每条历史长度 <select name="context"><option>1024</option><option selected>8192</option><option>32768</option></select></label></p>
+<p><label>带宽（TB/s） <select name="bw"><option>1</option><option>2</option><option>3</option></select></label>　<label>算力（TFLOP/s） <select name="peak"><option>100</option><option selected>200</option><option>400</option></select></label></p>
+<div data-result aria-live="polite"></div>
+</div>
+<script defer src="../../../assets/inference-lab.js"></script>
+<p>按十进制 GB 和 TB 换算带宽，1 GiB 约为 1.074 GB。假设各请求前缀不同、整批只读一遍权重，每个历史 KV 元素从显存读一次。计算项只计线性层，忽略注意力计算、激活、写入、启动和通信。假定容量足够，结果是模型估算，不能当作实测延迟。</p>
+<p><strong>先把并发从 1 改到 32。</strong> 历史长度 8192 时，一条历史正好占 1 GiB。32 条就要扫描约 34.36 GB，已经超过 14 GB 权重。现在即便权重读流量减半，总读量也只从 48.36 降到 41.36 GB。此时再研究 KV 压缩更有价值。相反，在短上下文、小批量下，权重量化可能更划算。</p>
+<h2>换卡到底该测哪几项？</h2>
+<div class="table-scroll"><table>
+<tr><th>对照实验</th><th>固定什么</th><th>如果预期落空</th></tr>
+<tr><td>V100 与 A100 比单路生成</td><td>同一模型、FP16、输入长度、后端尽量一致，两卡均能容纳</td><td>看实际显存带宽、内核间空档、是否出现额外拷贝</td></tr>
+<tr><td>比长输入预填充</td><td>固定总输入 token、禁用前缀复用，再对比各自最佳实现</td><td>看矩阵形状、注意力内核、低精度路径是否生效</td></tr>
+<tr><td>比多卡扩展</td><td>单机与跨机分开，记录 GPU 拓扑和并行度</td><td>看每层集合通信的等待时间、慢卡和链路争用</td></tr>
+<tr><td>换到其他加速器</td><td>固定精度要求、输入和输出质量，分别报告冷启动与稳态</td><td>查不支持的算子是否回退、数据布局转换、主机同步</td></tr>
+</table></div>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：算力加倍几乎没用，带宽加倍就一定快一倍吗？</div>
+<div class="qa-a"><p>也不一定。带宽只影响访存耗时。比如原来 10 毫秒里 6 毫秒是可加速的访存，其余 4 毫秒串行不变，理想结果仍是 7 毫秒。还要确认合并访存、并行度和缓存命中是否允许用满带宽。</p></div>
+</div>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：一批 8 条请求花了 16 毫秒，每条只等 2 毫秒吗？</div>
+<div class="qa-a"><p>一轮同时给 8 人各发一个 token，每个人仍等了约 16 毫秒。2 毫秒是把整轮成本摊给每个输出 token 的结果，对应总吞吐 500 token/s。</p></div>
+</div>
+<p>参考 <a href="https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/index.html">NVIDIA 算术强度与瓶颈</a>、<a href="https://arxiv.org/abs/2305.13245">GQA 如何减少 KV 头</a>。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-2-subpanel-3" aria-labelledby="llm-inference-tabs-panel-2-sub-3" hidden><h2>都叫“算子优化”，省的时间可能完全不同</h2>
+<p>CPU 把运算提交给 GPU，GPU 上真正执行的程序叫内核（kernel）。一个模型算子可能启动多个内核，多个算子也可以融合成一个内核。拿“先把两路输出相加，再做归一化”做例子。</p>
+<div class="table-scroll"><table>
+<tr><th>做法</th><th>对一个长度为 D 的向量，理想的全局内存访问</th><th>还剩什么问题</th></tr>
+<tr><td>两个独立内核</td><td>读两路输入，写和，读回和，写结果，共 5D 个元素</td><td>还要提交两次工作</td></tr>
+<tr><td>融合，和只供归一化使用</td><td>两读一写，共 3D 个元素</td><td>需要保存局部值并完成归约</td></tr>
+<tr><td>融合，残差还要留给后续层</td><td>仍需把和写出去，共 4D 个元素</td><td>不能删掉还有消费者的输出</td></tr>
+</table></div>
+<p>这是算法读写次数。中间结果可能命中 L2，因此实际 HBM 流量需要测量。如果融合后寄存器不够，或每个线程块占用太多共享内存，反而可能更慢。</p>
+<h2>FlashAttention 怎么避免写出整张注意力矩阵？</h2>
+<p>对一行注意力，假设两块分数分别是 <code>[0, 0]</code> 和 <code>[ln 2]</code>，对应的值是 <code>[2, 4]</code> 和 <code>[9]</code>。全部一起做 softmax，权重比例是 1、1、2，结果为 <code>(2 + 4 + 18) / 4 = 6</code>。</p>
+<p>分块时只保留三个量。当前最大分数 m，减去 m 后的指数和 l，以及用这些指数给值加权后的和 u。</p>
+<ol><li>第一块得到 m = 0、l = 2、u = 6。</li><li>第二块出现更大的 m = ln 2。旧结果要乘 <code>exp(0 − ln 2) = 1/2</code>，于是旧 l 变成 1，旧 u 变成 3。</li><li>新位置在新基准下权重是 1。更新 l = 2、u = 12，最终 u / l = 6。</li></ol>
+<p>真正的内核并行处理许多行，u 是向量。这个重缩放让处理完的小块可以丢掉，不必把整张分数矩阵写回显存。全注意力仍需处理所有有效位置对。改变求和次序也会带来浮点舍入差异。<a href="https://arxiv.org/abs/2205.14135">FlashAttention 原论文</a></p>
+<h2>CUDA Graph 为什么能让同一个内核序列更快？</h2>
+<p>假设每轮有 100 个很短的内核，CPU 逐个提交时跟不上 GPU。时间线上就会出现一段计算、一小段空白、又一段计算。CUDA Graph 先捕获一段可重用的操作和依赖，随后一次提交整段图，主要减少发起开销。</p>
+<p>推理服务里的请求长度在变。一个方案是为若干批大小预先捕获，把新 token、位置、块表写进固定地址的输入缓冲区。若当前有 13 行而最近的图能跑 16 行，可以填充到 16 并屏蔽无效结果。若填充浪费过大或遇到不兼容的控制流，就退回普通执行。图也会占用额外显存。<a href="https://developer.nvidia.com/blog/cuda-graphs/">CUDA Graph 示例</a></p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：怎么判断该融合、捕获图还是换注意力内核？</div>
+<div class="qa-a"><p>先看时间线。设备经常等 CPU 发工作，优先查发起开销和同步。内核挨得很紧但反复读写同一中间张量，试融合。长输入时注意力的中间结果和流量激增，检查实际选中的注意力后端。每次只改一项，再比较相同输入的总耗时。</p></div>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-2-subpanel-4" aria-labelledby="llm-inference-tabs-panel-2-sub-4" hidden><h2>一个 token 被分给两个专家，数据怎么走？</h2>
+<p>混合专家模型（MoE）把前馈网络拆成多个专家。路由器为输入打分，在 top-2 的例子里只让两个选中的专家处理它。这样可以增加模型总参数量，同时限制每个 token 触发的计算量。<strong>激活参数少，所有可能用到的权重仍要有地方存。</strong></p>
+<p>假设注意力和路由在加速器，两个专家的权重常驻 CPU 内存，后续计算回到加速器。这里讨论一种可能的部署，具体算子放置可以调整。</p>
+<div class="flow" role="list"><div class="flow-step"><div class="flow-index">01</div><div class="flow-title">路由</div><div class="flow-desc">得到输入向量 h、专家编号 3 和 7、两个合并权重。按专家把同批的 token 分组。</div></div><div class="flow-step"><div class="flow-index">02</div><div class="flow-title">派发</div><div class="flow-desc">把输入激活和必要的路由信息发给主机。两个专家同在一台主机时，可在主机侧复用同一份输入。</div></div><div class="flow-step"><div class="flow-index">03</div><div class="flow-title">执行</div><div class="flow-desc">CPU 线程从所在 NUMA 节点或远端节点读取专家权重，完成矩阵乘和激活函数。</div></div><div class="flow-step"><div class="flow-index">04</div><div class="flow-title">合并</div><div class="flow-desc">按原 token 的位置还原顺序，按路由权重合并两个输出。若在 CPU 合并，只需传回合并后的向量。</div></div></div>
+<p>隐藏维度 4096、FP16 时，一个向量是 8 KiB。一次传入再传回，理想有效载荷约 16 KiB，另加元数据。若一个专家含 1 亿个 FP16 参数，把它的整份权重搬到加速器就需要约 200 MB。两者的数据量差了几个数量级，实际速度却还取决于 CPU 算得够不够快，以及小传输会不会频繁触发同步。</p>
+<h2>“提前做”能提前到哪一步？</h2>
+<div class="table-scroll"><table>
+<tr><th>手段</th><th>最早何时知道做什么</th><th>收益条件和代价</th></tr>
+<tr><td>CPU 预取权重到缓存</td><td>已确定将访问的地址</td><td>预取和计算之间有足够时间，太早会挤掉有用数据</td></tr>
+<tr><td>跨设备提前加载专家</td><td>路由确定后，或先预测后验证</td><td>权重来得及传完且可复用，猜错会浪费带宽和显存</td></tr>
+<tr><td>异步派发 CPU 工作</td><td>输入与路由已就绪</td><td>有独立的共享专家或其他请求可以并行，合并前仍要等结果</td></tr>
+</table></div>
+<p>如果两支同时开始，CPU 专家花 6 ms，独立的一支花 8 ms，合并要等 8 ms。把 CPU 减到 3 ms 仍是 8 ms。若两段有先后依赖，则是 14 ms 降到 11 ms。必须先画出真实的依赖。</p>
+<h2>双路 CPU 上，绑核为什么还会慢？</h2>
+<p>NUMA 指同一台机器上各处理器访问不同内存区域的代价不一样。假设加载权重的线程在插槽 0 首次写入页面，而实际算专家的线程被固定在插槽 1。默认本地分配策略下，权重可能留在插槽 0。每次流式读权重都要穿过插槽间链路。文件映射、已有页缓存以及显式内存策略都会影响实际落点。</p>
+<p>在有两个 NUMA 节点的 Linux 主机上，可先从只读信息判断布局。</p>
+<pre><code class="language-bash">numactl --hardware
+numastat -p &quot;$PID&quot;
+head /proc/&quot;$PID&quot;/numa_maps</code></pre>
+<p>固定算子、线程数、输入和执行核，只改变权重页放在本地还是远端。核实页分布，再比较内存带宽、专家耗时、设备等待和逐 token 间隔。页分布能说明数据放在哪里，不能单独证明每秒发生了多少远端流量。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：专家分散到多张 GPU，为什么明明只激活两个，仍有卡在等？</div>
+<div class="qa-a"><p>专家并行要按路由发送激活，再把结果送回来。热门专家收到的 token 多，一张卡可能承担大部分计算。对比每卡收到的 token 数、跨机传输字节和最晚完成的专家。再决定是复制热点专家、调整放置，还是优化通信。</p></div>
+</div>
+<p>实现案例见 <a href="https://github.com/kvcache-ai/ktransformers">KTransformers</a>，内存放置见 <a href="https://docs.kernel.org/admin-guide/mm/numa_memory_policy.html">Linux NUMA 策略</a>。</p></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::29-chip-to-token-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::29-chip-to-token-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="1"><span class="tab-step-label">上一篇</span><span class="tab-step-title">端到端链路</span></button><button type="button" class="tab-step tab-step-next" data-step-target="3"><span class="tab-step-label">下一篇</span><span class="tab-step-title">Prefill 与 Decode</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-3" aria-labelledby="llm-inference-tabs-tab-3" data-mid="llm-inference-tabs::03-prefill-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>Prefill 与 Decode</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-1" aria-controls="llm-inference-tabs-panel-3-subpanel-1" aria-selected="true" title="Prefill 阶段"><span class="subtab-title">Prefill 阶段</span><span class="subtab-desc">计算密集、TTFT、首 token 延迟</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-2" aria-controls="llm-inference-tabs-panel-3-subpanel-2" aria-selected="false" title="Decode 阶段"><span class="subtab-title">Decode 阶段</span><span class="subtab-desc">逐 token 生成、memory-bound、TPOT</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-1" aria-labelledby="llm-inference-tabs-panel-3-sub-1" ><h2>Prefill 阶段</h2>
+<p>Prefill（预填充）处理尚未命中的提示词，生成后续解码所需的 KV Cache。输入可以一次算完，也可以分多轮推进。最后一个输入位置的输出用于采样首个新 token。它主要影响 <code>TTFT</code>，也就是用户看到第一个 token 前的等待时间。</p>
 <h2>输入与输出</h2>
 <div class="table-scroll"><table>
 <tr><th>项目</th><th>内容</th></tr>
-<tr><td>输入</td><td>完整 Prompt token 序列</td></tr>
+<tr><td>输入</td><td>本次新增的输入位置与已缓存前缀</td></tr>
 <tr><td>计算</td><td>Embedding、QKV 投影、Attention、FFN、Logits</td></tr>
 <tr><td>输出</td><td>首 token 分布、完整 Prompt 的 KV Cache</td></tr>
 <tr><td>关键指标</td><td>TTFT、Prefill tokens/s、排队等待时间</td></tr>
@@ -281,7 +389,7 @@
 <tr><td>降低显存占用</td><td>量化、KV Cache 管理</td><td>给更多并发请求留空间</td></tr>
 </table></div>
 <h2>易错点</h2>
-<p>Prefill 不等于“生成阶段”，它主要处理输入上下文。Prefill 慢不一定是模型本身慢，也可能是排队、Prompt 过长、batch 组织不合理或前缀缓存没有命中。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-2-subpanel-2" aria-labelledby="llm-inference-tabs-panel-2-sub-2" hidden><h2>Decode 阶段</h2>
+<p>Prefill 不等于“生成阶段”，它主要处理输入上下文。Prefill 慢不一定是模型本身慢，也可能是排队、Prompt 过长、batch 组织不合理或前缀缓存没有命中。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-2" aria-labelledby="llm-inference-tabs-panel-3-sub-2" hidden><h2>Decode 阶段</h2>
 <p>Decode 阶段负责自回归生成。模型每一步只生成一个新 token，但每一步都需要读取历史 KV Cache，所以它通常是推理服务中最容易受到显存带宽限制的阶段。</p>
 <h2>输入与输出</h2>
 <div class="table-scroll"><table>
@@ -313,7 +421,7 @@
 <tr><td>降低长尾延迟</td><td>优先级调度、抢占、分离式推理</td><td>避免长请求拖垮短请求</td></tr>
 </table></div>
 <h2>易错点</h2>
-<p>Decode 的 GPU 利用率低不一定是实现差，根因通常是 memory-bound。增大 batch 可以摊销权重读取，但 KV Cache 读取也会随 batch 和序列长度增长，所以 batch 不是无限增大的。</p></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::03-prefill-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::03-prefill-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="1"><span class="tab-step-label">上一篇</span><span class="tab-step-title">端到端链路</span></button><button type="button" class="tab-step tab-step-next" data-step-target="3"><span class="tab-step-label">下一篇</span><span class="tab-step-title">KV Cache 与 Attention</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-3" aria-labelledby="llm-inference-tabs-tab-3" data-mid="llm-inference-tabs::05-kv-cache-attention-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>KV Cache 与 Attention</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-1" aria-controls="llm-inference-tabs-panel-3-subpanel-1" aria-selected="true" title="KV Cache 与 Attention"><span class="subtab-title">KV Cache 与 Attention</span><span class="subtab-desc">KV 缓存、PagedAttention、FlashAttention、GQA</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-2" aria-controls="llm-inference-tabs-panel-3-subpanel-2" aria-selected="false" title="KV Cache 显存预算实算"><span class="subtab-title">KV Cache 显存预算实算</span><span class="subtab-desc">320KB/token 推导、GQA/MQA 缩小倍数、KV 量化 trade-off</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-3" aria-controls="llm-inference-tabs-panel-3-subpanel-3" aria-selected="false" title="PagedAttention 图解"><span class="subtab-title">PagedAttention 图解</span><span class="subtab-desc">用 SVG 示意图 + 例子讲透 block、block table、与 OS 分页类比</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-4" aria-controls="llm-inference-tabs-panel-3-subpanel-4" aria-selected="false" title="图解：tiling 与 online softmax"><span class="subtab-title">图解：tiling 与 online softmax</span><span class="subtab-desc">标准 attention 慢在哪、什么是 tiling、SRAM/HBM 层级、经典追问</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-5" aria-controls="llm-inference-tabs-panel-3-subpanel-5" aria-selected="false" title="与 vLLM 深入"><span class="subtab-title">与 vLLM 深入</span><span class="subtab-desc">FlashAttention V1/V2、复杂度对比、vLLM 抢占/swapping/recomputation</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-6" aria-controls="llm-inference-tabs-panel-3-subpanel-6" aria-selected="false" title="KV 面试：原理与计算"><span class="subtab-title">KV 面试：原理与计算</span><span class="subtab-desc">8 道缓存机制、显存估算、并行分片与量化追问</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-3-sub-7" aria-controls="llm-inference-tabs-panel-3-subpanel-7" aria-selected="false" title="KV 面试：系统设计"><span class="subtab-title">KV 面试：系统设计</span><span class="subtab-desc">8 道前缀复用、准入回收、VMM 与效果验证追问</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-1" aria-labelledby="llm-inference-tabs-panel-3-sub-1" ><h2>KV Cache 的作用</h2>
+<p>Decode 的 GPU 利用率低不一定是实现差，根因通常是 memory-bound。增大 batch 可以摊销权重读取，但 KV Cache 读取也会随 batch 和序列长度增长，所以 batch 不是无限增大的。</p></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::03-prefill-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::03-prefill-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="2"><span class="tab-step-label">上一篇</span><span class="tab-step-title">硬件与推理性能</span></button><button type="button" class="tab-step tab-step-next" data-step-target="4"><span class="tab-step-label">下一篇</span><span class="tab-step-title">KV Cache 与 Attention</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-4" aria-labelledby="llm-inference-tabs-tab-4" data-mid="llm-inference-tabs::05-kv-cache-attention-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>KV Cache 与 Attention</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-1" aria-controls="llm-inference-tabs-panel-4-subpanel-1" aria-selected="true" title="KV Cache 与 Attention"><span class="subtab-title">KV Cache 与 Attention</span><span class="subtab-desc">KV 缓存、PagedAttention、FlashAttention、GQA</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-2" aria-controls="llm-inference-tabs-panel-4-subpanel-2" aria-selected="false" title="KV Cache 显存预算实算"><span class="subtab-title">KV Cache 显存预算实算</span><span class="subtab-desc">320KB/token 推导、GQA/MQA 缩小倍数、KV 量化 trade-off</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-3" aria-controls="llm-inference-tabs-panel-4-subpanel-3" aria-selected="false" title="PagedAttention 图解"><span class="subtab-title">PagedAttention 图解</span><span class="subtab-desc">用 SVG 示意图 + 例子讲透 block、block table、与 OS 分页类比</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-4" aria-controls="llm-inference-tabs-panel-4-subpanel-4" aria-selected="false" title="图解：tiling 与 online softmax"><span class="subtab-title">图解：tiling 与 online softmax</span><span class="subtab-desc">标准 attention 慢在哪、什么是 tiling、SRAM/HBM 层级、经典追问</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-5" aria-controls="llm-inference-tabs-panel-4-subpanel-5" aria-selected="false" title="与 vLLM 深入"><span class="subtab-title">与 vLLM 深入</span><span class="subtab-desc">FlashAttention 的访存复杂度与 vLLM 不同版本的抢占机制</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-6" aria-controls="llm-inference-tabs-panel-4-subpanel-6" aria-selected="false" title="KV 面试：原理与计算"><span class="subtab-title">KV 面试：原理与计算</span><span class="subtab-desc">8 道缓存机制、显存估算、并行分片与量化追问</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-7" aria-controls="llm-inference-tabs-panel-4-subpanel-7" aria-selected="false" title="KV 面试：系统设计"><span class="subtab-title">KV 面试：系统设计</span><span class="subtab-desc">8 道前缀复用、准入回收、VMM 与效果验证追问</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-1" aria-labelledby="llm-inference-tabs-panel-4-sub-1" ><h2>KV Cache 的作用</h2>
 <p>自回归生成时，模型每生成一个新 token 都需要关注历史上下文。如果每一步都重新计算全部历史 token 的 Key 和 Value，计算代价会非常高；KV Cache 的作用就是把历史 K/V 缓存下来，每步只计算新增 token 的 K/V。</p>
 <pre><code class="language-text">KV Cache 大小 = 2 × num_layers × num_kv_heads × head_dim × seq_len × dtype_bytes</code></pre>
 <p>公式中的 <code>2</code> 分别代表 Key 和 Value。KV Cache 随序列长度、batch size 和 KV head 数量线性增长，是长上下文和高并发推理的核心显存压力来源。</p>
@@ -375,7 +483,7 @@
 <div class="qa-a"><p>它增加了 block table 查询和非连续 block 访问的管理复杂度，但换来更高的显存利用率和更大的可运行 batch。在服务场景中，吞吐瓶颈往往来自 KV Cache 容量和调度空洞，而不是单次 attention 的极限 kernel 性能，所以整体收益通常更大。</p></div>
 </div>
 <h2>参考资料</h2>
-<ul><li>vLLM 官方 Anatomy 文章：系统性解释 scheduler、PagedAttention、continuous batching、chunked prefill、speculative decoding 和 disaggregated P/D。</li><li>vLLM internals 资料：从 block pool、KV cache manager 和 scheduler 角度解释 PagedAttention 的运行方式。</li></ul></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-2" aria-labelledby="llm-inference-tabs-panel-3-sub-2" hidden><div class="card card-d">
+<ul><li>vLLM 官方 Anatomy 文章：系统性解释 scheduler、PagedAttention、continuous batching、chunked prefill、speculative decoding 和 disaggregated P/D。</li><li>vLLM internals 资料：从 block pool、KV cache manager 和 scheduler 角度解释 PagedAttention 的运行方式。</li></ul></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-2" aria-labelledby="llm-inference-tabs-panel-4-sub-2" hidden><div class="card card-d">
 <h3>单 token KV Cache 到底多大：Llama-2-70B 实算</h3>
 <p>KV Cache 大小公式：</p>
 <p>$$\text{每 token 字节数} = \text{layers} \times \text{kv\_heads} \times \text{head\_dim} \times 2 \times \text{bytes}$$</p>
@@ -442,7 +550,7 @@
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 为什么 KV Cache 量化比权重量化更需要小心？</div>
 <div class="qa-a"><p>不能笼统说 KV 一定比权重量化更敏感。K 的误差可能改变注意力分布，V 的误差影响加权输出，而权重量化也影响每一步前向。需要在目标上下文长度和任务上比较质量、显存与延迟，结合量化尺度、异常值和后端支持选择精度，不能默认 INT8 无损或 INT4 必然不可用。</p></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-3" aria-labelledby="llm-inference-tabs-panel-3-sub-3" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-3" aria-labelledby="llm-inference-tabs-panel-4-sub-3" hidden><div class="card card-m">
 <h3>核心机制</h3>
 <p>PagedAttention <strong>不是一种 attention 算法</strong>，而是 vLLM 给 KV Cache 设计的一套<strong>“虚拟内存”管理系统</strong>。它把 KV Cache 切成固定大小的小块（block），让一个请求逻辑上看到连续的 token 序列，物理显存里却可以散落在任意位置——和操作系统用分页管理内存是同一个思路。</p>
 <div class="qa-summary">类比PagedAttention 之于 KV Cache，就像操作系统分页之于进程内存。</div>
@@ -588,7 +696,7 @@
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 物理 block 不连续，attention 计算会不会变慢或出错？</div>
 <div class="qa-a"><p>不会出错：kernel 读 KV 时先查 block table 找到每个逻辑块对应的物理 block，再去取数，逻辑顺序由映射保证。性能上确实多了查表和非连续访问的开销，但服务场景的瓶颈通常是 KV Cache 容量和调度空洞，而不是单次 attention 的极限带宽，所以换来更高并发和吞吐是划算的。</p></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-4" aria-labelledby="llm-inference-tabs-panel-3-sub-4" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-4" aria-labelledby="llm-inference-tabs-panel-4-sub-4" hidden><div class="card card-m">
 <h3>核心机制</h3>
 <p>FlashAttention <strong>不减少 attention 的计算量（FLOPs 一点没少，甚至略增）</strong>，它减少的是 GPU 显存（HBM）的读写次数。因为标准 attention 是 <strong>memory-bound</strong>——瓶颈在搬数据而不是算数据，所以“少搬数据”比“少算”更能加速。它是<strong>精确</strong>的，结果和标准 attention 完全一致，不是近似。</p>
 <div class="qa-summary">记忆口径：不省计算、只省 HBM 读写；精确而非近似；手段是 tiling + online softmax + kernel fusion。</div>
@@ -752,13 +860,13 @@
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: online softmax 为什么能让 attention 增量计算？</div>
 <div class="qa-a"><p>普通 softmax 要先看到一整行分数才能算分母（所有 exp 之和）和最大值。online softmax 维护“当前见过的最大值”和“当前累计分母”，每来一个新块就按数值稳定的方式更新这两个量，并对已累加的输出做相应 rescale。这样不需要先凑齐整行，就能一块一块累加出和标准 softmax 完全相同的结果——这是中间矩阵不必落 HBM 的数学前提。</p></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-5" aria-labelledby="llm-inference-tabs-panel-3-sub-5" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-5" aria-labelledby="llm-inference-tabs-panel-4-sub-5" hidden><div class="card card-m">
 <h3>FlashAttention V1 的三个特性</h3>
 <table>
 <tr><th>特性</th><th>含义</th></tr>
 <tr><td>Fast（IO-Awareness）计算快</td><td>它没有减少总计算量（FLOPs），而是发现卡点不在算力而在显存读写。通过分块计算（tiling）和核函数融合（kernel fusion）降低对 HBM 的访问次数，从而加快整体速度。这种思路被称为 IO-Awareness。</td></tr>
 <tr><td>Memory-Efficient 省显存</td><td>标准 attention 前向要计算并保存 N×N 注意力矩阵，反向再读取做梯度，造成 O(N²) 存储压力。FlashAttention 用 online softmax 避开保存完整矩阵，把存储压力降到 O(N)。</td></tr>
-<tr><td>Exact 精确</td><td>之前的加速方法（如稀疏 attention）是近似，结果不等于标准 attention。FlashAttention 的结果与标准 attention 完全等同。</td></tr>
+<tr><td>Exact 精确</td><td>之前的加速方法（如稀疏 attention）是近似，结果不等于标准 attention。它计算相同的稠密注意力，浮点舍入可能有差异。</td></tr>
 </table>
 <div class="qa-summary">面试口径：FlashAttention 不减少计算量，而是减少 HBM 读写；它是精确的，不是近似的；核心手段是分块 + online softmax + kernel fusion。</div>
 </div>
@@ -781,24 +889,13 @@
 </ul>
 </div>
 <div class="card card-m">
-<h3>vLLM 抢占（preemption）：显存打满了怎么办</h3>
-<p>动态分配显存能同时处理更多 prompt，但没有为每个 prompt 预留充足空间。如果某一刻显存被打满、而所有 prompt 都还没推理完，vLLM 的处理策略：</p>
-<ol>
-<li><strong>FCFS（First-Come-First-Serve）</strong>：优先处理最早到来的请求。</li>
-<li><strong>抢占后到请求</strong>：GPU 资源不足时，为让先来的请求尽快完成，vLLM 对后到的请求执行&quot;抢占&quot;，暂时终止它们的执行。</li>
-<li>一旦决定抢占，vLLM 会<strong>暂停处理新到来的请求</strong>，把被抢占请求的 KV block 全部 swap 到 CPU，交换完成后才继续处理新请求。</li>
-<li>当 GPU 资源充足时，把 CPU 上的 KV block 重新加载回 GPU，恢复被抢占请求（或走 recomputation 重算）。</li>
-</ol>
-</div>
-<div class="card card-w">
-<h3>vLLM Swapping 策略：释放哪些、放到哪里</h3>
-<p><strong>问题 1：该释放哪些 KV cache？</strong> 一个请求可能对应多个 block，理论上可以释放部分、全部，或预测低频 block 释放（实现难、性价比低）。vLLM 采取 <strong>all-or-nothing 策略</strong>：释放被抢占请求的<strong>所有</strong> block。</p>
-<p><strong>问题 2：释放到哪里？</strong> 直接丢弃太浪费，vLLM 把这些 KV block 从 GPU <strong>swap 到 CPU</strong>，等 GPU 显存充足时再从 CPU 重载回来。</p>
+<h3>KV 空间不足时，运行中的请求如何继续？</h3>
+<p>新请求可以等。正在生成的请求需要不断追加 KV，如果下一块申请失败，调度器可能必须腾出空间。以 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L254-L288">vLLM v0.11.0 的 V1 调度器</a>为例，它会释放选中请求持有的块，把计算进度重置并放回等待队列。普通先来先服务和显式优先级策略的选择规则不同。</p>
+<p>恢复时用保留的输入和输出 token ID 重建状态。前缀仍能命中就能少算一部分。多个请求引用同一块时，只有最后一份引用释放后该块才重新可用。</p>
 </div>
 <div class="card card-s">
-<h3>vLLM Recomputation 策略</h3>
-<p>知道 swapping 后，重计算就好理解了：对于某些任务（比如 parallel sampling 中并行采样数 n=1 的任务），被抢占时可以<strong>不做 swap，而是直接释放它们的物理块</strong>，把请求重新放回等待队列，等资源充足时<strong>从 prefill 阶段重新开始推理</strong>。</p>
-<div class="qa-summary">Swapping 用&quot;空间换时间&quot;（KV 搬到 CPU 再搬回），Recomputation 用&quot;时间换空间&quot;（丢掉 KV 重新算）。vLLM 根据请求特征选择更划算的一种。</div>
+<h3>早期换出策略和重算的成本</h3>
+<p>换出把 KV 从设备搬到主机，恢复时再搬回，成本取决于字节量、主机容量以及可用链路带宽。重算则消耗模型执行时间。估算比较时要扣除可复用的前缀，并考虑传输能否重叠。上面的 V1 抢占路径使用重算，不能根据早期换出设计假定它会自动比较两种代价。</p>
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: LLM 推理有什么瓶颈？</div>
@@ -806,8 +903,8 @@
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: vLLM swapping 和 recomputation 怎么选？</div>
-<div class="qa-a"><p>Swapping 把被抢占请求的全部 KV block（all-or-nothing）搬到 CPU 内存，恢复时再搬回 GPU，适合 KV 较大、重算代价高的情况。Recomputation 直接丢弃 KV，把请求放回等待队列从 prefill 重算，适合 KV 较小、重算便宜的情况（如 n=1 的采样）。本质是空间换时间 vs 时间换空间的权衡。</p></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-6" aria-labelledby="llm-inference-tabs-panel-3-sub-6" hidden><h2>缓存内容与计算过程</h2>
+<div class="qa-a"><p>若需要搬出再搬回 1 GiB 状态，单向有效带宽 25 GB/s，完全串行的两次传输约 86 ms。拿这个时间和未命中部分的重算时间比较，才能判断哪种方案划算。还要先确认部署版本和后端实际支持哪条路径。</p></div>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-6" aria-labelledby="llm-inference-tabs-panel-4-sub-6" hidden><h2>缓存内容与计算过程</h2>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q1：KV Cache 缓存什么？为什么通常不缓存 Q？</div>
 <div class="qa-a"><p>在标准因果自注意力中，每层保存历史 token 的 Key 和 Value。生成新 token 时，新 Q 与历史 K 计算注意力，再对历史 V 加权；历史 Q 不参与这个新位置的输出，所以通常无需为后续生成保存。</p><p><strong>追问：历史 K/V 为什么可以复用？</strong>因果 mask 使过去位置看不到未来 token；模型权重、位置编码和输入前缀不变时，追加 token 不会改变过去位置的 K/V。</p></div>
@@ -844,7 +941,7 @@
 <div class="qa-q">Q8：KV 量化是不是显存减半、速度就翻倍？</div>
 <div class="qa-a"><p>从 16 bit 改到 8 bit，理想 KV 数据部分减半；实际还要计入 scale、对齐和临时缓冲。速度取决于是否受 KV 带宽限制、解量化是否融合、kernel 支持和 batch 大小。若主要耗时在权重读取或通信，收益可能有限。</p><p><strong>追问：如何验证质量？</strong>对比长短上下文、检索和生成任务，检查指标与尾延迟。K 的误差会改变注意力权重，V 的误差改变加权结果；权重量化也会影响每一步前向，不能声称它的误差只发生一次。</p></div>
 </div>
-<p>实现支持与量化尺度说明参见 <a href="https://docs.vllm.ai/en/latest/features/quantization/quantized_kvcache/">vLLM Quantized KV Cache</a>。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-3-subpanel-7" aria-labelledby="llm-inference-tabs-panel-3-sub-7" hidden><h2>前缀复用与请求隔离</h2>
+<p>实现支持与量化尺度说明参见 <a href="https://docs.vllm.ai/en/latest/features/quantization/quantized_kvcache/">vLLM Quantized KV Cache</a>。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-7" aria-labelledby="llm-inference-tabs-panel-4-sub-7" hidden><h2>前缀复用与请求隔离</h2>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q1：相同文本就能共享 KV 吗？命中后 Decode 也会变快吗？</div>
 <div class="qa-a"><p>需要是相同的有效前缀，并匹配模型版本、LoRA、token、位置与相关输入。相同文本放在不同前文后面，其隐藏状态可能不同；多模态占位 token 一样也不意味着图片相同。命中主要省掉已缓存前缀的 prefill，后续 decode 仍需关注这些历史位置。</p><p><strong>追问：多 Agent 用同一个模型就能共享上下文吗？</strong>不能。模型权重可以共享，只有满足上述条件的前缀 KV 才可复用；各 Agent 的私有历史和生成分支应保持独立。</p></div>
@@ -879,7 +976,7 @@
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q8：如何证明自己的 KV 管理方案正确且有效？</div>
 <div class="qa-a"><p>固定模型、请求 trace、到达速率和输出限制，对比连续分配或现有分页基线，分别测峰值物理显存、有效并发、TTFT/ITL 分位数、完成请求量和失败率。把前缀复用、分页、量化、offload 分开做消融，避免把多个优化收益全归给一个模块。</p><p><strong>正确性追问：</strong>覆盖分支生成、取消、块重复释放、模型版本切换和传输中断；检查引用数与容量不变量。无损管理方案比较同一数值条件下的 logits 或允许误差，量化方案另做质量评测。随机采样时不能只凭最终文字不同判断缓存出错。</p></div>
-</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::05-kv-cache-attention-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::05-kv-cache-attention-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="2"><span class="tab-step-label">上一篇</span><span class="tab-step-title">Prefill 与 Decode</span></button><button type="button" class="tab-step tab-step-next" data-step-target="4"><span class="tab-step-label">下一篇</span><span class="tab-step-title">性能与优化</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-4" aria-labelledby="llm-inference-tabs-tab-4" data-mid="llm-inference-tabs::06-performance-bottlenecks-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>性能与优化</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-1" aria-controls="llm-inference-tabs-panel-4-subpanel-1" aria-selected="true" title="指标与瓶颈总览"><span class="subtab-title">指标与瓶颈总览</span><span class="subtab-desc">TTFT、TPOT、吞吐、显存与利用率的端到端解释</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-2" aria-controls="llm-inference-tabs-panel-4-subpanel-2" aria-selected="false" title="Decode 为何 Memory-bound"><span class="subtab-title">Decode 为何 Memory-bound</span><span class="subtab-desc">70B FP16 batch=1 Decode 的 FLOPs、访存量和算术强度实算</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-3" aria-controls="llm-inference-tabs-panel-4-subpanel-3" aria-selected="false" title="逐算子 Bound 分类"><span class="subtab-title">逐算子 Bound 分类</span><span class="subtab-desc">QKV、FFN、Softmax、Norm 和 KV Cache 在 Prefill/Decode 的瓶颈差异</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-4" aria-controls="llm-inference-tabs-panel-4-subpanel-4" aria-selected="false" title="优化技术概览"><span class="subtab-title">优化技术概览</span><span class="subtab-desc">Batching、量化、投机解码、Prefix Cache</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-5" aria-controls="llm-inference-tabs-panel-4-subpanel-5" aria-selected="false" title="投机解码"><span class="subtab-title">投机解码</span><span class="subtab-desc">Draft+Verify、拒绝采样、Medusa/EAGLE/Lookahead、Tree Attention</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-4-sub-6" aria-controls="llm-inference-tabs-panel-4-subpanel-6" aria-selected="false" title="模型量化"><span class="subtab-title">模型量化</span><span class="subtab-desc">W4A16/W8A8、GPTQ/AWQ/SmoothQuant/FP8、per-tensor/channel/group、KV cache 量化</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-1" aria-labelledby="llm-inference-tabs-panel-4-sub-1" ><div class="card card-m">
+</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::05-kv-cache-attention-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::05-kv-cache-attention-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="3"><span class="tab-step-label">上一篇</span><span class="tab-step-title">Prefill 与 Decode</span></button><button type="button" class="tab-step tab-step-next" data-step-target="5"><span class="tab-step-label">下一篇</span><span class="tab-step-title">性能与优化</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-5" aria-labelledby="llm-inference-tabs-tab-5" data-mid="llm-inference-tabs::06-performance-bottlenecks-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>性能与优化</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-1" aria-controls="llm-inference-tabs-panel-5-subpanel-1" aria-selected="true" title="指标与瓶颈总览"><span class="subtab-title">指标与瓶颈总览</span><span class="subtab-desc">TTFT、TPOT、吞吐、显存与利用率的端到端解释</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-2" aria-controls="llm-inference-tabs-panel-5-subpanel-2" aria-selected="false" title="Decode 为何 Memory-bound"><span class="subtab-title">Decode 为何 Memory-bound</span><span class="subtab-desc">70B FP16 batch=1 Decode 的 FLOPs、访存量和算术强度实算</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-3" aria-controls="llm-inference-tabs-panel-5-subpanel-3" aria-selected="false" title="逐算子 Bound 分类"><span class="subtab-title">逐算子 Bound 分类</span><span class="subtab-desc">QKV、FFN、Softmax、Norm 和 KV Cache 在 Prefill/Decode 的瓶颈差异</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-4" aria-controls="llm-inference-tabs-panel-5-subpanel-4" aria-selected="false" title="优化技术概览"><span class="subtab-title">优化技术概览</span><span class="subtab-desc">Batching、量化、投机解码、Prefix Cache</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-5" aria-controls="llm-inference-tabs-panel-5-subpanel-5" aria-selected="false" title="投机解码"><span class="subtab-title">投机解码</span><span class="subtab-desc">Draft+Verify、拒绝采样、Medusa/EAGLE/Lookahead、Tree Attention</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-6" aria-controls="llm-inference-tabs-panel-5-subpanel-6" aria-selected="false" title="模型量化"><span class="subtab-title">模型量化</span><span class="subtab-desc">W4A16/W8A8、GPTQ/AWQ/SmoothQuant/FP8、per-tensor/channel/group、KV cache 量化</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-1" aria-labelledby="llm-inference-tabs-panel-5-sub-1" ><div class="card card-m">
 <h3>性能指标与瓶颈：先分清 TTFT、TPOT 和吞吐</h3>
 <p>LLM 推理性能不能只看 QPS。在线服务通常同时关注首 token 延迟、每 token 延迟、端到端延迟、吞吐、显存占用和稳定性。不同指标对应不同瓶颈：prefill 更偏计算密集，decode 更偏访存和 KV cache 读取。</p>
 </div>
@@ -902,7 +999,7 @@
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 为什么 prefill 和 decode 的瓶颈不同？</div>
 <div class="qa-a"><p><strong>回答思路：</strong>从计算形态和内存访问形态解释。</p><div class="qa-section"><div class="qa-section-title">Prefill</div><p>Prefill 一次处理整段 prompt，可以形成较大的矩阵乘，GPU 算力利用更高，通常偏 compute-bound。</p></div><div class="qa-section"><div class="qa-section-title">Decode</div><p>Decode 每次只生成一个 token，但要读取历史 KV cache，batch 小时矩阵规模小，常偏 memory-bound。</p></div><div class="qa-summary">面试口径：prefill 看首 token 和算力，decode 看逐 token 延迟和 KV cache 访存。</div></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-2" aria-labelledby="llm-inference-tabs-panel-4-sub-2" hidden><h2>70B FP16 实算</h2>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-2" aria-labelledby="llm-inference-tabs-panel-5-sub-2" hidden><h2>70B FP16 实算</h2>
 <p>以 70B、FP16、Batch=1、生成一个 Token 为例，先忽略 KV Cache 和其他中间结果，只看权重：</p>
 <div class="table-scroll"><table>
 <tr><th>项目</th><th>计算</th></tr>
@@ -932,7 +1029,7 @@
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 这道题面试中如何概括？</div>
 <div class="qa-a"><p>70B FP16、Batch=1 每生成一个 Token 约做 140 GFLOPs，却要读约 140 GB 权重，算术强度只有约 1 FLOP/Byte，远低于 GPU 的机器平衡点，所以 Decode 主要受 HBM 带宽限制；增大 Batch、量化权重和压缩 KV Cache都是在提高复用或减少搬运。</p></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-3" aria-labelledby="llm-inference-tabs-panel-4-sub-3" hidden><h2>逐算子分类</h2>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-3" aria-labelledby="llm-inference-tabs-panel-5-sub-3" hidden><h2>逐算子分类</h2>
 <div class="table-scroll"><table>
 <tr><th>组件</th><th>Prefill</th><th>小 Batch Decode</th><th>原因</th></tr>
 <tr><td>QKV / 输出投影</td><td>多偏 Compute-bound</td><td>多偏 Memory-bound</td><td>Decode 的 GEMM 变“瘦”，权重复用低</td></tr>
@@ -955,7 +1052,7 @@
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 为什么长上下文会让 Decode 越来越慢？</div>
 <div class="qa-a"><p>每生成一个 Token，Attention 都要读取历史 K/V。上下文变长后，KV Cache 的读取量近似线性增加，单步 Decode 的带宽压力随之增大；因此需要 GQA/MQA、KV 量化、分页管理和更好的调度。</p></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-4" aria-labelledby="llm-inference-tabs-panel-4-sub-4" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-4" aria-labelledby="llm-inference-tabs-panel-5-sub-4" hidden><div class="card card-m">
 <h3>优化技术：用显存、带宽和调度换延迟/吞吐</h3>
 <p>LLM 推理优化不是单一技巧，而是围绕三类资源做权衡：算力、显存和调度队列。高频优化包括 batching、KV cache 管理、量化、投机解码、prefix cache、并行切分和 prefill/decode 分离。</p>
 </div>
@@ -1036,7 +1133,7 @@
 <li>vLLM 官方 Anatomy 文章：覆盖 scheduler、PagedAttention、continuous batching、chunked prefill、prefix cache、speculative decoding 和 disaggregated P/D。</li>
 <li>vLLM internals 资料：解释 waiting/running 队列、SchedulerOutput、KV block pool 和 continuous batching 的具体机制。</li>
 </ul>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-5" aria-labelledby="llm-inference-tabs-panel-4-sub-5" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-5" aria-labelledby="llm-inference-tabs-panel-5-sub-5" hidden><div class="card card-m">
 <h3>核心洞察：Autoregressive Decode 为什么慢</h3>
 <p>LLM 推理分两阶段：prefill（处理输入 prompt，一次 forward 算完所有 token）和 decode（自回归逐个生成输出 token）。<strong>Decode 阶段是典型的 memory-bound 场景</strong>：</p>
 <ul>
@@ -1045,16 +1142,16 @@
 <li>GPU 算力单元大量空闲，时间全花在&quot;等权重从 HBM 搬过来&quot;</li>
 </ul>
 <p>这就是投机解码的机会：既然读一次权重这么贵，能不能&quot;顺便&quot;多验证几个 token？如果验证 k+1 个 token 的代价只比生成 1 个略高，而其中平均有 k 个被接受，那就能获得接近 k 倍的加速。</p>
-<div class="qa-summary">面试口径：decode 的瓶颈不是算，是&quot;读权重&quot;；一次 forward 读完全部权重，如果能在同一次 forward 里验证多个位置，边际成本很低。</div>
+<div class="qa-summary">小批量、权重读取占主导时，多验证几个位置可以分摊权重读取成本。是否加速还要看候选命中和额外计算。</div>
 </div>
 <div class="card card-d">
 <h3>Naive Speculative Decoding 流程</h3>
 <p>最基础的投机解码用一个<strong>小 draft model</strong>（同架构但层数更少/维度更小）和大 target model 配合：</p>
 <ol>
 <li><strong>Draft 阶段</strong>：用小模型自回归生成 k 个候选 token（$x_1, x_2, ..., x_k$）。这 k 步每步只需要读小模型权重，成本很低。</li>
-<li><strong>Verify 阶段</strong>：把 prefix + k 个 draft token 拼在一起，作为长度为 k+1 的序列，喂给大模型做<strong>一次并行 forward pass</strong>，同时得到所有 k+1 个位置的输出分布。</li>
+<li><strong>Verify 阶段</strong>：在已有前缀 KV 的普通稳态下，把尚未处理的最后一个位置与 k 个候选拼成 k+1 个新位置，喂给大模型做<strong>一次并行 forward pass</strong>，同时得到所有 k+1 个位置的输出分布。</li>
 <li><strong>Accept/Reject</strong>：从第一个 draft token 开始逐个检查：如果大模型也&quot;认同&quot;这个 token，就接受；遇到第一个不被接受的位置，在该位置从一个修正后的分布里采样一个 token 作为真正输出，丢弃后面所有 draft token。</li>
-<li><strong>循环</strong>：以新接受的 token 为新 prefix，回到第 1 步。</li>
+<li><strong>循环</strong>：全部接受时还可从目标模型补采一个 token。把本轮确认的输出追加到上下文，丢弃未通过的候选状态，开始下一轮。</li>
 </ol>
 
 <img src="../../../resources/images/llm-inference/speculative-decoding.svg" alt="投机解码：Draft 生成 + Target 并行验证" loading="lazy">
@@ -1066,34 +1163,29 @@
 <p>投机解码不能牺牲输出质量——必须保证最终输出和直接用大模型生成的分布<strong>完全一致</strong>。这靠 rejection sampling 实现：</p>
 <p>设 draft model 在位置 i 的分布为 $p_d(x_i | x_{&lt;i})$，target model 的分布为 $p_t(x_i | x_{&lt;i})$。对于 draft 给出的 token $x_i$：</p>
 <ul>
-<li><strong>接受概率</strong>：$a_i = \min\left(1, \dfrac{p_t(x_i | x_{&lt;i})}{\alpha \cdot p_d(x_i | x_{&lt;i})}\right)$，其中 α 是温度调节因子（通常 α=1）。如果 target 对这个 token 的概率比 draft 高，一定接受；如果 draft 给的概率过高，以概率 $p_t / (\alpha p_d)$ 接受。</li>
-<li><strong>拒绝时的修正分布</strong>：如果拒绝，不能直接用 draft 的 token，而是从<strong>残差分布</strong>采样：$p&#x27;(x) = \dfrac{\max(0,\; p_t(x) - \alpha \cdot p_d(x))}{Z}$，其中 Z 是归一化常数。这个分布就是&quot;target 想要但 draft 没覆盖到的部分&quot;，确保整体分布等价于直接从 target 采样。</li>
+<li><strong>接受概率</strong>：$a_i = \min\left(1, \dfrac{p_t(x_i | x_{&lt;i})}{p_d(x_i | x_{&lt;i})}\right)$，两侧使用各自实际采样分布。如果 target 对这个 token 的概率比 draft 高，一定接受；如果 draft 给的概率过高，以概率 $p_t / p_d$ 接受。</li>
+<li><strong>拒绝时的修正分布</strong>：如果拒绝，不能直接用 draft 的 token，而是从<strong>残差分布</strong>采样：$p&#x27;(x) = \dfrac{\max(0,\; p_t(x) - p_d(x))}{Z}$，其中 Z 是归一化常数。这个分布就是&quot;target 想要但 draft 没覆盖到的部分&quot;，确保整体分布等价于直接从 target 采样。</li>
 </ul>
 
-<pre><code class="language-python">def speculative_sample(p_target, p_draft, draft_token, alpha=1.0):
-    accept_prob = min(1.0, p_target[draft_token] / (alpha * p_draft[draft_token]))
-    if random.random() &lt; accept_prob:
+<pre><code class="language-python">import numpy as np
+
+def speculative_sample(p_target, p_draft, draft_token):
+    accept_prob = min(1.0, p_target[draft_token] / (p_draft[draft_token]))
+    if np.random.random() &lt; accept_prob:
         return draft_token, True  # 接受
     else:
         # 从残差分布采样
-        residual = np.maximum(0, p_target - alpha * p_draft)
+        residual = np.maximum(0, p_target - p_draft)
         residual = residual / residual.sum()
-        return sample_from(residual), False  # 拒绝，用修正分布</code></pre>
+        return np.random.choice(len(residual), p=residual), False  # 拒绝，用修正分布</code></pre>
 
 <div class="qa-summary">直觉：draft 猜得准（target 概率高）就接受；猜错了就从&quot;target 想要但 draft 给低了&quot;的部分补采一个 token。数学上可以严格证明这和直接从 target 采样同分布。</div>
 </div>
 <div class="card card-m">
-<h3>Acceptance Rate 和加速比</h3>
-<p>投机解码的加速比直接取决于<strong>接受率</strong>（acceptance rate）——平均每轮 verify 有多少个 draft token 被接受。设接受率为 β，draft 每步代价为 $c_d$，target 每步代价为 $c_t$，draft 长度为 k：</p>
-<p>$$\text{Speedup} \approx \frac{1}{\dfrac{c_t}{c_t} \cdot \dfrac{1}{\mathbb{E}[\text{accepted tokens}]} + \dfrac{k \cdot c_d}{c_t} \cdot \dfrac{1}{\mathbb{E}[\text{accepted tokens}]}}$$</p>
-<p>简单估算：如果 draft 模型足够小（$c_d \ll c_t$），加速比约等于平均接受 token 数：</p>
-<table>
-<tr><th>Draft 模型质量</th><th>典型接受率</th><th>典型加速比</th></tr>
-<tr><td>同家族小模型（如 7B draft 猜 70B）</td><td>70%~90%</td><td>2~3x</td></tr>
-<tr><td>跨家族 draft 模型</td><td>40%~60%</td><td>1.2~1.8x（可能不划算）</td></tr>
-<tr><td>同模型自推测（Medusa/EAGLE）</td><td>60%~80%</td><td>2~3x</td></tr>
-</table>
-<p>Draft 长度 k 需要调优：k 太小浪费并行容量，k 太大则 draft 生成开销上升且后面 token 接受率递减。常用 k=3~5。</p>
+<h3>为什么候选接受率相同，加速比仍可能不同？</h3>
+<p>假设目标模型单步 10 ms。草稿和验证一起花 18 ms，这一轮确认 2 个候选并补采 1 个，一共得到 3 个输出。直接生成需要 30 ms，理想加速约 1.67 倍。如果只得到 1 个输出，反而慢了 8 ms。</p>
+<p>忽略提前结束和输出上限，若每个位置在前面全被接受的条件下以 0.8 的概率通过，草稿长度 3，平均有效输出数为 1 + 0.8 + 0.8² + 0.8³ = 2.952。加速比估算为平均有效输出数乘直接解码单步时间，再除以草稿、验证、回滚等整轮总时间。验证成本不能固定当成一次普通解码。</p>
+<p>再看分布修正。草稿给 A、B 的概率为 0.8、0.2，目标为 0.5、0.5。A 有 0.5 / 0.8 的概率被接受，B 全部接受。被拒的 0.3 概率质量全部补给 B，最终才是各 0.5。若直接按目标分布重抽，会让 A 多得到 0.15。见<a href="https://arxiv.org/abs/2211.17192">投机采样原论文</a>。</p>
 </div>
 <div class="card card-s">
 <h3>变体一：Medusa——无额外 Draft 模型</h3>
@@ -1180,7 +1272,7 @@ Tree draft:  [prefix] → t1a ── t2a ── t3a
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 投机解码为什么能加速（从 HBM 带宽角度）？</div>
-<div class="qa-a"><p>Autoregressive decode 每步生成 1 个 token，但必须把整个模型的所有权重从 HBM 读一遍。Decode 阶段的算子是 GEMV（矩阵×向量），计算量相对于访存量很小，属于 memory-bound——GPU 算力大量空闲，时间花在等权重传输。投机解码在 verify 阶段，用同样&quot;读一遍大模型权重&quot;的代价，通过一次并行 forward 同时计算 k+1 个位置的输出分布，相当于&quot;顺便&quot;验证 k 个 draft token。因为这 k+1 个位置的计算量相对于&quot;读完全部权重&quot;的带宽代价仍然很小，所以 verify k+1 个 token 的时间只比生成 1 个 token 略多，但如果平均接受 β·k 个 token，就获得了相应的加速比。</p></div>
+<div class="qa-a"><p>密集模型单路生成时，如果每步大部分时间在读权重，一次验证多个候选就能让多个位置共用这次读取。要看同一时间内最终交付了多少有效 token。如果草稿也很贵或大部分候选都被拒，实际可能更慢。</p></div>
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: Medusa 和普通 draft model 方法的区别？</div>
@@ -1188,7 +1280,7 @@ Tree draft:  [prefix] → t1a ── t2a ── t3a
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 拒绝采样（Rejection Sampling）怎么保证输出分布不变？</div>
-<div class="qa-a"><p>数学保证：对于每个 draft token x_i，以 min(1, p_t(x_i)/(α·p_d(x_i))) 的概率接受；如果拒绝，则从残差分布 p&#x27;(x) ∝ max(0, p_t(x) - α·p_d(x)) 采样。可以证明，经过这个 accept/reject 机制后，被接受 token 的边缘分布恰好等于 target 分布 p_t。直觉上：当 draft 分布在某处概率过高（p_d &gt; p_t），rejection 会以相应概率拒绝它；当 draft 分布在某处概率过低（p_d < p_t），被拒绝后残差分布正好补上这些缺失的概率质量，最终两者加起来精确还原 p_t。α=1 时是标准形式。</p></div>
+<div class="qa-a"><p>数学保证：对于每个 draft token x_i，以 min(1, p_t(x_i)/(p_d(x_i))) 的概率接受；如果拒绝，则从残差分布 p&#x27;(x) ∝ max(0, p_t(x) - p_d(x)) 采样。可以证明，经过这个 accept/reject 机制后，包含拒绝后补采的最终 token 分布恰好等于 target 分布 p_t。直觉上：当 draft 分布在某处概率过高（p_d &gt; p_t），rejection 会以相应概率拒绝它；当 draft 分布在某处概率过低（p_d < p_t），被拒绝后残差分布正好补上这些缺失的概率质量，最终两者加起来精确还原 p_t。</p></div>
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 投机解码在 batch 推理时收益为什么下降？</div>
@@ -1197,7 +1289,7 @@ Tree draft:  [prefix] → t1a ── t2a ── t3a
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: Speculative decoding 能用于 chunked prefill 吗？</div>
 <div class="qa-a"><p>投机解码的原理本身不局限于 decode，但在 prefill（包括 chunked prefill）上收益很小：prefill 是 compute-bound 的（矩阵×矩阵运算，算力利用率高），&quot;多读几个 token 一起算&quot;的边际节省不大——因为本来就一次算了很多 token，权重读取成本早已被摊薄。投机解码的核心收益来自 decode 阶段&quot;每步只算 1 个 token 却读完全部权重&quot;的极度不平衡，prefill 不存在这个不平衡，所以基本不用。但 chunked prefill 把长 prompt 分成多块 prefill，可以和 decode 混跑，在系统层面可以协同调度，这是另一回事。</p></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-4-subpanel-6" aria-labelledby="llm-inference-tabs-panel-4-sub-6" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-6" aria-labelledby="llm-inference-tabs-panel-5-sub-6" hidden><div class="card card-m">
 <h3>为什么要量化：显存和带宽的双重压力</h3>
 <p>LLM 推理的显存消耗主要分三块：模型权重、KV cache、激活值。其中模型权重占据固定大头：</p>
 <table>
@@ -1381,9 +1473,268 @@ for each column W[:, i]:
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 量化会影响 prefill 还是 decode 更多？</div>
 <div class="qa-a"><p>分情况：(1) Weight-only 量化（W4A16/W8A16）主要加速 decode，对 prefill 帮助很小甚至略慢。因为 decode 是 memory-bound，权重从 HBM 读取是瓶颈，权重变小直接加速；prefill 是 compute-bound，瓶颈在 GEMM 计算，W4A16 还需要实时反量化可能引入 overhead。(2) Weight-activation 量化（W8A8/FP8）对 prefill 和 decode 都加速，prefill 加速更明显。因为 W8A8 用 INT8/FP8 tensor core 实际做低精度矩阵乘，理论吞吐是 FP16 的 2 倍，对 compute-bound 的 prefill 直接翻倍；decode 阶段也受益于带宽减半。(3) KV cache 量化主要影响长上下文和高并发场景，对 prefill 和 decode 的影响相似（减少 KV 显存占用和读写带宽）。面试回答时要分清楚权重量化的类型，不能笼统说&quot;量化加速推理&quot;。</p></div>
-</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::06-performance-bottlenecks-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::06-performance-bottlenecks-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="3"><span class="tab-step-label">上一篇</span><span class="tab-step-title">KV Cache 与 Attention</span></button><button type="button" class="tab-step tab-step-next" data-step-target="5"><span class="tab-step-label">下一篇</span><span class="tab-step-title">多模型服务与引擎</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-5" aria-labelledby="llm-inference-tabs-tab-5" data-mid="llm-inference-tabs::08-serving-engines-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>多模型服务与引擎</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-1" aria-controls="llm-inference-tabs-panel-5-subpanel-1" aria-selected="true" title="推理引擎对比"><span class="subtab-title">推理引擎对比</span><span class="subtab-desc">AI Infra 视角 · 学习路线 · 13 题面试清单</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-2" aria-controls="llm-inference-tabs-panel-5-subpanel-2" aria-selected="false" title="多 LoRA 服务"><span class="subtab-title">多 LoRA 服务</span><span class="subtab-desc">LoRA 原理、Punica BGMV、S-LoRA、权重管理、vLLM 多 LoRA 配置</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-3" aria-controls="llm-inference-tabs-panel-5-subpanel-3" aria-selected="false" title="系统设计：多模型 LLM 推理"><span class="subtab-title">系统设计：多模型 LLM 推理</span><span class="subtab-desc">模型驻留、内存管理、请求路由、排队策略</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-4" aria-controls="llm-inference-tabs-panel-5-subpanel-4" aria-selected="false" title="系统设计：KV 缓存管理"><span class="subtab-title">系统设计：KV 缓存管理</span><span class="subtab-desc">分页管理、前缀共享、层级存储</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-5" aria-controls="llm-inference-tabs-panel-5-subpanel-5" aria-selected="false" title="部署运维与SLO"><span class="subtab-title">部署运维与SLO</span><span class="subtab-desc">TTFT/TPOT分位数、弹性扩缩容、CUDA Graph、生产Checklist、5 道深度面试题</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-6" aria-controls="llm-inference-tabs-panel-5-subpanel-6" aria-selected="false" title="分布式推理与训推问答"><span class="subtab-title">分布式推理与训推问答</span><span class="subtab-desc">10 道副本选型、PD 分离、KV 传输、混部与版本切换题</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-7" aria-controls="llm-inference-tabs-panel-5-subpanel-7" aria-selected="false" title="KServe 模型服务平台"><span class="subtab-title">KServe 模型服务平台</span><span class="subtab-desc">InferenceService、Runtime、设备准备与上线状态</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-5-sub-8" aria-controls="llm-inference-tabs-panel-5-subpanel-8" aria-selected="false" title="推理服务扩缩容"><span class="subtab-title">推理服务扩缩容</span><span class="subtab-desc">外部指标、冷启动、PD 容量与缩容排空</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-1" aria-labelledby="llm-inference-tabs-panel-5-sub-1" ><div class="card card-m">
+</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::06-performance-bottlenecks-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::06-performance-bottlenecks-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="4"><span class="tab-step-label">上一篇</span><span class="tab-step-title">KV Cache 与 Attention</span></button><button type="button" class="tab-step tab-step-next" data-step-target="6"><span class="tab-step-label">下一篇</span><span class="tab-step-title">vLLM V1 源码</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-6" aria-labelledby="llm-inference-tabs-tab-6" data-mid="llm-inference-tabs::33-vllm-scheduler-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>vLLM V1 源码</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-6-sub-1" aria-controls="llm-inference-tabs-panel-6-subpanel-1" aria-selected="true" title="逐轮调度"><span class="subtab-title">逐轮调度</span><span class="subtab-desc">新问题插入解码批次后，如何分配有限预算</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-6-sub-2" aria-controls="llm-inference-tabs-panel-6-subpanel-2" aria-selected="false" title="缓存块与抢占"><span class="subtab-title">缓存块与抢占</span><span class="subtab-desc">相同提示词的命中边界、引用计数与恢复</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-6-sub-3" aria-controls="llm-inference-tabs-panel-6-subpanel-3" aria-selected="false" title="GPU 批次执行"><span class="subtab-title">GPU 批次执行</span><span class="subtab-desc">手算每条请求的起点、逻辑位置和物理写槽</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-6-subpanel-1" aria-labelledby="llm-inference-tabs-panel-6-sub-1" ><div id="vllm"><h2>为什么三个请求只给两个人返回了结果？</h2></div>
+<p>有两条请求 A、B 正在逐字输出，又来了一条问题 C。C 的输入有 10 个 token，前 4 个已经命中缓存。设这一轮最多处理 6 个 token，序列数和显存够用。开启分块预填充，使用普通自回归解码，无投机、远端缓存、异步占位或额外长输入限制。</p>
+<div class="table-scroll"><table>
+<tr><th>轮次</th><th>A 和 B</th><th>C 做什么</th><th>C 这一轮结束后</th></tr>
+<tr><td>1</td><td>各处理上次生成的 1 个</td><td>命中 4 个，新算位置 4 到 7</td><td>已有 8 个位置的 KV，暂时没有可用答案</td></tr>
+<tr><td>2</td><td>各处理 1 个</td><td>新算位置 8 和 9</td><td>提示词完整，采出第一个新 token</td></tr>
+<tr><td>3</td><td>各处理 1 个</td><td>用刚生成的 token 做下一步</td><td>采出第二个新 token</td></tr>
+</table></div>
+<p>第二轮已知工作量只有 4 个 token。单条普通请求在模型给出下一个 token 前，没法提前知道再下一个输入。剩余预算可以给别的就绪请求。</p>
+<div class="card card-m" data-lab="budget">
+<h3>固定 C 的输入为 10 个 token</h3>
+<p><label>单轮预算 <select name="budget"><option>2</option><option>4</option><option selected>6</option><option>8</option><option>12</option></select></label>　<label>已有解码条数 <select name="active"><option>0</option><option selected>2</option><option>4</option></select></label>　<label>已复用 token <select name="hit"><option>0</option><option selected>4</option><option>8</option></select></label></p>
+<p>每格代表 C 的一个位置。绿色是进入本轮前已有的 KV，蓝色是本轮新算，灰色是仍在等待的位置。</p>
+<div data-result aria-live="polite"></div>
+</div>
+<p>算例中已有请求每轮都排在 C 前面且一直未结束。试着把预算调到 2，再想想为什么只盯着已有用户的流畅程度会让新用户等很久。轮数不等于毫秒数，大批和小批的一轮耗时通常不同。</p>
+<h2>vLLM V1 如何把两种工作统一成一个差值？</h2>
+<p>以 v0.11.0 为例，<a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/engine/core.py#L272-L289">EngineCore.step</a> 依次让调度器做计划、执行器跑模型、调度器消费结果。带批队列的路径可以重叠部分工作。调度器只要知道<strong>序列已经有多长、哪些位置的状态已经算好</strong>，就能算出这轮还欠多少计算。</p>
+<pre><code class="language-python"># 普通文本、无额外占位的简化关系
+known = len(prompt_ids) + len(output_ids)
+pending = known - num_computed_tokens
+scheduled = min(pending, remaining_budget)</code></pre>
+<p>第一轮 C 的差值是 10 − 4 = 6，实际只分到 4。第二轮差值是 10 − 8 = 2。采样后序列已知长度变成 11，已有 KV 仍是 10，下一轮差值自然变成 1。<strong>预填充和解码都能用这个差值描述。</strong></p>
+<h2>真正的三个限制</h2>
+<ol><li><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L179-L258">先遍历 running</a>。分块预填充做到一半的 C 下一轮也在 running 里。这里不能简单理解为先把全系统所有 decode 排完再做 prefill。</li><li><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L335-L482">再看 waiting</a>。新请求要有序列名额。先找已算过的前缀，再看本轮剩多少 token。禁用分块时，大输入可能需要等一个能完整容纳它的机会。</li><li><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/kv_cache_manager.py#L260-L290">给新增位置申请 KV</a>。token 预算管这一轮有多少工作，KV 容量管历史还能留多少，最大序列数管同时有多少条请求。三者任一不足都可能挡住新请求。</li></ol>
+<p><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L634-L650">计划下发后</a>，调度器会推进计数以便组织后续工作。<a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L861-L923">结果回来</a> 再处理实际输出、停止条件和必要的修正。投机候选可能被拒绝，所以源码里“已调度”不能一律当成最终有效输出。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：为什么 8192 个输入 token，命中 8000 后还可能排队？</div>
+<div class="qa-a"><p>只剩 192 个位置要新算，但它仍要占一个并发名额，要保护命中块，还要为新增位置申请空间。如果长请求占满并发，或剩余页不足，低计算量也不能保证马上开跑。</p></div>
+</div>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：怎样在面试里解释连续批处理和分块预填充？</div>
+<div class="qa-a"><p>前者决定哪些请求能在每轮进出，短请求完成后可以马上补进新用户。后者决定一条长输入在这一轮算多少，把一次大计算拆开，降低其他用户被长迭代拖住的风险。</p></div>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-6-subpanel-2" aria-labelledby="llm-inference-tabs-panel-6-sub-2" hidden><h2>请求退出后，显存块还能命中吗？</h2>
+<p>假设每块容纳 4 个 token，请求甲的输入是 <code>ABCD | EFGH | IJ</code>，块表是 <code>[7, 2, 9]</code>。每个字母都是一个 token ID。计算结束后，甲不再占用这些块。只要完整块的缓存索引还在、物理位置未被覆盖，新请求就有机会复用它们。</p>
+<div class="table-scroll"><table>
+<tr><th>发生的事</th><th>块 7 的引用数</th><th>在空闲队列中？</th><th>还能按原前缀找到吗？</th></tr>
+<tr><td>甲正在使用，完整块已有索引</td><td>1</td><td>否</td><td>能</td></tr>
+<tr><td>甲结束</td><td>0</td><td>是</td><td>能</td></tr>
+<tr><td>乙命中并取得引用</td><td>1</td><td>否</td><td>能</td></tr>
+<tr><td>乙结束，块被分给无关内容</td><td>新请求持有</td><td>否</td><td>原索引已失效</td></tr>
+</table></div>
+<p><strong>空闲表示允许重新分配。</strong> 它和“里面还有可用的数据”能同时成立。若甲和乙同时引用同一块，释放甲只会把引用数从 2 减到 1。</p>
+<h2>为什么同一段文字可能一次也没命中？</h2>
+<p>在 vLLM v0.11.0 的普通全注意力 APC（自动前缀缓存）中，块的身份包括前块身份、本块 token 和额外条件。第一个块不同，即使后面某一段完全相同，其历史上下文也变了。模板、前置时间戳、适配器或多模态输入都可能影响复用。<a href="https://docs.vllm.ai/en/stable/design/prefix_caching/">前缀索引设计</a></p>
+<p>更隐蔽的例子是两次输入都恰好为 <code>ABCDEFGH</code>。假设只缓存 KV，仍要获得最后一个位置的输出分数。查找最多覆盖 7 个位置，再向下对齐到 4 的倍数，<strong>只能复用 4 个，末尾 4 个重新算</strong>。若新输入是 <code>ABCDEFGHX</code>，前 8 个都可命中，只需新算 X。多一个 token，实际计算反而更少。<a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/kv_cache_manager.py#L154-L184">命中长度上限</a></p>
+<h2>分配是一次有先后的状态变化</h2>
+<ol><li><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/kv_cache_manager.py#L254-L302">allocate_slots</a> 计算需要占用的块，包含即将从空闲队列重新激活的缓存块。空间不足就返回失败。</li><li><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/block_pool.py#L322-L337">touch</a> 先把命中且引用为零的块从空闲队列取下，再增加引用。这样本次分配不会覆盖刚命中的数据。</li><li><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/block_pool.py#L257-L307">get_new_blocks</a> 从可用块中取出新增块，有旧缓存身份就先移除。<a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/block_pool.py#L338-L354">free_blocks</a> 在请求退出时递减引用，只有归零的块重新进入空闲队列。</li></ol>
+<h2>为什么有时等一等，有时要把正在跑的请求退回去？</h2>
+<p>新用户还没进来，缺空间时可以延迟接纳。已在跑的用户每轮都在增长。若人人都恰好用完最后一格、没人有空间继续，就需要腾位置。</p>
+<p>在 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L254-L288">V1 调度器的运行中请求分配失败路径</a> 中，普通先来先服务策略从运行列表尾部挑请求，优先级策略另行选取。释放受害请求的块，置为 <code>PREEMPTED</code>，已计算计数重置，放回等待队列前端。它已生成的 token ID 保留，恢复时可以再查前缀，补算缺失的 KV。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：一次抢占会把整个提示词重新生成给用户吗？</div>
+<div class="qa-a"><p>不会。恢复时重建的是模型内部状态。已经发出的 token 仍在序列里，模型从已有输出之后继续生成。重算会消耗时间和吞吐，用户更可能看到一次长停顿。</p></div>
+</div>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：为什么释放了一条占 10 块的请求，空闲块只多了 2 块？</div>
+<div class="qa-a"><p>若其中 8 块被其他请求共享，引用没有归零。容量估算应按不同物理块的并集计算，不能把所有请求的逻辑长度直接相加。</p></div>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-6-subpanel-3" aria-labelledby="llm-inference-tabs-panel-6-sub-3" hidden><h2>三条不同长度的请求，GPU 怎么一起算？</h2>
+<p>设 A 已算 5 个位置，B 已算 7 个，C 命中 4 个历史位置。调度器给 A、B 各 1 个新位置，给 C 4 个。为便于演算，按 A、B、C 顺序排，位置从 0 开始，采用普通全注意力、单卡、无投机路径。</p>
+<pre><code class="language-text">本批新输入       A5   B7   C4   C5   C6   C7
+所属请求          0    1    2    2    2    2
+各自在序列的位置  5    7    4    5    6    7
+query_start_loc = [0, 1, 2, 6]
+本轮后序列长度   = [6, 8, 8]</code></pre>
+<p><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/worker/gpu_model_runner.py#L923-L1082">GPUModelRunner._prepare_inputs</a> 把新增位置排成紧凑的一维序列。<code>query_start_loc</code> 是每条请求的起点，最后再加总长度。C 对应区间 <code>[2,6)</code>。线性层可以一起计算这 6 行。注意力后端根据序列边界、位置、块表和因果约束读取历史，C 不会看到 A 或 B 的内容。</p>
+<h2>三张表各回答一个问题</h2>
+<div class="table-scroll"><table>
+<tr><th>元数据</th><th>解释</th><th>例子</th></tr>
+<tr><td>query_start_loc</td><td>这批新输入的哪些行属于 C？</td><td>第 2、3、4、5 行，从 0 编号</td></tr>
+<tr><td>block_table</td><td>C 的历史逻辑块分别存在哪里？</td><td>C 的块表为 [7, 2]，前 4 个位置在块 7</td></tr>
+<tr><td>slot_mapping</td><td>新生成的每行 K、V 应写到哪里？</td><td>C 的新位置全部写入块 2 的四个槽</td></tr>
+</table></div>
+<p>设每块 4 格，A 的块表为 <code>[1, 5]</code>，B 为 <code>[3, 8]</code>，C 为 <code>[7, 2]</code>。用 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/worker/block_table.py#L106-L113">BlockTable.compute_slot_mapping</a> 中的单设备逻辑手算。</p>
+<pre><code class="language-python">def slot(table, position, block_size=4):
+    logical, offset = divmod(position, block_size)
+    return table[logical] * block_size + offset
+
+assert slot([1, 5], 5) == 21
+assert slot([3, 8], 7) == 35
+assert [slot([7, 2], i) for i in range(4, 8)] == [8, 9, 10, 11]</code></pre>
+<p>因此这 6 行的写入槽是 <code>[21, 35, 8, 9, 10, 11]</code>。物理槽按分配结果跳跃。内核仍可用逻辑位置计算因果关系。这里的槽号只标识 token 的存储位置，具体字节地址还取决于层、头、数据类型和后端布局。</p>
+<h2>有六行输出，为什么不能采六个字？</h2>
+<p>普通生成只关心每条序列本次末尾的分数。<a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/worker/gpu_model_runner.py#L1067-L1107">选择隐藏状态</a> 用各段终点减一，得到 <code>[0, 1, 5]</code>。<a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/worker/gpu_model_runner.py#L2327-L2368">计算 logits 并采样</a> 后，若 C 的提示词有 10 个 token，算到位置 7 还差两个。这个中间片段的采样结果不能交给用户，新增的 KV 却要留下。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：为什么分块不会把长问题切成几段互不相关的短问题？</div>
+<div class="qa-a"><p>切开的是一次调度提交的工作量。C 下次从位置 8 继续，用块表找到前 8 个位置的 KV。只要位置、上下文和因果可见性保持一致，模型仍在处理同一条序列。</p></div>
+</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::33-vllm-scheduler-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::33-vllm-scheduler-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="5"><span class="tab-step-label">上一篇</span><span class="tab-step-title">性能与优化</span></button><button type="button" class="tab-step tab-step-next" data-step-target="7"><span class="tab-step-label">下一篇</span><span class="tab-step-title">SGLang 源码</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-7" aria-labelledby="llm-inference-tabs-tab-7" data-mid="llm-inference-tabs::36-sglang-batches-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>SGLang 源码</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-7-sub-1" aria-controls="llm-inference-tabs-panel-7-subpanel-1" aria-selected="true" title="批次构造"><span class="subtab-title">批次构造</span><span class="subtab-desc">追加输入与继续解码什么时候同批运行</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-7-sub-2" aria-controls="llm-inference-tabs-panel-7-subpanel-2" aria-selected="false" title="前缀树与 KV 池"><span class="subtab-title">前缀树与 KV 池</span><span class="subtab-desc">沿公共前缀拆节点，比较两种引擎的复用粒度</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-7-sub-3" aria-controls="llm-inference-tabs-panel-7-subpanel-3" aria-selected="false" title="准入与回收"><span class="subtab-title">准入与回收</span><span class="subtab-desc">为什么命中缓存后，调度器还要再检查一次容量</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-7-sub-4" aria-controls="llm-inference-tabs-panel-7-subpanel-4" aria-selected="false" title="重叠执行与撤回"><span class="subtab-title">重叠执行与撤回</span><span class="subtab-desc">如何隐藏主机开销，生成超出预计后如何恢复</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-7-subpanel-1" aria-labelledby="llm-inference-tabs-panel-7-sub-1" ><div id="sglang"><h2>同样两个人在生成，第三个人带着长问题进来了</h2></div>
+<p>A、B 正在解码，C 有 10 个输入 token，前 4 个命中缓存，剩 6 个。设 C 这一轮实际可获得 4 个新输入位置，容量足够。<strong>SGLang 里的 EXTEND 表示在已有前缀后追加一段计算。</strong> 没有前缀时就是从头预填充。DECODE 则是通常每条序列推进一个位置。</p>
+<p>以 SGLang v0.5.5 的普通文本请求、单流水线阶段、无投机路径为例。下面两种执行都可能发生。</p>
+<div class="table-scroll"><table>
+<tr><th>轮次</th><th>不混合，且每轮预填充均获准</th><th>打开混合且条件满足</th></tr>
+<tr><td>1</td><td>C 算位置 4 到 7，A、B 等待</td><td>C 算 4 到 7，A、B 各前进 1</td></tr>
+<tr><td>2</td><td>C 算 8、9 并采到首个输出</td><td>C 完成输入，A、B 各前进 1</td></tr>
+<tr><td>3</td><td>C 加入 A、B，三条一起解码</td><td>三条一起解码</td></tr>
+</table></div>
+<p>这里 4 是扣除相应开销后给 C 的额度。<strong>分块决定 C 被切多长，混合决定 A、B 能否同行。</strong> 两个开关解决不同问题，不能把 vLLM 的单轮 token 预算直接当成 SGLang 的分块参数。</p>
+<h2>一次请求要经过哪些对象？</h2>
+<div class="flow flow-long" role="list"><div class="flow-step"><div class="flow-index">01</div><div class="flow-title">TokenizerManager</div><div class="flow-desc">接收生成请求，分词后发送给调度器。使用工具模板时，实际 token 才决定前缀能否命中。</div></div><div class="flow-step"><div class="flow-index">02</div><div class="flow-title">Req</div><div class="flow-desc">持有这条请求的输入、输出、已命中位置和采样设置。调度器把合适的请求放入等待队列。</div></div><div class="flow-step"><div class="flow-index">03</div><div class="flow-title">ScheduleBatch</div><div class="flow-desc">CPU 选择这一轮有哪些请求，区分追加输入和继续生成，准备请求槽位、序列长度与新 KV 的写入位置。</div></div><div class="flow-step"><div class="flow-index">04</div><div class="flow-title">ModelWorkerBatch 与 ForwardBatch</div><div class="flow-desc">前者把执行所需字段交给模型工作进程。后者整理前向传播需要的设备张量、位置与注意力元数据。</div></div><div class="flow-step"><div class="flow-index">05</div><div class="flow-title">ModelRunner</div><div class="flow-desc">选择可用的图重放或常规执行路径，模型工作进程获得输出并采样。调度器处理结果、结束条件和资源回收。</div></div></div>
+<p>用对象名称区分三件事很有用。单个请求跨很多轮存活，批次只描述本次执行，物理 KV 还可能在请求结束后被其他请求复用。</p>
+<h2>调度器从哪选下一批？</h2>
+<p><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L958-L976">普通循环</a> 接收新消息、处理请求、选择批次、运行、处理结果。<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L1630-L1686">get_next_batch_to_run</a> 会处理上一批的结果状态，保留还没预填完的分段请求，把可继续生成的请求合入运行批。接着尝试构造新预填充批。如果没有合适的新批，再更新运行中的解码批。</p>
+<p><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L1870-L1888">混合分支</a> 要求启用混合、有正在解码的请求、两边都不要求返回 logprob 等。满足时先给旧批准备解码输入，再并入新批。这个版本中，请求额外的逐 token 概率可能改变批次构造，连带改变性能。</p>
+<p>源码可对照 <a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/tokenizer_manager.py#L405-L445">输入处理</a>、<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_batch.py#L1201-L1220">构造追加输入</a>、<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/tp_worker.py#L343-L359">工作进程接收批次</a>、<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/model_executor/forward_batch_info.py#L322-L351">ForwardBatch</a>、<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/model_executor/model_runner.py#L2173-L2220">前向分派</a>。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：已经缓存了前 4 个 token，还要把这 4 个重新送进模型吗？</div>
+<div class="qa-a"><p>通常只把后 6 个作为新输入，前 4 个通过 KV 索引参与注意力。若分两次追加，第二次还能读到第一次算好的中间状态。不需要再次把前 4 个做一次线性投影。</p></div>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-7-subpanel-2" aria-labelledby="llm-inference-tabs-panel-7-sub-2" hidden><div id="radix"><h2>相同的文档，两次问法只差最后几句</h2></div>
+<p>假设已经算好 <code>ABCDEF</code>，物理 KV 槽依次为 <code>[21, 8, 9, 17, 3, 40]</code>。现在新问题是 <code>ABCDXY</code>。以普通全注意力、每页一个 token、相同模型和额外标识为例。字母代表分词后的编号。</p>
+<pre><code class="language-text">原来    根 ── ABCDEF [21, 8, 9, 17, 3, 40]
+
+查找    根 ── ABCD [21, 8, 9, 17] ── EF [3, 40]
+
+插入    根 ── ABCD [21, 8, 9, 17] ┬── EF [3, 40]
+                                    └── XY [12, 6]</code></pre>
+<p>压缩前缀树（Radix Tree）把连续、没有分叉的路径合在一个节点里。<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/radix_cache.py#L563-L586">查找</a> 发现前 4 个相同、后面分叉，就在中间<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/radix_cache.py#L588-L605">拆节点</a>。这里只切分 token 序列和槽位索引。<strong>不会为了拆树，重新复制所有层的 K、V 张量。</strong> 新分支的 KV 等 XY 真正算出来后才有。</p>
+<h2>树、请求表和 KV 池各存什么？</h2>
+<div class="table-scroll"><table>
+<tr><th>结构</th><th>用上面的请求读一遍</th></tr>
+<tr><td>RadixCache</td><td>按 token 前缀查到 ABCD 对应的索引和最后命中的树节点</td></tr>
+<tr><td>ReqToTokenPool</td><td>假设新请求占第 5 行，这一行前六项变为 [21, 8, 9, 17, 12, 6]</td></tr>
+<tr><td>KV 分配器</td><td>负责哪些槽可分配、哪些可回收，新后缀向它申请位置</td></tr>
+<tr><td>实际 KV 池</td><td>各层的 K、V 张量。注意力后端根据索引取数并写入新位置</td></tr>
+</table></div>
+<p><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_batch.py#L716-L741">Req.init_next_round_input</a> 用原始输入加已有输出组成 <code>fill_ids</code>，查前缀得到 <code>prefix_indices</code>。两者长度之差就是需要继续计算的 <code>extend_input_len</code>。随后由<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/memory_pool.py#L79-L116">请求表</a>和<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/memory_pool.py#L554-L595">各层 KV 存储</a>把逻辑位置接到真实张量上。</p>
+<div class="card card-m" data-lab="prefix">
+<h3>同一段历史，能省下多少次新计算？</h3>
+<p>旧缓存包含 12 个连续位置。新请求从头开始与它相同，超出公共部分后分叉。只考虑普通本地完整页，无额外概率输出。绿色为复用，蓝色为新算。格子间的宽空隙对应块或页的边界。</p>
+<p><label>新输入长度 <select name="length"><option>8</option><option>9</option><option selected>12</option><option>13</option></select></label>　<label>共同前缀上限 <select name="shared"><option>0</option><option>4</option><option selected>7</option><option>8</option><option>12</option></select></label></p>
+<p><label>vLLM 块长 <select name="block"><option>2</option><option selected>4</option></select></label>　<label>SGLang 页长 <select name="page"><option selected>1</option><option>2</option><option>4</option></select></label></p>
+<div data-result aria-live="polite"></div>
+</div>
+<p>这些是演示粒度，具体后端对块长和页长有自己的约束。两种实现都先保留产生末位输出所需的位置，再按粒度取整。共同前缀长 7，块长 4 可复用 4 个，页长 1 可以复用 7 个。将两边都设成 4，差异就消失了。<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/radix_cache.py#L297-L316">SGLang 页对齐</a> 与 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/kv_cache_manager.py#L172-L184">vLLM 命中上限</a> 可交叉核对。</p>
+<h2>为什么有时刚算出来的槽又被释放了？</h2>
+<p>如果两个请求近乎同时进入，查找时都没发现对方的后缀，可能分别算出了两份相同 KV。第一个先插入树，第二个插入时发现已有更长的共享路径。<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/radix_cache.py#L425-L453">cache_unfinished_req</a> 会释放重复的槽，重新匹配，并把请求表对应区间改指树中已有的位置。页尾暂时不够一页的部分还需要单独跟踪。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：为什么文字里出现同样的代码片段，却未必可以复用？</div>
+<div class="qa-a"><p>普通因果模型里的代码片段已经受前面内容影响。只有从开头连续一致、额外标识兼容并且缓存还在，才能沿树找到可复用的状态。把每次都变的时间戳放在长文档前面，可能使整个长前缀失效。</p></div>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-7-subpanel-3" aria-labelledby="llm-inference-tabs-panel-7-sub-3" hidden><h2>缓存明明命中了，为什么还在等？</h2>
+<p>一条请求复用了 12 个位置，既省了计算，也使这 12 个位置在使用期间不能被别人拿走。SGLang 的调度器要同时回答两个问题。现在能算多少新输入？把它接进来后，还有多少可用位置支撑接下来的生成？</p>
+<p>以 v0.5.5 普通全注意力、页长 1、无主机缓存或投机为例。<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_policy.py#L367-L396">PrefillAdder</a> 从空闲槽和可淘汰槽中扣掉给在跑请求未来增长的估计。它是准入账本，尚未为每个还没生成的 token 实际分配一个槽。</p>
+<div class="table-scroll"><table>
+<tr><th>操作</th><th>空闲</th><th>可淘汰</th><th>预估已承诺</th><th>剩余估算</th></tr>
+<tr><td>初始</td><td>20</td><td>20</td><td>8</td><td>32</td></tr>
+<tr><td>新请求保护 12 个原本可淘汰的位置</td><td>20</td><td>8</td><td>8</td><td>20</td></tr>
+</table></div>
+<p>假设新请求另有 6 个未命中的输入，还允许生成 16 个 token。忽略截断上限等额外条件，需要按 22 个位置检查。第一次 22 小于 32，看似能放下。获得保护后 22 已超过 20，所以不能接纳。若命中路径原已被其他请求保护，第二次就不会再减同一份 12。</p>
+<p>这解释了 <a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_policy.py#L565-L615">add_one_req</a> 为什么要在临时保护命中节点后再检查一次。这个版本在该分支连等于剩余额度也会挡住。能接纳后还要看本轮可处理输入和分块额度，可能<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_policy.py#L619-L647">只截取对齐的一段</a>。</p>
+<h2>什么叫保护一个前缀？</h2>
+<p><code>lock_ref</code> 是使用中路径的引用计数。两条活动请求分别用到 <code>ABCD / EF</code> 和 <code>ABCD / XY</code>，则公共段有两份引用，两条分支各一份。前者结束后 EF 可以成为淘汰候选，ABCD 仍有一份引用。</p>
+<p><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/radix_cache.py#L511-L541">inc_lock_ref 与 dec_lock_ref</a> 会沿路径更新计数。只有从 0 到 1、1 到 0 的变化，才需要在受保护和可淘汰两类容量之间移动。<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/radix_cache.py#L482-L509">evict</a> 按配置策略给叶子排序，跳过仍被保护的节点。孩子都删掉后父节点才成为新的叶子。以最近最少使用策略为例，长久不用的分支会优先退出。</p>
+<h2>排队次序和缓存查询是两个决定</h2>
+<p>选择先来先服务也可以命中缓存。最长前缀匹配策略 LPM 进一步利用命中长度给等待者排序。它有额外查询成本，持续涌入的热门前缀还可能挤压冷请求。这个版本在<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_policy.py#L143-L147">等待队列超过 128 条</a>时会让 LPM 退回先来先服务。128 是这里的实现取值，不能套到所有版本。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：长前缀全命中的请求，一定比冷请求先完成吗？</div>
+<div class="qa-a"><p>不一定。它可能排在更忙的副本上，也可能需要生成很长的回答。前缀命中省的是重复预填充，不能消除历史 KV 的读取、队列等待和后面的自回归步骤。</p></div>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-7-subpanel-4" aria-labelledby="llm-inference-tabs-panel-7-sub-4" hidden><h2>下一轮还没拿到 token，CPU 能先排吗？</h2>
+<p>假设每轮 GPU 用 4 ms，CPU 需要 1 ms 处理上一批结果并准备工作。完全串行时每轮要 5 ms。如果依赖允许，稳态下 CPU 的部分工作可以藏进 GPU 的 4 ms 里。首轮启动、末轮排空和必须等结果的操作仍有代价。</p>
+<pre><code class="language-text">普通循环     准备 0 → GPU 0 → 处理 0 → 准备 1 → GPU 1 → 处理 1
+重叠示意     提交 0 → 提交 1 → 处理 0 → 提交 2 → 处理 1
+设备顺序              GPU 0  → GPU 1  → GPU 2</code></pre>
+<p>第二行描述主机的提交与处理顺序。GPU 上同一条序列的下一步仍依赖上一步的结果。可以先准备批次结构，真正做词嵌入之前必须拿到正确的 token。</p>
+<h2>SGLang v0.5.5 怎样表达“稍后才知道的值”？</h2>
+<ol><li><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L977-L1002">event_loop_overlap</a> 先选当前批、提交执行，把批次副本和结果放入队列。随后取出上一批的结果，检查终止条件并准备输出。</li><li><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L1974-L2002">run_batch</a> 为批内结果申请 future 索引。普通路径可用负索引代表尚未返回主机的 token。这个负数是引用，不能拿去查词表。</li><li>在前向流中，<code>resolve_future</code> 把输入中的占位引用换成之前产生的设备结果，工作进程再运行模型。普通即时采样路径通过 <code>store_to_map</code> 保存输出，结果还能异步复制给 CPU。延迟采样路径另有处理。</li><li><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler_output_processor_mixin.py#L96-L129">处理预填充结果</a> 或<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler_output_processor_mixin.py#L355-L385">解码结果</a>时，活跃请求继续，完成的请求释放相应引用。由于有在途批次，取消、已结束请求和缓存释放都要考虑执行顺序。</li></ol>
+<p>这和 CUDA Graph 可以同时存在。前者让主机工作和设备执行重叠，后者减少向设备发起一串操作的成本。它们都无法消除同一条请求的自回归依赖。</p>
+<h2>预计还能放下，实际生成却比预期长了怎么办？</h2>
+<p>例如两条请求最大输出各为 1000，但准入时根据历史行为只为其剩余增长预留了一部分预算。如果它们恰好都写得很长，下一轮就可能没有足够的空槽。</p>
+<p><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L1901-L1935">update_running_batch</a> 先检查解码所需空间，不足时触发 <code>retract_decode</code>，把可恢复的请求放回等待队列，并更新未来增长的估计。普通非投机分支会<a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_batch.py#L1458-L1516">排序后从末尾移除</a>，先考虑已生成较少的请求，同样长时优先移出原始输入更长的请求。</p>
+<p><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_batch.py#L1530-L1544">释放路径</a> 会避免立即把这批新释放的状态又插进树，按需淘汰可回收数据并重置请求。重入时通过已有输入和输出 ID 重新查树、补齐计算。特殊的分离部署和投机路径有各自的处理。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：反复撤回是否说明应该调大并发？</div>
+<div class="qa-a"><p>先看已保护与可淘汰的容量、实际输出长度和退回次数。若长输出使预留持续不足，再加并发可能产生更多重算。先降低同时活跃的请求数或更保守地估计未来用量，比较尾延迟与成功吞吐。</p></div>
+</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::36-sglang-batches-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::36-sglang-batches-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="6"><span class="tab-step-label">上一篇</span><span class="tab-step-title">vLLM V1 源码</span></button><button type="button" class="tab-step tab-step-next" data-step-target="8"><span class="tab-step-label">下一篇</span><span class="tab-step-title">推理实验与诊断</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-8" aria-labelledby="llm-inference-tabs-tab-8" data-mid="llm-inference-tabs::40-engine-compare-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>推理实验与诊断</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-8-sub-1" aria-controls="llm-inference-tabs-panel-8-subpanel-1" aria-selected="true" title="引擎对照"><span class="subtab-title">引擎对照</span><span class="subtab-desc">同样的工作在两个框架中如何执行</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-8-sub-2" aria-controls="llm-inference-tabs-panel-8-subpanel-2" aria-selected="false" title="延迟排障实验"><span class="subtab-title">延迟排障实验</span><span class="subtab-desc">用固定到达轨迹拆解长输入干扰、前缀复用与用户停顿</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-8-sub-3" aria-controls="llm-inference-tabs-panel-8-subpanel-3" aria-selected="false" title="3D 生成优化"><span class="subtab-title">3D 生成优化</span><span class="subtab-desc">图像编码、迭代采样和几何提取如何分别计时</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-8-subpanel-1" aria-labelledby="llm-inference-tabs-panel-8-sub-1" ><div id="compare"><h2>两台服务同样慢，为什么一个要查调度，另一个要查缓存？</h2></div>
+<p>给两台服务回放相同的三类请求。甲是一篇没有见过的新文档，乙是同一篇文档换了一个问题，丙是有数十轮历史的长对话。甲重点看第一次预填充成本，乙重点看能否少算公共前缀，丙即使命中整段历史，持续生成时仍可能受到历史 KV 读取限制。</p>
+<div class="table-scroll"><table>
+<tr><th>决策</th><th>vLLM V1 · v0.11.0</th><th>SGLang · v0.5.5</th></tr>
+<tr><td>这轮谁进来</td><td><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L179-L224">Scheduler</a> 用已知与已算位置之差分配预算，先处理运行列表</td><td><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L1630-L1686">Scheduler</a> 组织追加输入批与解码批，混合有额外条件</td></tr>
+<tr><td>哪些位置不用重算</td><td>以完整块的链式哈希索引匹配前缀</td><td><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/radix_cache.py#L251-L317">RadixCache</a> 沿树找公共路径，普通分页路径按页对齐</td></tr>
+<tr><td>匹配后怎么保护</td><td><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/block_pool.py#L322-L354">块池</a> 将命中块移出空闲队列并增加引用</td><td><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/mem_cache/radix_cache.py#L511-L540">树节点</a> 沿路径调整保护计数和可淘汰容量</td></tr>
+<tr><td>空间不够怎么办</td><td>新请求可等待，运行请求分配失败可抢占并重新排队</td><td><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/schedule_policy.py#L565-L617">PrefillAdder</a> 估计后续增长，解码阶段仍可能撤回请求</td></tr>
+<tr><td>如何喂给设备</td><td><a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/worker/gpu_model_runner.py#L923-L1045">GPUModelRunner</a> 更新紧凑批、逻辑位置和写槽</td><td><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/model_executor/forward_batch_info.py#L322-L364">ForwardBatch</a> 携带执行张量，按模式准备前向</td></tr>
+<tr><td>如何藏住主机开销</td><td>可用<a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/engine/core.py#L300-L352">批队列</a>使提交和取结果部分重叠</td><td><a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L977-L1002">重叠循环</a> 先发当前批再处理上一批，借助设备结果引用</td></tr>
+</table></div>
+<p>这些差别反映的是特定版本的实现。两边都可以分页、共享前缀、分块处理长输入。比较框架时，先固定模型和执行路径，再问具体哪个开销还有下降空间。</p>
+<h2>反例一：命中率高的副本反而更慢</h2>
+<p>同一个请求发给 A，排队预计 120 ms，命中后实际预填充需 15 ms。发给 B，排队 10 ms，预填充 70 ms。忽略其他相同成本，A 首字约 135 ms，B 只要 80 ms。路由器需要估计等待加未命中计算，单看命中率会选错。单条请求用上游估计的剩余队列工作量，整体效果看实际延迟分布。</p>
+<h2>反例二：把预填充和解码拆开，首字快了，第二个字却很慢</h2>
+<p>在由预填充端发首个 token 的架构里，下一个 token 必须等解码端拿到 KV。8K 上下文若占 1 GiB，按端到端有效 25 GB/s 算，整份单链路传输下界约 43 ms。分层流水能隐藏部分传输。若预填充完才启动搬运，还要等接收侧显存和调度，首字和第二个字之间可能出现长停顿。</p>
+<p>单独记录 P 端完成、KV 开始发、D 端数据可用、首次解码和用户收到第二个 token 的时间。跨机要对齐时钟或使用同一侧观测的区间。多卡分片传输要按每条链路实际字节与争用重算。<a href="https://arxiv.org/abs/2407.00079">Mooncake 的 KV 传输与调度</a></p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：成熟框架已经做了很多优化，还有什么可以做？</div>
+<div class="qa-a"><p>先找框架看不到的信息。比如网关知道每个副本排了多少工作、哪段前缀可能还在、请求有没有首字时限。用一份固定到达轨迹比较最短队列、最长匹配和预计首字最早三种路由。如果算上索引滞后和热点后仍能让更多用户按时收到结果，才说明值得部署。</p></div>
+</div>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：怎么判断是引擎差异还是底层内核差异？</div>
+<div class="qa-a"><p>先固定分词结果、精度、并行度、执行后端和有效批形状。比较单批前向时间，再打开在线到达和共享缓存。第一步差很多，优先查内核。单批接近而在线差很多，检查排队、组批、缓存和回收。后端无法对齐时，把差异写进结论。</p></div>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-8-subpanel-2" aria-labelledby="llm-inference-tabs-panel-8-sub-2" hidden><div id="lab"><h2>用户说“生成卡了”，先看卡在哪个时间点</h2></div>
+<p>一次回放得到首个有效 token 的时间为 120 ms，接下来四个在 140、160、300、320 ms 到达。所有时间都从客户端发出请求计时。</p>
+<div class="table-scroll"><table>
+<tr><th>指标</th><th>手算</th><th>暴露的问题</th></tr>
+<tr><td>TTFT，首 token 延迟</td><td>120 ms</td><td>等到首次有效输出有多久</td></tr>
+<tr><td>ITL，相邻 token 间隔</td><td>20、20、140、20 ms</td><td>第三次间隔有明显停顿</td></tr>
+<tr><td>TPOT，单请求平均后续 token 耗时</td><td>(320 − 120) / 4 = 50 ms</td><td>平均值掩盖了 140 ms 的停顿</td></tr>
+<tr><td>端到端延迟</td><td>320 ms，假设最后输出即完成</td><td>用户等完整结果的时间</td></tr>
+</table></div>
+<p>只生成一个 token 时没有后续间隔，不能把 TPOT 填成零。流式协议可能把多个 token 合成一个数据包，也可能先发角色信息。客户端只看到包时就报告包间隔，要测逐 token 间隔需服务端或逐 token 时间戳。多个请求一起统计时，所有间隔的 P95 和各请求 TPOT 的 P95 含义不同。</p>
+<pre><code class="language-python">def latency_ms(sent, arrivals):
+    first, *rest = arrivals  # 只传成功且至少一个有效 token 的记录
+    gaps = [b - a for a, b in zip(arrivals, rest)]
+    mean = sum(gaps) / len(gaps) if gaps else None
+    return first - sent, gaps, mean
+
+assert latency_ms(0, [120, 140, 160, 300, 320]) == (120, [20, 20, 140, 20], 50)
+assert latency_ms(0, [65]) == (65, [], None)</code></pre>
+<h2>实验 A：让正在生成的用户碰到一个长文档</h2>
+<p>用固定模型和分词器，先预热，准备 8 条短输入、长输出的流式请求。在固定时间插入一条 8192 token 的文档，检查插入时活跃请求数。保留同样的到达时间和采样参数，不要让客户端等上一条结束才发下一条。每组另跑一次不插文档的对照。若经常提前结束，预先调整输入或输出限制，并报告实际生成长度。</p>
+<p>下面是两套独立环境的启动示例。<code>MODEL</code> 指向与版本兼容的本地模型，允许的上下文需覆盖输入和输出。分别使用同一张空闲卡，逐次运行，预留 KV 空间。设备不足时缩短文档并保留对照。</p>
+<pre><code class="language-bash"># vLLM v0.11.0 的 V1 路径，分别测试 512 和 2048
+vllm serve &quot;$MODEL&quot; --host 127.0.0.1 --port 8000 \
+  --enable-chunked-prefill --max-num-batched-tokens 512 --max-num-seqs 16</code></pre>
+<pre><code class="language-bash"># SGLang v0.5.5，固定分块大小，下一组仅追加 --enable-mixed-chunk
+python -m sglang.launch_server --model-path &quot;$MODEL&quot; \
+  --host 127.0.0.1 --port 8000 --chunked-prefill-size 512</code></pre>
+<p>两组各自做单变量比较。vLLM 改单轮总预算，SGLang 保持分块配置不变只切换混合。不要把两个 512 当成同一个控制量。用新输入避免前缀复用干扰，打印实际 token 数，确认日志中的生效配置与后端。参数见 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/engine/arg_utils.py">vLLM 参数实现</a> 和 <a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/server_args.py">SGLang 参数实现</a>。</p>
+<p><strong>分别记录老用户和新用户。</strong> 老用户看插入前后窗口的 ITL 分布，新文档看 TTFT。对每组重复回放，报告样本数和多次结果的波动。另记每秒完成且同时满足延迟要求的请求数、超时和失败。小样本先看逐次原始记录，再扩大样本估计尾部。</p>
+<h2>实验 B：只改变公共前缀的位置</h2>
+<p>先让一条长文档运行完成，再发同一文档、不同结尾的问题。对照组把唯一编号移到文档开头。核对分词后公共前缀长度，固定请求长度和总输入量。冷、热状态分开测，避免把模型首次编译也算成缓存收益。比较实际新算输入量、首字延迟、排队时间和解码间隔。</p>
+<h2>从服务指标定位到内核</h2>
+<div class="table-scroll"><table>
+<tr><th>现象</th><th>下一项证据</th><th>对照动作</th></tr>
+<tr><td>TTFT 高，运行时间正常</td><td>等待队列、排队时长和活跃序列上限</td><td>减少到达率，保持输入形状</td></tr>
+<tr><td>ITL 尖峰和长输入同时出现</td><td>每轮 token 数、预填充与解码混合情况</td><td>回放实验 A，记录新请求是否变慢</td></tr>
+<tr><td>KV 占用高且反复抢占</td><td>可用容量、输出长度和重算输入量</td><td>降并发，观察成功吞吐能否恢复</td></tr>
+<tr><td>GPU 时间线上有大片空白</td><td>CPU 线程、同步操作、设备拷贝</td><td>比较普通执行和图重放，检查阻塞点</td></tr>
+<tr><td>GPU 一直忙，吞吐仍低</td><td>最耗时内核的显存读写与计算吞吐</td><td>扫批大小、上下文长度，检验带宽假设</td></tr>
+</table></div>
+<p>vLLM v0.11.0 的 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/metrics/loggers.py#L251-L281">metrics 源码</a> 以 token 计前缀查询和命中。相同时间窗取两个计数器增量之比，分母为零时记为无样本。延迟直方图区分 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/metrics/loggers.py#L401-L430">ITL 和请求平均 TPOT</a>。整机用 <a href="https://docs.nvidia.com/nsight-systems/UserGuide/index.html">Nsight Systems</a> 看 CPU 与 GPU 时间线，再用 <a href="https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html">Nsight Compute</a> 分析选定内核。采集会扰动性能，最终数字用关闭分析器的回放复核。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-8-subpanel-3" aria-labelledby="llm-inference-tabs-panel-8-sub-3" hidden><div id="3d"><h2>一张图片到一个网格，时间花在哪？</h2></div>
+<p>以公开的 TripoSG 代码为例，用户给一张图，要的是可以打开的三维网格。这里一次请求的完成条件变了。逐字响应的 TTFT、TPOT 已经无法解释整个等待过程。</p>
+<div class="table-scroll"><table>
+<tr><th>阶段</th><th>实际做的事</th><th>如何区分瓶颈</th></tr>
+<tr><td>图像预处理</td><td>去背景、整理输入、传到设备</td><td>记录 CPU 处理与拷贝，分开模型首次加载</td></tr>
+<tr><td>条件编码</td><td>视觉编码器提取图像特征</td><td>看同一请求是否重复编码，同一张图多次生成能否复用</td></tr>
+<tr><td>迭代采样</td><td>每个时间步根据条件和当前潜变量计算更新，再推进到下一步</td><td>看步数、单步内核耗时、主机提交间隙</td></tr>
+<tr><td>几何提取</td><td>用解码器查询空间位置，依据场值提取几何表面</td><td>看查询点总数、分批大小、峰值显存和 CPU 等待</td></tr>
+<tr><td>网格处理与导出</td><td>可选简化、转换、写出</td><td>对比模型结束、网格可用和文件到达三个时间点</td></tr>
+</table></div>
+<p>在 <a href="https://github.com/VAST-AI-Research/TripoSG/blob/main/scripts/inference_triposg.py">推理入口</a> 能看到图像与网格处理。<a href="https://github.com/VAST-AI-Research/TripoSG/blob/main/triposg/pipelines/pipeline_triposg.py">模型管线</a> 在循环外提取图像特征，在循环中调用 Transformer 和采样调度器更新潜变量，随后选择几何提取路径。这里的采样调度器决定如何从当前状态走到下一个时间步，与服务里决定哪些请求组成一批的调度器含义不同。</p>
+<h2>为什么没法直接沿用语言模型的全部缓存？</h2>
+<p>自回归语言模型在尾部追加一个 token，先前位置受因果掩码保护，旧位置的表示可继续使用。迭代生成中，同一空间位置的潜变量在变，时间步也在变。即使输入图像相同，上一轮自注意力的 K 和 V 也未必适用于下一轮。</p>
+<p>有一类复用可以具体推导。若某层交叉注意力的 K、V 投影只依赖固定的图像特征和固定权重，且没有随时间变化的归一化或调制，那么这两个投影可能只需计算一次。先从实际算子图确认依赖，再比较常驻缓存的显存代价、端到端收益和结果误差。这是待验证方案，不能据此断言公开实现重复计算了它们。</p>
+<h2>一个决策题：采样快两倍，用户能快多少？</h2>
+<p>假设原来排队与预处理 1 秒，采样 4 秒，几何提取和导出 5 秒。把采样时间减半后总耗时从 10 秒降到 8 秒，端到端加速 1.25 倍。若把后处理从 5 秒降到 2.5 秒，总耗时反而更短，为 7.5 秒。线上还有队列反馈，需要在相同到达率下复测。</p>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：如果减少采样步数就能提速，怎么判断方案可用？</div>
+<div class="qa-a"><p>固定图像集和输出分辨率，按相同种子配对比较不同步数，再覆盖多个种子。记录端到端延迟、失败率和峰值显存，同时检查细小部件、孔洞、表面完整性和可用网格比例。有参考几何时再加入对齐后的表面距离。少算了步骤也可能改变生成质量。</p></div>
+</div>
+<div class="qa" onclick="this.classList.toggle('open')">
+<div class="qa-q">Q：LLM 推理优化的哪些经验还能用？</div>
+<div class="qa-a"><p>相同形状的请求可以尝试组批，重复的执行序列可考虑图重放，内核仍可做访存和融合分析。要重建的是批次兼容条件、状态何时有效以及用户真正关心的完成指标。</p></div>
+</div></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::40-engine-compare-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::40-engine-compare-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="7"><span class="tab-step-label">上一篇</span><span class="tab-step-title">SGLang 源码</span></button><button type="button" class="tab-step tab-step-next" data-step-target="9"><span class="tab-step-label">下一篇</span><span class="tab-step-title">多模型服务与引擎</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-9" aria-labelledby="llm-inference-tabs-tab-9" data-mid="llm-inference-tabs::08-serving-engines-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>多模型服务与引擎</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-9-sub-1" aria-controls="llm-inference-tabs-panel-9-subpanel-1" aria-selected="true" title="推理引擎对比"><span class="subtab-title">推理引擎对比</span><span class="subtab-desc">推理引擎的组件分工、执行路径和性能取舍</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-9-sub-2" aria-controls="llm-inference-tabs-panel-9-subpanel-2" aria-selected="false" title="多 LoRA 服务"><span class="subtab-title">多 LoRA 服务</span><span class="subtab-desc">LoRA 原理、Punica BGMV、S-LoRA、权重管理、vLLM 多 LoRA 配置</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-9-sub-3" aria-controls="llm-inference-tabs-panel-9-subpanel-3" aria-selected="false" title="系统设计：多模型 LLM 推理"><span class="subtab-title">系统设计：多模型 LLM 推理</span><span class="subtab-desc">模型驻留、内存管理、请求路由、排队策略</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-9-sub-4" aria-controls="llm-inference-tabs-panel-9-subpanel-4" aria-selected="false" title="系统设计：KV 缓存管理"><span class="subtab-title">系统设计：KV 缓存管理</span><span class="subtab-desc">分页管理、前缀共享、层级存储</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-9-sub-5" aria-controls="llm-inference-tabs-panel-9-subpanel-5" aria-selected="false" title="部署运维与SLO"><span class="subtab-title">部署运维与SLO</span><span class="subtab-desc">TTFT/TPOT分位数、弹性扩缩容、CUDA Graph、生产Checklist、5 道深度面试题</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-9-sub-6" aria-controls="llm-inference-tabs-panel-9-subpanel-6" aria-selected="false" title="分布式推理与训推问答"><span class="subtab-title">分布式推理与训推问答</span><span class="subtab-desc">10 道副本选型、PD 分离、KV 传输、混部与版本切换题</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-9-sub-7" aria-controls="llm-inference-tabs-panel-9-subpanel-7" aria-selected="false" title="KServe 模型服务平台"><span class="subtab-title">KServe 模型服务平台</span><span class="subtab-desc">InferenceService、Runtime、设备准备与上线状态</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-9-sub-8" aria-controls="llm-inference-tabs-panel-9-subpanel-8" aria-selected="false" title="推理服务扩缩容"><span class="subtab-title">推理服务扩缩容</span><span class="subtab-desc">外部指标、冷启动、PD 容量与缩容排空</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-9-subpanel-1" aria-labelledby="llm-inference-tabs-panel-9-sub-1" ><div class="card card-m">
 <h3>AI Infra 视角：推理引擎 = 调度器 + 内存系统 + 计算后端 + 分布式策略 + Serving 工程</h3>
-<p>面向应用的人只需要会用 vLLM 启服务；做 AI Infra 必须能讲清楚引擎内部的请求调度、KV 内存管理、CUDA Kernel 选择、并行切分和容错。下面把推理引擎拆成 5 个子系统，每个子系统直接给出原理、关键数据结构、源码定位和实战要点。</p>
+<p>一条请求进入服务后，调度器决定它什么时候运行，缓存管理器决定哪些状态还能用，计算后端执行模型。并行策略决定哪些设备一起算，服务层负责接入、取消和交付结果。</p>
 </div>
 <div class="card card-s">
 <h3>掌握深度分层</h3>
@@ -1392,18 +1743,18 @@ for each column W[:, i]:
 <tr><td>L1 会用</td><td>启服务、调参、压测</td><td>算法工程师</td><td>怎么起 vLLM、怎么调 max-num-seqs</td></tr>
 <tr><td>L2 会调优</td><td>读懂指标，定位瓶颈</td><td>应用侧 Infra</td><td>TTFT 高怎么排查、batch 满了为什么吞吐反降</td></tr>
 <tr><td>L3 懂原理</td><td>解释 PagedAttention、continuous batching、chunked prefill</td><td>AI Infra 初级</td><td>KV 块为什么分页，prefill 和 decode 怎么共存</td></tr>
-<tr><td>L4 会改源码</td><td>读 vLLM/SGLang 调度器，写自定义 sampler、kernel</td><td>AI Infra 中高级</td><td>vLLM Scheduler 的 waiting/running/swapped 状态机</td></tr>
+<tr><td>L4 会改源码</td><td>读 vLLM/SGLang 调度器，写自定义 sampler、kernel</td><td>AI Infra 中高级</td><td>vLLM V1 的调度、抢占与重入</td></tr>
 <tr><td>L5 能设计</td><td>从零设计推理系统、做 PD 分离、做多机调度</td><td>资深 / 专家</td><td>千卡 serving 集群怎么做请求路由、KV 迁移、容灾</td></tr>
 </table>
 <p>AI Infra 岗一般要求 L3-L4，资深岗要求 L4-L5。</p>
 </div>
 <div class="card card-w">
 <h3>子系统一：调度器（Scheduler）</h3>
-<p>调度器决定每个 forward step 跑哪些请求。vLLM 的 Scheduler 是 Python 实现，核心数据结构是三个队列 + 一组 SequenceGroup 状态机。</p>
-<p><strong>状态机：</strong>每个请求是一个 SequenceGroup，状态在 <code>WAITING → RUNNING → SWAPPED → FINISHED</code> 之间迁移。WAITING 在 waiting 队列里排队等显存；RUNNING 进入 running 队列每个 step 参与 forward；显存不够时被抢占，KV 丢弃则回到 WAITING（recompute），KV 拷到 CPU 则进入 swapped 队列（swap）。</p>
-<p><strong>调度循环：</strong>每个 step 调用 <code>schedule()</code>，先尝试唤醒 swapped，再调度 running 的 decode，再用剩余 token budget 调度 waiting 的 prefill；预算由 <code>max_num_batched_tokens</code> 限制，并发由 <code>max_num_seqs</code> 限制。</p>
-<p><strong>抢占：</strong>当 running + 新 prefill 总 KV 块超过可用块时，按 FCFS 反向抢占最近加入的请求；抢占策略 <code>recompute</code>（默认，丢 KV 重算）或 <code>swap</code>（拷到 CPU pinned memory）。</p>
-<p><strong>源码：</strong><code>vllm/core/scheduler.py</code> 的 <code>_schedule_default()</code>、<code>_schedule_chunked_prefill()</code>、<code>_preempt()</code>；SGLang 在 <code>python/sglang/srt/managers/scheduler.py</code>，使用 RadixAttention 前缀树而非简单队列。</p>
+<p>调度器决定本轮运行哪些请求、各推进多少位置。早期 vLLM 的 SequenceGroup 与 waiting/running/swapped 三队列属于旧实现。下面采用 v0.11.0 的 V1 普通文本路径。</p>
+<p><strong>状态变化</strong>　等待中的请求获准后进入运行列表。运行中的请求可能还在分段处理提示词，也可能在解码。请求完成后解除 KV 引用。</p>
+<p><strong>调度循环</strong>　先在运行列表里按已知位置与已算位置的差值分工作，再尝试接纳等待中的请求。并发序列上限、单轮 token 预算和可分配 KV 块分别限制不同资源。</p>
+<p><strong>抢占</strong>　运行中请求无法申请新块时，可能选取受害请求，释放其块，保留 token ID 并重新排队，恢复时补算缺少的状态。</p>
+<p>对照 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L179-L335">vLLM V1 调度循环</a>和 <a href="https://github.com/sgl-project/sglang/blob/v0.5.5/python/sglang/srt/managers/scheduler.py#L1630-L1686">SGLang 批次选择</a>，两者的组批顺序和预算语义不同。</p>
 </div>
 <div class="card card-s">
 <h3>子系统二：KV Cache 内存管理（PagedAttention 详解）</h3>
@@ -1416,10 +1767,10 @@ for each column W[:, i]:
 <ul>
 <li><code>BlockManager</code>：维护物理 block 池（gpu_blocks、cpu_blocks），用 free list 管理空闲块，引用计数管理共享。</li>
 <li><code>BlockTable</code>：每个 SequenceGroup 一张表，逻辑块号 → 物理块号。生成新 token 时，<code>logical_block_id = pos // block_size</code>，满了就 <code>allocate</code> 一块新物理块挂到表尾。</li>
-<li><code>block_size</code>：默认 16。太小 block table 大、kernel 访存碎；太大内部碎片回到老问题、prefix 共享粒度变粗。</li>
+<li><code>block_size</code>：例如 16。太小 block table 大、kernel 访存碎；太大内部碎片回到老问题、prefix 共享粒度变粗。</li>
 </ul>
-<p><strong>Copy-on-Write：</strong>parallel sampling / beam search 共享前缀块，引用计数 &gt; 1；任一分支要写入时，先 copy 一份再写，引用计数减一。这就是 vLLM 比 HuggingFace generate 在 beam=4 时省 4 倍显存的原因。</p>
-<p><strong>Prefix Cache：</strong>对相同前缀（系统提示词、few-shot）的物理块加哈希签名，跨请求复用，命中后 prefill 阶段直接跳过这些块的计算。开关：<code>enable_prefix_caching=True</code>；命中率指标：<code>vllm:gpu_prefix_cache_hit_rate</code>。</p>
+<p><strong>分支共享</strong>　多个候选可以共同引用相同的只读前缀。实现若允许共享未填满的可写块，分叉写入前要复制或分配独立后缀。能节省的空间取决于公共前缀比例。</p>
+<p><strong>前缀复用</strong>　对完整 KV 块建立带前缀依赖的索引。请求开头匹配且块仍在时，后面的请求能跳过对应的预填充计算。</p>
 <p><strong>FP8 KV：</strong>显存减半，可翻倍 batch 或上下文长度。需要 SM89+（Ada/Hopper），attention kernel 需支持 FP8 反量化；长上下文（&gt;32k）和数学/代码任务要做精度回归。</p>
 </div>
 <div class="card card-w">
@@ -1429,7 +1780,7 @@ for each column W[:, i]:
 <p><strong>FlashAttention v3：</strong>针对 H100。① warp specialization（生产者 warp 跑 TMA load，消费者 warp 跑 GEMM/softmax）；② async copy（TMA + cp.async）让 load 和 compute overlap；③ FP8 路径用 incoherent processing 抵消量化误差；典型 H100 SXM 上接近 75% MFU。</p>
 <p><strong>PagedAttention kernel：</strong>不同于 FlashAttention 的 contiguous KV，它每个 query token 要按 block table 间接寻址 KV 块；用 <code>__ldg</code> 做 read-only cache，每个 thread block 处理一个 query token 的多个 head，KV 按 block 顺序加载。</p>
 <p><strong>FlashInfer：</strong>把 PagedAttention + FlashAttention 合并实现，支持 ragged batch、多种 KV layout（NHD/HND）、动态 block size，vLLM v0.6+ 默认 backend 之一。</p>
-<p><strong>CUDA Graphs：</strong>decode step 形状固定（batch_size 一定时 input shape 不变），把整个 step 的 kernel launch 序列录成 graph，replay 一次替代上百次 launch；Llama-3-8B BF16 在 A100 上能减 10-15% 延迟。前提是 input shape 不能变，所以 vLLM 给常用 batch_size 各 capture 一份。</p>
+<p><strong>CUDA Graphs</strong>　把兼容形状的内核和依赖捕获成图，重复执行时减少 CPU 提交开销。动态批次可能需要填充、选择不同捕获规格或走普通执行路径。</p>
 <p><strong>算子融合：</strong>fused RMSNorm + QKV proj、fused SiLU + gate proj、fused MoE（top-k + dispatch + grouped GEMM）；TensorRT-LLM 通过 plugin 把 attention + rotary + KV append 融成一个 kernel。</p>
 </div>
 <div class="card card-s">
@@ -1458,14 +1809,14 @@ for each column W[:, i]:
 <p><strong>核心指标（Prometheus）：</strong></p>
 <ul>
 <li><code>vllm:time_to_first_token_seconds</code>：TTFT 直方图，p50/p95/p99 都要看。</li>
-<li><code>vllm:time_per_output_token_seconds</code>：TPOT。</li>
+<li><code>vllm:inter_token_latency_seconds</code> 为相邻输出间隔。<code>vllm:request_time_per_output_token_seconds</code> 按请求统计平均后续输出时间。</li>
 <li><code>vllm:e2e_request_latency_seconds</code>：端到端。</li>
 <li><code>vllm:request_queue_time_seconds</code>：队列时长，TTFT 涨先看这个。</li>
 <li><code>vllm:num_preemptions_total</code>：抢占次数，常见瓶颈信号。</li>
-<li><code>vllm:gpu_cache_usage_perc</code>、<code>vllm:gpu_prefix_cache_hit_rate</code>：KV 占用与命中。</li>
-<li><code>vllm:num_requests_running/waiting/swapped</code>：三队列长度。</li>
+<li><code>vllm:kv_cache_usage_perc</code> 表示缓存占用比例。对同一时窗的前缀命中和查询 token 计数增量求比值。</li>
+<li><code>vllm:num_requests_running</code> 与 <code>vllm:num_requests_waiting</code> 是运行和等待数量。见 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/metrics/loggers.py#L190-L441">V1 指标定义</a>。</li>
 </ul>
-<p><strong>容错与隔离：</strong>OOM 自救（recompute/swap）、单卡 NCCL timeout 检测踢出、慢节点用 p99 兜底、超长请求隔离独立队列防尾延迟、请求级超时和取消（client 断开后调度器要立刻 abort 释放 KV）。</p>
+<p><strong>容错与隔离</strong>　区分 KV 池不足与其他显存分配失败。前者可通过等待或抢占缓解。后者要单独核查权重、激活峰值和工作区。请求取消后要通知引擎停止后续调度并安全回收引用。</p>
 <p><strong>滚动升级：</strong>weight 持久化到本地 NVMe，新副本起来读完再切流量；KV 一般不持久化（除非 PD 分离场景做 KV migration）。</p>
 </div>
 <div class="card card-m">
@@ -1476,10 +1827,10 @@ for each column W[:, i]:
 </div>
 <div class="card card-s">
 <h3>关键技术点 2：Chunked Prefill</h3>
-<p>Prefill 是 compute-bound，单条 8k prompt 一次 forward 把 GPU 占满几百毫秒，期间 decode 的 TPOT 直接卡死，造成尾延迟。Sarathi-Serve 提出把 prefill 拆 chunk。</p>
+<p>一个长输入可能拉长整个批次的迭代时间，已有用户会观察到输出停顿。分块预填充把它拆成多轮推进。</p>
 <p><strong>算法：</strong>每个 step 给一个 token budget（如 2048），先用 decode 请求填（每个 decode 1 token），剩余预算用来跑 prefill chunk；长 prompt 分多个 step 完成 prefill。</p>
-<p><strong>收益：</strong>① decode 的 TPOT 抖动从几百毫秒降到几十毫秒；② GPU 利用率提升（prefill chunk 把 decode 的 memory-bound 间隙填上，变成 compute + memory 混合）；代价是单条 prefill 总耗时略涨（多次 kernel launch 和 attention mask 重建）。</p>
-<p><strong>开关：</strong>vLLM <code>--enable-chunked-prefill</code>，v0.6 起默认开启；chunk 大小由 <code>max_num_batched_tokens</code> 控制。</p>
+<p><strong>权衡</strong>　小块可能降低已在生成的请求的间隔，但新用户需要更多轮才能看到第一个输出。必须同时比较两组用户。</p>
+<p><strong>控制量</strong>　启用分块时，<code>max_num_batched_tokens</code> 限制总预算，实际分块还取决于已分配的工作、长输入限制和缓存容量。</p>
 </div>
 <div class="card card-w">
 <h3>关键技术点 3：PD 分离（Disaggregated Prefill-Decode）</h3>
@@ -1491,7 +1842,7 @@ for each column W[:, i]:
 <div class="card card-s">
 <h3>关键技术点 4：投机解码（Speculative Decoding）</h3>
 <p>Decode 是 memory-bound，瓶颈在权重从 HBM 读到 SM。一次 forward 验证多个 token 几乎不增加权重读取，是无损加速的关键洞察。</p>
-<p><strong>原理：</strong>用便宜的 draft 模型生成 K 个候选 token，大模型对 K+1 个位置并行做一次 forward，得到大模型在每个位置的真实分布；按拒绝采样接受最长前缀，第一个被拒绝的位置用大模型分布重采样。数学上等价于直接从大模型采样，无损。</p>
+<p><strong>原理：</strong>用便宜的 draft 模型生成 K 个候选 token，大模型对 K+1 个位置并行做一次 forward，得到大模型在每个位置的真实分布；按拒绝采样接受最长前缀，第一个被拒绝的位置按 max(目标概率 − 草稿概率, 0) 归一化后补采。数学上等价于直接从大模型采样，无损。</p>
 <p><strong>变体：</strong></p>
 <ul>
 <li><strong>Draft model：</strong>用一个小模型（如 Llama-1B 配 Llama-70B），简单但 draft 也要算 forward。</li>
@@ -1499,7 +1850,7 @@ for each column W[:, i]:
 <li><strong>EAGLE / EAGLE-2：</strong>把大模型的 hidden state 也喂给 draft，接受率显著高于普通 draft；当前最常用。</li>
 <li><strong>Lookahead Decoding：</strong>用 Jacobi 迭代生成 N-gram pool，命中即接受，无需训练。</li>
 </ul>
-<p><strong>陷阱：</strong>① 接受率低（&lt; 0.5）反而变慢；② batch 越大越没收益（GPU 已 compute-bound）；③ 实现复杂，KV 要支持回滚被拒绝位置。</p>
+<p><strong>成本</strong>　草稿生成、目标验证和状态回滚都要计时。批量大时单步已经能复用权重，额外验证带来的收益可能变小。</p>
 </div>
 <div class="card card-w">
 <h3>关键技术点 5：MoE 推理与 EP</h3>
@@ -1517,7 +1868,7 @@ for each column W[:, i]:
 <h3>关键技术点 6：Prefix Cache 与 RadixAttention</h3>
 <p>多轮对话、Agent、few-shot prompt 有大量共享前缀。Prefix Cache 把相同前缀的 KV 块跨请求复用。</p>
 <p><strong>vLLM Prefix Cache：</strong>对每个完整 block 做 hash（block_size token 内容 + 前一块 hash），相同 hash 的物理块共享；命中时跳过这些 token 的 prefill 计算。开关 <code>enable_prefix_caching</code>。</p>
-<p><strong>SGLang RadixAttention：</strong>把所有活跃 KV 块组织成 radix tree（基数树），路径即 token 序列。新请求来时按 token 在树上匹配最长前缀，命中部分直接复用，未命中部分新建子节点。LRU 淘汰叶子；命中粒度比 vLLM 的 block hash 更细，多轮对话场景命中率显著更高。</p>
+<p><strong>SGLang RadixAttention</strong>　压缩前缀树保存 token 路径和 KV 位置索引。匹配粒度受页长限制。配置为 LRU 时优先淘汰最近最少使用且可释放的叶子。命中效果还取决于分词、流量和回收行为。</p>
 <p><strong>命中率优化：</strong>路由层按 prompt prefix hash 把请求路由到同一实例，命中率从 30% 拉到 80%+；系统提示词命中后 TTFT 几乎为 0。</p>
 </div>
 <div class="card card-w">
@@ -1537,11 +1888,11 @@ for each column W[:, i]:
 <table>
 <tr><th>维度</th><th>vLLM</th><th>TensorRT-LLM</th><th>SGLang</th><th>TGI</th></tr>
 <tr><td>核心创新</td><td>PagedAttention + continuous batching</td><td>NVIDIA 全栈 kernel + plugin</td><td>RadixAttention + 前端 DSL</td><td>工程化 + HF 生态</td></tr>
-<tr><td>调度器</td><td>Python，可读性强，社区活跃</td><td>C++ in-flight batcher，半闭源</td><td>Python，前缀树调度</td><td>Rust router + Python server</td></tr>
+<tr><td>调度器</td><td>Python，可读性强，社区活跃</td><td>C++ in-flight batcher，半闭源</td><td>批次选择，可选缓存感知排序</td><td>Rust router + Python server</td></tr>
 <tr><td>KV 管理</td><td>Paged，block_size 可调，prefix cache（hash）</td><td>Paged，FP8 KV，循环 buffer</td><td>Radix tree 自动共享</td><td>Paged（早期版本较弱）</td></tr>
 <tr><td>量化</td><td>AWQ/GPTQ/FP8/INT8</td><td>SmoothQuant/FP8/INT4 AWQ 全栈</td><td>AWQ/FP8</td><td>BitsAndBytes/GPTQ</td></tr>
 <tr><td>投机解码</td><td>支持（draft / EAGLE / Medusa）</td><td>支持，性能强</td><td>支持 EAGLE</td><td>较弱</td></tr>
-<tr><td>MoE</td><td>支持，EP 持续完善</td><td>支持，性能优</td><td>DeepSeek 优化最好</td><td>有限</td></tr>
+<tr><td>MoE</td><td>根据模型和后端选择专家并行</td><td>核对算子和设备支持</td><td>关注路由、专家并行与通信</td><td>核对目标模型支持</td></tr>
 <tr><td>多模态</td><td>较好</td><td>需要自己接</td><td>较好</td><td>有限</td></tr>
 <tr><td>构建复杂度</td><td>低，pip 装</td><td>高，需要 build engine、绑版本</td><td>低</td><td>低</td></tr>
 <tr><td>定位</td><td>通用 OSS 默认选项</td><td>NVIDIA 上的极致性能</td><td>复杂 prompt / agent / 结构化生成</td><td>HF 生态快速上线</td></tr>
@@ -1553,8 +1904,8 @@ for each column W[:, i]:
 <p><strong>核心：</strong>把 KV Cache 像 OS 虚拟内存一样按 block 管理。</p>
 <div class="qa-section"><div class="qa-section-title">解决什么问题</div><p>传统按 max_seq_len 给每个序列预留连续显存，浪费严重（内部碎片 + 预分配碎片），实际利用率常 &lt; 40%，并发上不去。</p></div>
 <div class="qa-section"><div class="qa-section-title">怎么做</div><p>逻辑上按 block_size（如 16）分块，物理上不连续，通过 block table 映射。新 token 满一块再申请下一块。共享前缀用引用计数 + CoW。</p></div>
-<div class="qa-section"><div class="qa-section-title">block_size 选型</div><p>太小（1-4）：block table 大、attention kernel 访存不友好、调度开销升高。太大（&gt;64）：内部碎片回到老问题，prefix 共享粒度变粗。vLLM 默认 16，是 kernel 性能与碎片率的折中。</p></div>
-<div class="qa-summary">PagedAttention 把显存利用率从 ~40% 提到 &gt;90%，吞吐提升来自更高的 batch size。</div>
+<div class="qa-section"><div class="qa-section-title">block_size 选型</div><p>太小（1-4）：block table 大、attention kernel 访存不友好、调度开销升高。太大（&gt;64）：内部碎片回到老问题，prefix 共享粒度变粗。块长可取 16，是 kernel 性能与碎片率的折中。</p></div>
+<div class="qa-summary">分页让并发序列按实际增长申请空间，能多接多少请求由长度分布、块大小与其他显存占用共同决定。</div>
 </div>
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
@@ -1562,9 +1913,9 @@ for each column W[:, i]:
 <div class="qa-a">
 <p><strong>核心：</strong>调度粒度从 request 级降到 iteration（token）级。</p>
 <div class="qa-section"><div class="qa-section-title">Static</div><p>整批一起进入、一起出去。最长那条没结束全 batch 都得等，GPU 大量空转。</p></div>
-<div class="qa-section"><div class="qa-section-title">Continuous（Orca / vLLM）</div><p>每个 forward step 重新组 batch：完成的立即返回，等待的立即加入。配 PagedAttention，无需 padding 到同长。</p></div>
-<div class="qa-section"><div class="qa-section-title">瓶颈</div><p>batch 打满 token budget 后再加请求触发 preemption，<code>max_num_batched_tokens</code> 要按显存和 SLA 调。</p></div>
-<div class="qa-summary">continuous batching 让 GPU 永远在干活，吞吐通常 5-20 倍提升。</div>
+<div class="qa-section"><div class="qa-section-title">Continuous</div><p>每轮结束后都能移出完成者，并在容量允许时补入新请求。</p></div>
+<div class="qa-section"><div class="qa-section-title">瓶颈</div><p>用完本轮 token 预算，其他工作需要等下一轮。运行中的请求拿不到新 KV 块，才可能触发抢占。</p></div>
+<div class="qa-summary">连续批处理缩短短请求结束后留下的空档，实际收益与请求到达和输出长度分布有关。</div>
 </div>
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
@@ -1581,10 +1932,10 @@ for each column W[:, i]:
 <div class="qa-q">Q4: 投机解码原理？为什么能加速且不损精度？</div>
 <div class="qa-a">
 <p><strong>核心：</strong>用便宜 draft 猜 K 个，大模型一次 forward 验证。</p>
-<div class="qa-section"><div class="qa-section-title">原理</div><p>Draft 生成 K 个候选 token，大模型对 K+1 个位置并行 forward，按拒绝采样接受最长前缀，第一个被拒位置用大模型分布重采样。数学上等价于直接采样，无损。</p></div>
-<div class="qa-section"><div class="qa-section-title">为何变快</div><p>Decode memory-bound，瓶颈是权重从 HBM 读到 SM。一次 forward 验证 K 个 token 几乎不增权重读取，TPOT 接近降为 1/K（接受率高时）。</p></div>
+<div class="qa-section"><div class="qa-section-title">原理</div><p>Draft 生成 K 个候选 token，大模型对 K+1 个位置并行 forward，按拒绝采样接受最长前缀，第一个被拒位置按 max(目标概率 − 草稿概率, 0) 归一化后补采。数学上等价于直接采样，无损。</p></div>
+<div class="qa-section"><div class="qa-section-title">为何变快</div><p>在权重读取主导时，一次加载权重可验证多个候选。还需扣除草稿和验证成本。</p></div>
 <div class="qa-section"><div class="qa-section-title">变体</div><p>Draft model（Llama-1B + 70B）；Medusa（多头预测，免 draft）；EAGLE（在 hidden state 上 draft，接受率高）；Lookahead（Jacobi 迭代）。</p></div>
-<div class="qa-summary">提升 1.5-3x 不损精度，但接受率低反而变慢，且 batch 越大收益越小。</div>
+<div class="qa-summary">用整轮耗时除以确认的输出数，再与直接生成每个 token 的时间比较。</div>
 </div>
 </div>
 <div class="qa" onclick="this.classList.toggle('open')">
@@ -1594,7 +1945,7 @@ for each column W[:, i]:
 <div class="qa-section"><div class="qa-section-title">容量</div><p>70B BF16 ≈ 140GB，TP=4 在 4×A100-80G 或 2×H100-80G 跑得动。假设输入 1k、输出 256，单实例 ~30 QPS，需要 ~40 实例 + 余量。</p></div>
 <div class="qa-section"><div class="qa-section-title">分层</div><p>① 接入：LB + 鉴权 + 限流；② 路由：按 prefix hash 路由提高 cache 命中；③ 推理：vLLM 池，开 chunked prefill；④ 长 prompt 独立集群走 PD 分离；⑤ 监控 TTFT/TPOT/queue/preempt/cache hit。</p></div>
 <div class="qa-section"><div class="qa-section-title">达成 p99 TTFT</div><p>chunked prefill 控 chunk size，限单 step token 预算；超长请求隔离独立队列；预留 20% headroom；prefix cache 命中干掉系统提示词的 prefill。</p></div>
-<div class="qa-section"><div class="qa-section-title">容灾</div><p>多 AZ；权重持久化；KV swap 防 OOM；慢节点剔除；金丝雀升级。</p></div>
+<div class="qa-section"><div class="qa-section-title">容灾</div><p>多 AZ；权重持久化；KV 容量控制；慢节点剔除；金丝雀升级。</p></div>
 <div class="qa-summary">设计题给分点：容量、SLO 拆分、瓶颈识别、可观测、容灾，缺一不可。</div>
 </div>
 </div>
@@ -1602,9 +1953,9 @@ for each column W[:, i]:
 <div class="qa-q">Q6: vLLM、TensorRT-LLM、SGLang 怎么选？</div>
 <div class="qa-a">
 <p><strong>核心：</strong>workload + 硬件 + 团队能力三维决策。</p>
-<div class="qa-section"><div class="qa-section-title">vLLM</div><p>OSS 生态最活、上手最快、模型支持最全，适合大多数在线服务和团队，是默认选项。</p></div>
-<div class="qa-section"><div class="qa-section-title">TensorRT-LLM</div><p>纯 NVIDIA GPU、追求极致延迟和吞吐、能接受 build engine 的工程成本，适合大厂自营核心业务。</p></div>
-<div class="qa-section"><div class="qa-section-title">SGLang</div><p>有大量共享前缀、做结构化输出、tool calling、Agent 多轮，RadixAttention 命中红利明显；DeepSeek MoE 部署事实标准。</p></div>
+<div class="qa-section"><div class="qa-section-title">vLLM</div><p>普通在线生成可用其作为对照，观察分块预算、前缀复用与后端选择。</p></div>
+<div class="qa-section"><div class="qa-section-title">TensorRT-LLM</div><p>在 NVIDIA 设备上，比较目标模型可用的优化后端与实际部署维护成本。</p></div>
+<div class="qa-section"><div class="qa-section-title">SGLang</div><p>多轮问答可重点测前缀树复用、混合批次和重叠执行，另检查实际模型的专家并行后端。</p></div>
 <div class="qa-section"><div class="qa-section-title">TGI</div><p>团队深度依赖 HF 生态、追求快速上线、性能要求不极致。</p></div>
 <div class="qa-summary">先问场景再选引擎，benchmark 永远要在自己 workload 上跑。</div>
 </div>
@@ -1644,14 +1995,14 @@ for each column W[:, i]:
 <p><strong>核心：</strong>显存不够时怎么腾位置。</p>
 <div class="qa-section"><div class="qa-section-title">Recompute</div><p>丢 KV，恢复时重跑 prefill。简单、不占 CPU 内存；长 prompt 重算贵。</p></div>
 <div class="qa-section"><div class="qa-section-title">Swap</div><p>KV 拷到 CPU pinned memory，恢复时拷回。长 prompt 友好；PCIe 带宽是瓶颈，CPU 内存要够。</p></div>
-<div class="qa-section"><div class="qa-section-title">选择</div><p>短 prompt 高吞吐用 recompute；长 prompt 低抢占率用 swap；vLLM 默认 recompute。</p></div>
+<div class="qa-section"><div class="qa-section-title">选择</div><p>比较双向搬运和未命中状态重算的实际耗时。vLLM v0.11.0 的 V1 常规抢占路径走重新排队和重算。</p></div>
 <div class="qa-summary">理解状态机就理解了 vLLM 调度器一半。</div>
 </div>
 </div>
 <div class="card card-m">
 <h3>面试自查清单</h3>
 <p>① PagedAttention 块管理与 CoW；② Continuous batching 状态机；③ Chunked prefill 与 PD 分离的取舍；④ Prefix cache / RadixAttention 命中机制；⑤ 投机解码原理与变体；⑥ TP/PP/EP/SP 切分与通信开销；⑦ KV 量化的精度风险；⑧ MoE 路由与 all-to-all 优化；⑨ vLLM scheduler 状态机与 preemption 策略；⑩ FlashAttention v3 在 H100 上的关键优化（warp specialization、TMA、async）；⑪ CUDA Graphs 在 decode step 的收益；⑫ 服务化指标体系与 SLO 分解；⑬ 千卡集群的请求路由、KV 迁移、容灾。</p>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-2" aria-labelledby="llm-inference-tabs-panel-5-sub-2" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-9-subpanel-2" aria-labelledby="llm-inference-tabs-panel-9-sub-2" hidden><div class="card card-m">
 <h3>LoRA 基础：低秩适配的原理</h3>
 <p>全参数微调需要更新模型的所有参数，代价高昂。LoRA（Low-Rank Adaptation）基于一个关键假设：<strong>模型微调前后的权重变化是低秩的</strong>——即 ΔW = W_finetuned - W_pretrained 可以用低秩矩阵乘积很好地近似。</p>
 <p>具体做法：</p>
@@ -1879,7 +2230,7 @@ response = client.chat.completions.create(
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: vLLM 怎么管理多个 LoRA 适配器的显存？</div>
 <div class="qa-a"><p>vLLM 通过 LoRA Manager 实现分层管理，核心机制：(1) 显存预留：启动时根据 --max-lora-rank 和 --max-loras 在 GPU 上预分配一块 LoRA 权重池（workspace），避免运行时动态分配导致碎片；(2) 热 LoRA 驻留 GPU：当前 batch 中正在使用的 LoRA 权重必须在 GPU 显存中，直接参与 BGMV 计算；(3) 冷 LoRA 在 CPU：不在使用的 LoRA 权重保存在 CPU RAM（--max-cpu-loras 控制数量），使用 LRU 策略驱逐；(4) 预取（Prefetching）：当等待队列中出现某个 CPU 上的 LoRA 请求时，在 GPU 处理当前 batch 的同时通过 PCIe 异步将该 LoRA 传输到 GPU workspace，隐藏传输延迟；(5) LRU 驱逐：GPU workspace 满了之后，驱逐最久未使用的 LoRA 权重释放空间；(6) KV cache 不区分 LoRA：所有 LoRA 请求的 KV cache 统一用 PagedAttention 管理，在同一个 block pool 中分配。这种分层管理让 vLLM 可以在有限 GPU 显存下同时服务数十到上百个不同的 LoRA 适配器。</p></div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-3" aria-labelledby="llm-inference-tabs-panel-5-sub-3" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-9-subpanel-3" aria-labelledby="llm-inference-tabs-panel-9-sub-3" hidden><div class="card card-m">
 <h3>题目</h3>
 <p>设计一个支持多模型的 LLM 推理服务，要求低延迟高利用率，多个 agent 组成工作流协作。</p>
 
@@ -1930,7 +2281,7 @@ response = client.chat.completions.create(
 <div class="qa-a"><p>(1) 金丝雀部署：新模型先加载到少量节点，小比例流量路由过去。(2) 适应度评分中加入模型版本权重。(3) Sleeping 状态帮助快速回滚——旧模型保留在 CPU，回滚只需重新激活。(4) KV 缓存不兼容不同模型版本，新模型需要重新 prefill。</p></div>
 </div>
 </div>
-<hr class="div"></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-4" aria-labelledby="llm-inference-tabs-panel-5-sub-4" hidden><div class="card card-w">
+<hr class="div"></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-9-subpanel-4" aria-labelledby="llm-inference-tabs-panel-9-sub-4" hidden><div class="card card-w">
 <h3>题目</h3>
 <p>为 LLM 推理集群设计高效的 KV 缓存管理系统。</p>
 
@@ -1948,7 +2299,7 @@ response = client.chat.completions.create(
 <div class="qa-q">追问：多模型场景下 KV 缓存管理有什么额外挑战？</div>
 <div class="qa-a"><p>(1) <strong>异构 block 大小</strong>：不同模型的 head_dim、num_heads 不同，block 大小不统一。解决：统一到字节粒度的 slab allocator。(2) <strong>模型切换时的缓存失效</strong>：模型从 GPU 换出时，其 KV 缓存也要处理——可以保留等模型回来，也可以驱逐释放空间。(3) <strong>预测准确性依赖模型</strong>：不同模型的输出长度分布不同，需要 per-model 预测器。</p></div>
 </div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-5" aria-labelledby="llm-inference-tabs-panel-5-sub-5" hidden><div class="card card-m">
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-9-subpanel-5" aria-labelledby="llm-inference-tabs-panel-9-sub-5" hidden><div class="card card-m">
 <h3>SLO 指标体系：TTFT、TPOT 与延迟分位数</h3>
 <p>推理服务不是&quot;吞吐越高越好&quot;，而是要在 SLO 约束下最大化吞吐。面试官常考的 SLO 指标有明确的物理含义和优化方向。</p>
 </div>
@@ -2153,7 +2504,7 @@ response = client.chat.completions.create(
 <div class="qa-section"><div class="qa-section-title">生态</div><p>vLLM：社区活跃、模型支持最快、与 LangChain/vLLM Production Stack/K8s 集成好。TRT-LLM：NVIDIA 官方支持、与 Triton Inference Server 深度集成、企业级 SLA。</p></div>
 <div class="qa-summary">快速上线/研究/多样模型选 vLLM；NVIDIA 全栈、极致性能、大厂核心业务选 TRT-LLM + Triton。</div>
 </div>
-</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-6" aria-labelledby="llm-inference-tabs-panel-5-sub-6" hidden><h2>副本、模型并行与拓扑</h2>
+</div></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-9-subpanel-6" aria-labelledby="llm-inference-tabs-panel-9-sub-6" hidden><h2>副本、模型并行与拓扑</h2>
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q1：分布式推理和分布式训练最大的区别是什么？</div>
 <div class="qa-a"><p>训练要反向传播、同步梯度并更新状态，通常关注吞吐、收敛时间和恢复；推理通常没有梯度同步，但要管理动态请求、KV 和尾延迟。推理的模型副本可独立处理请求，TP/PP 内部仍需协同通信，不能说推理不需要分布式同步。</p><p><strong>追问：同样的并行配置能通用吗？</strong>未必。小 batch decode 更容易暴露每层通信延迟，训练中能被大计算量隐藏的通信，在推理中可能成为主导。</p></div>
@@ -2198,7 +2549,7 @@ response = client.chat.completions.create(
 <div class="qa-q">Q10：RL 训推协同里，权重更新和 KV Cache 有什么关系？</div>
 <div class="qa-a"><p>Rollout 用某一策略版本生成轨迹，训练更新后将新权重同步给推理实例。系统需记录轨迹对应的策略版本，并控制更新与生成的并发边界。旧 KV 由旧权重产生，通常不能直接接到新权重上继续生成。</p><p><strong>追问：怎样切换版本？</strong>可以让在途请求继续使用旧版本，新请求路由到新版本；或排空后整体切换并使缓存失效。异步 rollout 还要记录策略滞后并按训练算法处理，不能只靠缓存管理解决。权重分片与推理并行布局不同，也要付出重排和传输成本。</p></div>
 </div>
-<p>路由、迁移、混部和版本切换题按系统约束推导具体设计；上述耗时数字是示例估算，不是框架性能承诺。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-7" aria-labelledby="llm-inference-tabs-panel-5-sub-7" hidden><h2>从模型声明到可访问服务</h2>
+<p>路由、迁移、混部和版本切换题按系统约束推导具体设计；上述耗时数字是示例估算，不是框架性能承诺。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-9-subpanel-7" aria-labelledby="llm-inference-tabs-panel-9-sub-7" hidden><h2>从模型声明到可访问服务</h2>
 <p>模型上线平台接收模型位置、镜像或 Runtime、资源规格和服务策略，持续把这些期望转化为运行中的实例。KServe 的 <code>InferenceService</code> 路径提供这一层声明式管理；vLLM 在实例内部执行推理。以 Standard 模式为例：</p>
 <pre><code class="language-text">InferenceService + ServingRuntime
           ↓ 校验、默认值、调谐
@@ -2239,7 +2590,7 @@ Pod → 模型文件准备 → 引擎加载 → Readiness → 接入流量
 <div class="qa-q">Q：平台 Controller、GPU 调度器和请求 Router 怎样分工？</div>
 <div class="qa-a"><p>Controller 管服务期望和子资源生命周期；队列与设备调度决定工作负载何时放行、运行在哪个节点及设备；Router 根据模型、缓存和负载把每条请求送到实例。它们使用的状态和决策频率不同，应通过明确的资源状态、Ready 端点和运行指标衔接。</p></div>
 </div>
-<p>核对日期：2026-10-29。官方页面当前为 KServe 0.20；所引作者示例使用 0.18，配置字段应按部署版本校验。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-5-subpanel-8" aria-labelledby="llm-inference-tabs-panel-5-sub-8" hidden><h2>指标驱动的扩缩容闭环</h2>
+<p>核对日期：2026-10-29。官方页面当前为 KServe 0.20；所引作者示例使用 0.18，配置字段应按部署版本校验。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-9-subpanel-8" aria-labelledby="llm-inference-tabs-panel-9-sub-8" hidden><h2>指标驱动的扩缩容闭环</h2>
 <p>推理实例的显存包含常驻权重、运行空间和 KV Cache。即使请求很少，显存也可能接近预分配上限；GPU 利用率达到高值后，也未必能区分一个请求与大量积压。扩缩容应观察待处理工作量，并用 TTFT、ITL 和吞吐验证效果。</p>
 <p>KServe 的 KEDA 示例采用以下路径；官方示例使用 Standard 部署配置，文档也将这一路径称为 Raw 模式：<a href="https://kserve.github.io/website/docs/model-serving/predictive-inference/autoscaling/keda-autoscaler">KServe KEDA 集成</a></p>
 <pre><code class="language-text">vLLM /metrics → Prometheus → KEDA metrics-apiserver
@@ -2285,7 +2636,7 @@ InferenceService → ScaledObject → HPA → Deployment 副本数
 <div class="qa-q">Q：模型服务缩容怎样尽量保持健康？</div>
 <div class="qa-a"><p>先确认剩余热容量能承载流量，再让目标实例停止接新请求并排空在途连接。若涉及迁移，先在目标准备资源、加载模型并验证健康，再切流和释放来源。没有冗余容量且来源必须立即退出时，无法承诺零中断，需要排队、限流或明确降级。</p></div>
 </div>
-<p>核对日期：2026-10-29。公式与容量规划是解释性分析；本文未报告 GPU 实测结果。</p></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::08-serving-engines-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::08-serving-engines-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="4"><span class="tab-step-label">上一篇</span><span class="tab-step-title">性能与优化</span></button><button type="button" class="tab-step tab-step-next" data-step-target="6"><span class="tab-step-label">下一篇</span><span class="tab-step-title">请求路由与分布式缓存</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-6" aria-labelledby="llm-inference-tabs-tab-6" data-mid="llm-inference-tabs::22-vllm-runtime-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>请求路由与分布式缓存</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-6-sub-1" aria-controls="llm-inference-tabs-panel-6-subpanel-1" aria-selected="true" title="vLLM 请求执行"><span class="subtab-title">vLLM 请求执行</span><span class="subtab-desc">V1 进程、迭代调度、APC 块生命周期与显存计算</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-6-sub-2" aria-controls="llm-inference-tabs-panel-6-subpanel-2" aria-selected="false" title="PD 分离与编排"><span class="subtab-title">PD 分离与编排</span><span class="subtab-desc">P/D 选址、代理串联、KV 传输、租约与失败清理</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-6-sub-3" aria-controls="llm-inference-tabs-panel-6-subpanel-3" aria-selected="false" title="Kthena 路由实现"><span class="subtab-title">Kthena 路由实现</span><span class="subtab-desc">ModelRoute/ModelServer、两类缓存索引与 PD 分组</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-6-sub-4" aria-controls="llm-inference-tabs-panel-6-subpanel-4" aria-selected="false" title="llm-d 缓存路由"><span class="subtab-title">llm-d 缓存路由</span><span class="subtab-desc">EPP、KV events、热点控制与跨副本 P2P 共享</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-6-sub-5" aria-controls="llm-inference-tabs-panel-6-subpanel-5" aria-selected="false" title="缓存路由实验与排障"><span class="subtab-title">缓存路由实验与排障</span><span class="subtab-desc">对照分组、冷热缓存、指标分母与故障诊断</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-6-subpanel-1" aria-labelledby="llm-inference-tabs-panel-6-sub-1" ><h2>请求进入 vLLM 后，谁决定下一步计算</h2>
+<p>核对日期：2026-10-29。公式与容量规划是解释性分析；本文未报告 GPU 实测结果。</p></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::08-serving-engines-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::08-serving-engines-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="8"><span class="tab-step-label">上一篇</span><span class="tab-step-title">推理实验与诊断</span></button><button type="button" class="tab-step tab-step-next" data-step-target="10"><span class="tab-step-label">下一篇</span><span class="tab-step-title">请求路由与分布式缓存</span></button></div></div></article><article class="tab-panel" role="tabpanel" id="llm-inference-tabs-panel-10" aria-labelledby="llm-inference-tabs-tab-10" data-mid="llm-inference-tabs::22-vllm-runtime-md" data-subtabs hidden><div class="tab-panel-head"><div class="tab-panel-kicker">内容模块</div><h2>请求路由与分布式缓存</h2><div class="subtabs-nav" role="tablist" aria-label="相关知识点"><button class="subtab-button active" type="button" role="tab" id="llm-inference-tabs-panel-10-sub-1" aria-controls="llm-inference-tabs-panel-10-subpanel-1" aria-selected="true" title="vLLM 请求执行"><span class="subtab-title">vLLM 请求执行</span><span class="subtab-desc">V1 进程、迭代调度、APC 块生命周期与显存计算</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-10-sub-2" aria-controls="llm-inference-tabs-panel-10-subpanel-2" aria-selected="false" title="PD 分离与编排"><span class="subtab-title">PD 分离与编排</span><span class="subtab-desc">P/D 选址、代理串联、KV 传输、租约与失败清理</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-10-sub-3" aria-controls="llm-inference-tabs-panel-10-subpanel-3" aria-selected="false" title="Kthena 路由实现"><span class="subtab-title">Kthena 路由实现</span><span class="subtab-desc">ModelRoute/ModelServer、两类缓存索引与 PD 分组</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-10-sub-4" aria-controls="llm-inference-tabs-panel-10-subpanel-4" aria-selected="false" title="llm-d 缓存路由"><span class="subtab-title">llm-d 缓存路由</span><span class="subtab-desc">EPP、KV events、热点控制与跨副本 P2P 共享</span></button><button class="subtab-button" type="button" role="tab" id="llm-inference-tabs-panel-10-sub-5" aria-controls="llm-inference-tabs-panel-10-subpanel-5" aria-selected="false" title="缓存路由实验与排障"><span class="subtab-title">缓存路由实验与排障</span><span class="subtab-desc">对照分组、冷热缓存、指标分母与故障诊断</span></button></div></div><div class="tab-panel-body"><div class="subtabs-panels"><div class="subtab-panel active" role="tabpanel" id="llm-inference-tabs-panel-10-subpanel-1" aria-labelledby="llm-inference-tabs-panel-10-sub-1" ><h2>请求进入 vLLM 后，谁决定下一步计算</h2>
 <p>vLLM 的实例内部同时管理多条请求。API 进程负责协议、输入预处理和流式输出；EngineCore 中的 Scheduler 决定每轮处理哪些请求、各处理多少 token；KVCacheManager 管理缓存块；GPU Worker 中的 ModelRunner 准备张量、调用模型并执行采样。一个模型副本可以跨多个 GPU，不能把一个 HTTP 请求等同于一个 GPU Pod。</p>
 <pre><code class="language-text">HTTP 请求 → 模板渲染与 tokenization → EngineCore 的等待队列
   → Scheduler：本轮 token 预算、序列数限制、KV 空间检查
@@ -2326,7 +2677,7 @@ H2 = hash(H1, tokens[2b:3b], 额外标识)</code></pre>
 <div class="qa-q">Q：GPU 利用率高，但 TTFT 很差，应如何定位？</div>
 <div class="qa-a"><p>先把 TTFT 拆成入口等待、实例排队、预处理、实际 prefill 和首个结果返回。检查输入长度分布、未命中 token 数、等待请求和 KV 压力，再看迭代耗时与 GPU kernel 时间线。高 GPU 利用率只说明采样窗口中 GPU 忙，无法证明排队合理或计算都对业务有用。可能需要限流、调整 token 预算、改善缓存命中或增加副本，具体取决于耗时分解。</p></div>
 </div>
-<p>来源：<a href="https://github.com/vllm-project/vllm/blob/cf3f6405b849f2b672d93af0c4cf4e5e6dc6bd1b/docs/design/arch_overview.md">vLLM 进程架构</a>、<a href="https://github.com/vllm-project/vllm/blob/cf3f6405b849f2b672d93af0c4cf4e5e6dc6bd1b/docs/design/prefix_caching.md">APC 设计与块生命周期</a>。核对日期：2026-10-29；数值例子为公式推算。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-6-subpanel-2" aria-labelledby="llm-inference-tabs-panel-6-sub-2" hidden><h2>PD 分离中的三项职责</h2>
+<p>来源：<a href="https://github.com/vllm-project/vllm/blob/cf3f6405b849f2b672d93af0c4cf4e5e6dc6bd1b/docs/design/arch_overview.md">vLLM 进程架构</a>、<a href="https://github.com/vllm-project/vllm/blob/cf3f6405b849f2b672d93af0c4cf4e5e6dc6bd1b/docs/design/prefix_caching.md">APC 设计与块生命周期</a>。核对日期：2026-10-29；数值例子为公式推算。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-10-subpanel-2" aria-labelledby="llm-inference-tabs-panel-10-sub-2" hidden><h2>PD 分离中的三项职责</h2>
 <p>一次请求的 Prefill 和 Decode 可以在不同实例上执行。Prefill 处理输入并产生 KV；Decode 使用这些状态逐 token 生成。端到端流程由请求级编排组件串联，KV 的搬运交给引擎 Connector 和传输后端，各实例的内部 Scheduler 继续负责自己的计算队列。</p>
 <div class="table-scroll"><table>
 <tr><th>职责</th><th>典型组件</th><th>维护的状态</th></tr>
@@ -2374,7 +2725,7 @@ D：确认所需状态可用后进入生成，流式返回
 <div class="qa-q">Q：多轮对话的 KV 在 D 上，下一轮为什么可能还要传回 P？</div>
 <div class="qa-a"><p>D 拥有前一轮生成 token 对应的 KV，而 P 可能只保留了旧输入。下一轮完整上下文包含这些生成内容。如果只固定单向 P→D，P 仍可能重算一段已有历史。双向 KV 或跨副本共享可让 P 拉取已有历史，再计算新增后缀。是否值得取决于可复用长度、缓存保留时间和传输成本；需要会话元数据和有效的块生命周期。</p></div>
 </div>
-<p>来源：<a href="https://github.com/vllm-project/vllm/blob/cf3f6405b849f2b672d93af0c4cf4e5e6dc6bd1b/docs/features/nixl_connector_usage.md">vLLM NIXL 使用与租约</a>、<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/docs/architecture/disaggregation/pd-disaggregation.md">llm-d PD 编排</a>、<a href="https://github.com/volcano-sh/kthena/blob/45d12f13ebb31a88a04723fd82fa7be550633825/pkg/kthena-router/connectors/nixl.go">Kthena NIXL 代理实现</a>。核对日期：2026-10-29。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-6-subpanel-3" aria-labelledby="llm-inference-tabs-panel-6-sub-3" hidden><h2>从模型名到具体实例</h2>
+<p>来源：<a href="https://github.com/vllm-project/vllm/blob/cf3f6405b849f2b672d93af0c4cf4e5e6dc6bd1b/docs/features/nixl_connector_usage.md">vLLM NIXL 使用与租约</a>、<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/docs/architecture/disaggregation/pd-disaggregation.md">llm-d PD 编排</a>、<a href="https://github.com/volcano-sh/kthena/blob/45d12f13ebb31a88a04723fd82fa7be550633825/pkg/kthena-router/connectors/nixl.go">Kthena NIXL 代理实现</a>。核对日期：2026-10-29。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-10-subpanel-3" aria-labelledby="llm-inference-tabs-panel-10-sub-3" hidden><h2>从模型名到具体实例</h2>
 <p>Kthena 为模型服务提供部署管理和请求路由。一次推理请求进入 Router 后，先根据模型名和请求规则匹配 ModelRoute，再选择目标 ModelServer，最后在其后端 Pod 中进行过滤和评分。模型内部计算由 vLLM、SGLang 等引擎执行。</p>
 <pre><code class="language-text">HTTP 请求
   → 认证 / 限流与请求解析
@@ -2423,7 +2774,7 @@ D：确认所需状态可用后进入生成，流式返回
 <div class="qa-q">Q：Kthena、KTransformers 和 Volcano 是一类东西吗？</div>
 <div class="qa-a"><p>Kthena 主要处理模型服务编排和请求路由；KTransformers 是推理执行与异构计算方向的框架；Volcano 主要做 Kubernetes 作业和资源调度。它们可以位于一条服务链路的不同层，不能仅因为名字相近就互换解释。</p></div>
 </div>
-<p>来源：<a href="https://kthena.volcano.sh/docs/architecture/kthena-router">Router 架构</a>、<a href="https://github.com/volcano-sh/kthena/blob/45d12f13ebb31a88a04723fd82fa7be550633825/pkg/kthena-router/scheduler/plugins/prefix_cache.go">prefix-cache 源码</a>、<a href="https://github.com/volcano-sh/kthena/blob/45d12f13ebb31a88a04723fd82fa7be550633825/pkg/kthena-router/scheduler/plugins/kvcache_aware.go">kvcache-aware 源码</a>、<a href="https://github.com/volcano-sh/kthena/blob/45d12f13ebb31a88a04723fd82fa7be550633825/pkg/kthena-router/scheduler/scheduler_impl.go">PD 选址实现</a>。核对日期：2026-10-29；当前主线能力需与部署版本对应。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-6-subpanel-4" aria-labelledby="llm-inference-tabs-panel-6-sub-4" hidden><h2>多副本的 KV 复用有两条数据路径</h2>
+<p>来源：<a href="https://kthena.volcano.sh/docs/architecture/kthena-router">Router 架构</a>、<a href="https://github.com/volcano-sh/kthena/blob/45d12f13ebb31a88a04723fd82fa7be550633825/pkg/kthena-router/scheduler/plugins/prefix_cache.go">prefix-cache 源码</a>、<a href="https://github.com/volcano-sh/kthena/blob/45d12f13ebb31a88a04723fd82fa7be550633825/pkg/kthena-router/scheduler/plugins/kvcache_aware.go">kvcache-aware 源码</a>、<a href="https://github.com/volcano-sh/kthena/blob/45d12f13ebb31a88a04723fd82fa7be550633825/pkg/kthena-router/scheduler/scheduler_impl.go">PD 选址实现</a>。核对日期：2026-10-29；当前主线能力需与部署版本对应。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-10-subpanel-4" aria-labelledby="llm-inference-tabs-panel-10-sub-4" hidden><h2>多副本的 KV 复用有两条数据路径</h2>
 <p>每个 vLLM 副本有自己的缓存。单实例开启 APC，并不会让其他副本自动看到这些 KV。多副本复用可以把请求送到缓存所在实例，也可以把缓存搬到承担请求的实例。</p>
 <div class="table-scroll"><table>
 <tr><th>机制</th><th>移动什么</th><th>主要状态</th><th>成本</th></tr>
@@ -2468,7 +2819,7 @@ KV 数据：引擎/缓存层 ←──── NIXL 等传输通路 ────�
 <div class="qa-q">Q：llm-d 与 Kthena 应该怎样比较？</div>
 <div class="qa-a"><p>二者都覆盖模型服务的请求路由，均需结合缓存与负载。llm-d 在 Gateway/Proxy、EPP、Routing Sidecar 和引擎之间划分职责；Kthena 有 ModelRoute/ModelServer 和独立 Router，并通过插件与 connector 选址、串联 PD。比较应落到依赖、协议、状态源、引擎支持和运维成本，而不是仅比较一个“缓存感知”标签。</p></div>
 </div>
-<p>来源：<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/docs/architecture/kv-management/prefix-cache-aware-routing.md">llm-d 前缀路由</a>、<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/docs/architecture/kv-management/kv-indexer.md">KV 索引及事件</a>、<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/guides/precise-prefix-cache-routing/README.md">当前精确路由部署指南</a>、<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/guides/p2p-kv-cache-sharing/README.md">P2P 共享实验指南</a>。核对日期：2026-10-29。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-6-subpanel-5" aria-labelledby="llm-inference-tabs-panel-6-sub-5" hidden><h2>用对照实验识别优化来自哪里</h2>
+<p>来源：<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/docs/architecture/kv-management/prefix-cache-aware-routing.md">llm-d 前缀路由</a>、<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/docs/architecture/kv-management/kv-indexer.md">KV 索引及事件</a>、<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/guides/precise-prefix-cache-routing/README.md">当前精确路由部署指南</a>、<a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/guides/p2p-kv-cache-sharing/README.md">P2P 共享实验指南</a>。核对日期：2026-10-29。</p></div><div class="subtab-panel" role="tabpanel" id="llm-inference-tabs-panel-10-subpanel-5" aria-labelledby="llm-inference-tabs-panel-10-sub-5" hidden><h2>用对照实验识别优化来自哪里</h2>
 <p>多副本推理至少应比较单实例 APC、普通多副本负载均衡、缓存感知路由，以及启用实际 KV 传输后的配置。每次只改变一个机制，并固定模型版本、硬件、TP/PP、最大上下文、输入输出分布与请求速率。下面是实验设计，不是已经运行得到的性能结果。</p>
 <div class="table-scroll"><table>
 <tr><th>实验组</th><th>改变项</th><th>能回答的问题</th></tr>
@@ -2509,7 +2860,7 @@ KV 数据：引擎/缓存层 ←──── NIXL 等传输通路 ────�
 <div class="qa-q">Q：没有 GPU 集群时能验证到哪一步？</div>
 <div class="qa-a"><p>可以用代码阅读、请求日志样例和离散事件模拟验证选址规则、成本比较、状态失效与重试流程。模拟结果不能证明真实 KV 命中或 GPU 性能。需要 GPU 的部分包括模型实际运行、KV 传输完成、数值正确性以及端到端性能；汇报时分别记录完成了哪些验证。</p></div>
 </div>
-<p>可执行部署以官方对应版本的 <a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/guides/precise-prefix-cache-routing/README.md">精确路由指南</a> 与 <a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/guides/pd-disaggregation/README.md">PD 指南</a> 为准；上述对照分组与诊断题是独立设计的验证方案。</p></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::22-vllm-runtime-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::22-vllm-runtime-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="5"><span class="tab-step-label">上一篇</span><span class="tab-step-title">多模型服务与引擎</span></button></div></div></article></div></section>
+<p>可执行部署以官方对应版本的 <a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/guides/precise-prefix-cache-routing/README.md">精确路由指南</a> 与 <a href="https://github.com/llm-d/llm-d/blob/361e1b7678ea228675b99ef7b8b5acfe7e295969/guides/pd-disaggregation/README.md">PD 指南</a> 为准；上述对照分组与诊断题是独立设计的验证方案。</p></div></div></div><div class="tab-panel-footer"><button type="button" class="tab-done" data-mid="llm-inference-tabs::22-vllm-runtime-md" aria-pressed="false"><span class="tab-done-icon" aria-hidden="true">✓</span><span class="tab-done-label">标记为已浏览</span></button><div class="tab-last-seen" data-mid="llm-inference-tabs::22-vllm-runtime-md" hidden><span class="tab-last-seen-label">上次学习</span><span class="tab-last-seen-value"></span></div><div class="tab-step-row"><button type="button" class="tab-step tab-step-prev" data-step-target="9"><span class="tab-step-label">上一篇</span><span class="tab-step-title">多模型服务与引擎</span></button></div></div></article></div></section>
   </main>
 </div>
 <footer class="site-footer">

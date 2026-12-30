@@ -7,7 +7,7 @@
 <li>GPU 算力单元大量空闲，时间全花在"等权重从 HBM 搬过来"</li>
 </ul>
 <p>这就是投机解码的机会：既然读一次权重这么贵，能不能"顺便"多验证几个 token？如果验证 k+1 个 token 的代价只比生成 1 个略高，而其中平均有 k 个被接受，那就能获得接近 k 倍的加速。</p>
-<div class="qa-summary">面试口径：decode 的瓶颈不是算，是"读权重"；一次 forward 读完全部权重，如果能在同一次 forward 里验证多个位置，边际成本很低。</div>
+<div class="qa-summary">小批量、权重读取占主导时，多验证几个位置可以分摊权重读取成本。是否加速还要看候选命中和额外计算。</div>
 </div>
 
 <div class="card card-d">
@@ -15,9 +15,9 @@
 <p>最基础的投机解码用一个<strong>小 draft model</strong>（同架构但层数更少/维度更小）和大 target model 配合：</p>
 <ol>
 <li><strong>Draft 阶段</strong>：用小模型自回归生成 k 个候选 token（$x_1, x_2, ..., x_k$）。这 k 步每步只需要读小模型权重，成本很低。</li>
-<li><strong>Verify 阶段</strong>：把 prefix + k 个 draft token 拼在一起，作为长度为 k+1 的序列，喂给大模型做<strong>一次并行 forward pass</strong>，同时得到所有 k+1 个位置的输出分布。</li>
+<li><strong>Verify 阶段</strong>：在已有前缀 KV 的普通稳态下，把尚未处理的最后一个位置与 k 个候选拼成 k+1 个新位置，喂给大模型做<strong>一次并行 forward pass</strong>，同时得到所有 k+1 个位置的输出分布。</li>
 <li><strong>Accept/Reject</strong>：从第一个 draft token 开始逐个检查：如果大模型也"认同"这个 token，就接受；遇到第一个不被接受的位置，在该位置从一个修正后的分布里采样一个 token 作为真正输出，丢弃后面所有 draft token。</li>
-<li><strong>循环</strong>：以新接受的 token 为新 prefix，回到第 1 步。</li>
+<li><strong>循环</strong>：全部接受时还可从目标模型补采一个 token。把本轮确认的输出追加到上下文，丢弃未通过的候选状态，开始下一轮。</li>
 </ol>
 
 <img src="../../../resources/images/llm-inference/speculative-decoding.svg" alt="投机解码：Draft 生成 + Target 并行验证" loading="lazy">
@@ -30,37 +30,32 @@
 <p>投机解码不能牺牲输出质量——必须保证最终输出和直接用大模型生成的分布<strong>完全一致</strong>。这靠 rejection sampling 实现：</p>
 <p>设 draft model 在位置 i 的分布为 $p_d(x_i | x_{&lt;i})$，target model 的分布为 $p_t(x_i | x_{&lt;i})$。对于 draft 给出的 token $x_i$：</p>
 <ul>
-<li><strong>接受概率</strong>：$a_i = \min\left(1, \dfrac{p_t(x_i | x_{&lt;i})}{\alpha \cdot p_d(x_i | x_{&lt;i})}\right)$，其中 α 是温度调节因子（通常 α=1）。如果 target 对这个 token 的概率比 draft 高，一定接受；如果 draft 给的概率过高，以概率 $p_t / (\alpha p_d)$ 接受。</li>
-<li><strong>拒绝时的修正分布</strong>：如果拒绝，不能直接用 draft 的 token，而是从<strong>残差分布</strong>采样：$p'(x) = \dfrac{\max(0,\; p_t(x) - \alpha \cdot p_d(x))}{Z}$，其中 Z 是归一化常数。这个分布就是"target 想要但 draft 没覆盖到的部分"，确保整体分布等价于直接从 target 采样。</li>
+<li><strong>接受概率</strong>：$a_i = \min\left(1, \dfrac{p_t(x_i | x_{&lt;i})}{p_d(x_i | x_{&lt;i})}\right)$，两侧使用各自实际采样分布。如果 target 对这个 token 的概率比 draft 高，一定接受；如果 draft 给的概率过高，以概率 $p_t / p_d$ 接受。</li>
+<li><strong>拒绝时的修正分布</strong>：如果拒绝，不能直接用 draft 的 token，而是从<strong>残差分布</strong>采样：$p'(x) = \dfrac{\max(0,\; p_t(x) - p_d(x))}{Z}$，其中 Z 是归一化常数。这个分布就是"target 想要但 draft 没覆盖到的部分"，确保整体分布等价于直接从 target 采样。</li>
 </ul>
 
 ```python
-def speculative_sample(p_target, p_draft, draft_token, alpha=1.0):
-    accept_prob = min(1.0, p_target[draft_token] / (alpha * p_draft[draft_token]))
-    if random.random() < accept_prob:
+import numpy as np
+
+def speculative_sample(p_target, p_draft, draft_token):
+    accept_prob = min(1.0, p_target[draft_token] / (p_draft[draft_token]))
+    if np.random.random() < accept_prob:
         return draft_token, True  # 接受
     else:
         # 从残差分布采样
-        residual = np.maximum(0, p_target - alpha * p_draft)
+        residual = np.maximum(0, p_target - p_draft)
         residual = residual / residual.sum()
-        return sample_from(residual), False  # 拒绝，用修正分布
+        return np.random.choice(len(residual), p=residual), False  # 拒绝，用修正分布
 ```
 
 <div class="qa-summary">直觉：draft 猜得准（target 概率高）就接受；猜错了就从"target 想要但 draft 给低了"的部分补采一个 token。数学上可以严格证明这和直接从 target 采样同分布。</div>
 </div>
 
 <div class="card card-m">
-<h3>Acceptance Rate 和加速比</h3>
-<p>投机解码的加速比直接取决于<strong>接受率</strong>（acceptance rate）——平均每轮 verify 有多少个 draft token 被接受。设接受率为 β，draft 每步代价为 $c_d$，target 每步代价为 $c_t$，draft 长度为 k：</p>
-<p>$$\text{Speedup} \approx \frac{1}{\dfrac{c_t}{c_t} \cdot \dfrac{1}{\mathbb{E}[\text{accepted tokens}]} + \dfrac{k \cdot c_d}{c_t} \cdot \dfrac{1}{\mathbb{E}[\text{accepted tokens}]}}$$</p>
-<p>简单估算：如果 draft 模型足够小（$c_d \ll c_t$），加速比约等于平均接受 token 数：</p>
-<table>
-<tr><th>Draft 模型质量</th><th>典型接受率</th><th>典型加速比</th></tr>
-<tr><td>同家族小模型（如 7B draft 猜 70B）</td><td>70%~90%</td><td>2~3x</td></tr>
-<tr><td>跨家族 draft 模型</td><td>40%~60%</td><td>1.2~1.8x（可能不划算）</td></tr>
-<tr><td>同模型自推测（Medusa/EAGLE）</td><td>60%~80%</td><td>2~3x</td></tr>
-</table>
-<p>Draft 长度 k 需要调优：k 太小浪费并行容量，k 太大则 draft 生成开销上升且后面 token 接受率递减。常用 k=3~5。</p>
+<h3>为什么候选接受率相同，加速比仍可能不同？</h3>
+<p>假设目标模型单步 10 ms。草稿和验证一起花 18 ms，这一轮确认 2 个候选并补采 1 个，一共得到 3 个输出。直接生成需要 30 ms，理想加速约 1.67 倍。如果只得到 1 个输出，反而慢了 8 ms。</p>
+<p>忽略提前结束和输出上限，若每个位置在前面全被接受的条件下以 0.8 的概率通过，草稿长度 3，平均有效输出数为 1 + 0.8 + 0.8² + 0.8³ = 2.952。加速比估算为平均有效输出数乘直接解码单步时间，再除以草稿、验证、回滚等整轮总时间。验证成本不能固定当成一次普通解码。</p>
+<p>再看分布修正。草稿给 A、B 的概率为 0.8、0.2，目标为 0.5、0.5。A 有 0.5 / 0.8 的概率被接受，B 全部接受。被拒的 0.3 概率质量全部补给 B，最终才是各 0.5。若直接按目标分布重抽，会让 A 多得到 0.15。见<a href="https://arxiv.org/abs/2211.17192">投机采样原论文</a>。</p>
 </div>
 
 <div class="card card-s">
@@ -157,7 +152,7 @@ Tree draft:  [prefix] → t1a ── t2a ── t3a
 
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 投机解码为什么能加速（从 HBM 带宽角度）？</div>
-<div class="qa-a"><p>Autoregressive decode 每步生成 1 个 token，但必须把整个模型的所有权重从 HBM 读一遍。Decode 阶段的算子是 GEMV（矩阵×向量），计算量相对于访存量很小，属于 memory-bound——GPU 算力大量空闲，时间花在等权重传输。投机解码在 verify 阶段，用同样"读一遍大模型权重"的代价，通过一次并行 forward 同时计算 k+1 个位置的输出分布，相当于"顺便"验证 k 个 draft token。因为这 k+1 个位置的计算量相对于"读完全部权重"的带宽代价仍然很小，所以 verify k+1 个 token 的时间只比生成 1 个 token 略多，但如果平均接受 β·k 个 token，就获得了相应的加速比。</p></div>
+<div class="qa-a"><p>密集模型单路生成时，如果每步大部分时间在读权重，一次验证多个候选就能让多个位置共用这次读取。要看同一时间内最终交付了多少有效 token。如果草稿也很贵或大部分候选都被拒，实际可能更慢。</p></div>
 </div>
 
 <div class="qa" onclick="this.classList.toggle('open')">
@@ -167,7 +162,7 @@ Tree draft:  [prefix] → t1a ── t2a ── t3a
 
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: 拒绝采样（Rejection Sampling）怎么保证输出分布不变？</div>
-<div class="qa-a"><p>数学保证：对于每个 draft token x_i，以 min(1, p_t(x_i)/(α·p_d(x_i))) 的概率接受；如果拒绝，则从残差分布 p'(x) ∝ max(0, p_t(x) - α·p_d(x)) 采样。可以证明，经过这个 accept/reject 机制后，被接受 token 的边缘分布恰好等于 target 分布 p_t。直觉上：当 draft 分布在某处概率过高（p_d > p_t），rejection 会以相应概率拒绝它；当 draft 分布在某处概率过低（p_d < p_t），被拒绝后残差分布正好补上这些缺失的概率质量，最终两者加起来精确还原 p_t。α=1 时是标准形式。</p></div>
+<div class="qa-a"><p>数学保证：对于每个 draft token x_i，以 min(1, p_t(x_i)/(p_d(x_i))) 的概率接受；如果拒绝，则从残差分布 p'(x) ∝ max(0, p_t(x) - p_d(x)) 采样。可以证明，经过这个 accept/reject 机制后，包含拒绝后补采的最终 token 分布恰好等于 target 分布 p_t。直觉上：当 draft 分布在某处概率过高（p_d > p_t），rejection 会以相应概率拒绝它；当 draft 分布在某处概率过低（p_d < p_t），被拒绝后残差分布正好补上这些缺失的概率质量，最终两者加起来精确还原 p_t。</p></div>
 </div>
 
 <div class="qa" onclick="this.classList.toggle('open')">

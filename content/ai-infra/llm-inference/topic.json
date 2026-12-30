@@ -1,6 +1,6 @@
 {
   "title": "LLM 推理系统",
-  "subtitle": "推理总览 · 请求生命周期 · Prefill/Decode · KV Cache · 量化 · 投机解码 · 多 LoRA · 性能优化 · 引擎选型 · 部署运维",
+  "subtitle": "硬件与算子 · Prefill 与 Decode · KV Cache · vLLM V1 · SGLang · 推理性能诊断 · 量化与投机解码 · 分布式服务",
   "kicker": "Serving System",
   "tags": [
     "llm",
@@ -38,6 +38,32 @@
                   "file": "02-request-lifecycle.md"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "title": "硬件与推理性能",
+          "description": "从一个 token 到显存读写、内核执行和异构专家",
+          "items": [
+            {
+              "title": "一个 token 的旅程",
+              "description": "输入、权重、激活与逐层增长的 KV",
+              "file": "29-chip-to-token.md"
+            },
+            {
+              "title": "带宽与算力实算",
+              "description": "改变批大小和历史长度，估算每轮数据量与时间下界",
+              "file": "30-roofline-lab.md"
+            },
+            {
+              "title": "内核融合与图重放",
+              "description": "从中间结果的读写到在线 softmax、CPU 提交开销",
+              "file": "31-kernel-trace.md"
+            },
+            {
+              "title": "MoE 与异构访存",
+              "description": "专家放置、激活传输、NUMA 和同步等待",
+              "file": "32-moe-locality.md"
             }
           ]
         },
@@ -103,7 +129,7 @@
                 },
                 {
                   "title": "与 vLLM 深入",
-                  "description": "FlashAttention V1/V2、复杂度对比、vLLM 抢占/swapping/recomputation",
+                  "description": "FlashAttention 的访存复杂度与 vLLM 不同版本的抢占机制",
                   "file": "09-flashattention-vllm.md"
                 }
               ]
@@ -178,11 +204,79 @@
           ]
         },
         {
+          "title": "vLLM V1 源码",
+          "description": "调度器如何分配计算，GPU 如何找到每个位置",
+          "items": [
+            {
+              "title": "逐轮调度",
+              "description": "新问题插入解码批次后，如何分配有限预算",
+              "file": "33-vllm-scheduler.md"
+            },
+            {
+              "title": "缓存块与抢占",
+              "description": "相同提示词的命中边界、引用计数与恢复",
+              "file": "34-vllm-blocks.md"
+            },
+            {
+              "title": "GPU 批次执行",
+              "description": "手算每条请求的起点、逻辑位置和物理写槽",
+              "file": "35-vllm-runner.md"
+            }
+          ]
+        },
+        {
+          "title": "SGLang 源码",
+          "description": "从前缀树、批次构造到容量保护与重叠执行",
+          "items": [
+            {
+              "title": "批次构造",
+              "description": "追加输入与继续解码什么时候同批运行",
+              "file": "36-sglang-batches.md"
+            },
+            {
+              "title": "前缀树与 KV 池",
+              "description": "沿公共前缀拆节点，比较两种引擎的复用粒度",
+              "file": "37-sglang-radix.md"
+            },
+            {
+              "title": "准入与回收",
+              "description": "为什么命中缓存后，调度器还要再检查一次容量",
+              "file": "38-sglang-admit.md"
+            },
+            {
+              "title": "重叠执行与撤回",
+              "description": "如何隐藏主机开销，生成超出预计后如何恢复",
+              "file": "39-sglang-overlap.md"
+            }
+          ]
+        },
+        {
+          "title": "推理实验与诊断",
+          "description": "同一批请求对比两种引擎，再看非语言模型的性能瓶颈",
+          "items": [
+            {
+              "title": "引擎对照",
+              "description": "同样的工作在两个框架中如何执行",
+              "file": "40-engine-compare.md"
+            },
+            {
+              "title": "延迟排障实验",
+              "description": "用固定到达轨迹拆解长输入干扰、前缀复用与用户停顿",
+              "file": "41-serving-lab.md"
+            },
+            {
+              "title": "3D 生成优化",
+              "description": "图像编码、迭代采样和几何提取如何分别计时",
+              "file": "42-shape-inference.md"
+            }
+          ]
+        },
+        {
           "title": "多模型服务与引擎",
           "items": [
             {
               "title": "推理引擎对比",
-              "description": "AI Infra 视角 · 学习路线 · 13 题面试清单",
+              "description": "推理引擎的组件分工、执行路径和性能取舍",
               "file": "08-serving-engines.md",
               "level": "精通",
               "priority": 2,

@@ -1,12 +1,12 @@
 ## Prefill 阶段
 
-Prefill 阶段一次性处理完整 Prompt，计算所有输入 token 的 attention，并生成后续 Decode 所需的 KV Cache。它主要影响 `TTFT`，也就是用户看到第一个 token 前的等待时间。
+Prefill（预填充）处理尚未命中的提示词，生成后续解码所需的 KV Cache。输入可以一次算完，也可以分多轮推进。最后一个输入位置的输出用于采样首个新 token。它主要影响 `TTFT`，也就是用户看到第一个 token 前的等待时间。
 
 ## 输入与输出
 
 | 项目 | 内容 |
 |---|---|
-| 输入 | 完整 Prompt token 序列 |
+| 输入 | 本次新增的输入位置与已缓存前缀 |
 | 计算 | Embedding、QKV 投影、Attention、FFN、Logits |
 | 输出 | 首 token 分布、完整 Prompt 的 KV Cache |
 | 关键指标 | TTFT、Prefill tokens/s、排队等待时间 |

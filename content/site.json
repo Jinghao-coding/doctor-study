@@ -57,8 +57,8 @@
       "slug": "ai-infra/llm-inference",
       "source": "content/ai-infra/llm-inference/topic.json",
       "output": "pages/ai-infra/llm-inference/index.html",
-      "description": "Prefill/Decode、TTFT/TPOT、KV 缓存、PagedAttention、FlashAttention、连续批处理、投机解码、量化、多 LoRA 服务与推理引擎。",
-      "tags": ["llm", "inference", "kv-cache", "quantization"],
+      "description": "从显存带宽、算子与 MoE 到 vLLM V1、SGLang 源码，推演调度、KV 缓存、批次执行与性能排障。",
+      "tags": ["llm", "inference", "kv-cache", "quantization", "vLLM", "SGLang"],
       "color": "c1"
     },
     {

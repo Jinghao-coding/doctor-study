@@ -4,7 +4,7 @@
 <tr><th>特性</th><th>含义</th></tr>
 <tr><td>Fast（IO-Awareness）计算快</td><td>它没有减少总计算量（FLOPs），而是发现卡点不在算力而在显存读写。通过分块计算（tiling）和核函数融合（kernel fusion）降低对 HBM 的访问次数，从而加快整体速度。这种思路被称为 IO-Awareness。</td></tr>
 <tr><td>Memory-Efficient 省显存</td><td>标准 attention 前向要计算并保存 N×N 注意力矩阵，反向再读取做梯度，造成 O(N²) 存储压力。FlashAttention 用 online softmax 避开保存完整矩阵，把存储压力降到 O(N)。</td></tr>
-<tr><td>Exact 精确</td><td>之前的加速方法（如稀疏 attention）是近似，结果不等于标准 attention。FlashAttention 的结果与标准 attention 完全等同。</td></tr>
+<tr><td>Exact 精确</td><td>之前的加速方法（如稀疏 attention）是近似，结果不等于标准 attention。它计算相同的稠密注意力，浮点舍入可能有差异。</td></tr>
 </table>
 <div class="qa-summary">面试口径：FlashAttention 不减少计算量，而是减少 HBM 读写；它是精确的，不是近似的；核心手段是分块 + online softmax + kernel fusion。</div>
 </div>
@@ -30,26 +30,14 @@
 </div>
 
 <div class="card card-m">
-<h3>vLLM 抢占（preemption）：显存打满了怎么办</h3>
-<p>动态分配显存能同时处理更多 prompt，但没有为每个 prompt 预留充足空间。如果某一刻显存被打满、而所有 prompt 都还没推理完，vLLM 的处理策略：</p>
-<ol>
-<li><strong>FCFS（First-Come-First-Serve）</strong>：优先处理最早到来的请求。</li>
-<li><strong>抢占后到请求</strong>：GPU 资源不足时，为让先来的请求尽快完成，vLLM 对后到的请求执行"抢占"，暂时终止它们的执行。</li>
-<li>一旦决定抢占，vLLM 会<strong>暂停处理新到来的请求</strong>，把被抢占请求的 KV block 全部 swap 到 CPU，交换完成后才继续处理新请求。</li>
-<li>当 GPU 资源充足时，把 CPU 上的 KV block 重新加载回 GPU，恢复被抢占请求（或走 recomputation 重算）。</li>
-</ol>
-</div>
-
-<div class="card card-w">
-<h3>vLLM Swapping 策略：释放哪些、放到哪里</h3>
-<p><strong>问题 1：该释放哪些 KV cache？</strong> 一个请求可能对应多个 block，理论上可以释放部分、全部，或预测低频 block 释放（实现难、性价比低）。vLLM 采取 <strong>all-or-nothing 策略</strong>：释放被抢占请求的<strong>所有</strong> block。</p>
-<p><strong>问题 2：释放到哪里？</strong> 直接丢弃太浪费，vLLM 把这些 KV block 从 GPU <strong>swap 到 CPU</strong>，等 GPU 显存充足时再从 CPU 重载回来。</p>
+<h3>KV 空间不足时，运行中的请求如何继续？</h3>
+<p>新请求可以等。正在生成的请求需要不断追加 KV，如果下一块申请失败，调度器可能必须腾出空间。以 <a href="https://github.com/vllm-project/vllm/blob/v0.11.0/vllm/v1/core/sched/scheduler.py#L254-L288">vLLM v0.11.0 的 V1 调度器</a>为例，它会释放选中请求持有的块，把计算进度重置并放回等待队列。普通先来先服务和显式优先级策略的选择规则不同。</p>
+<p>恢复时用保留的输入和输出 token ID 重建状态。前缀仍能命中就能少算一部分。多个请求引用同一块时，只有最后一份引用释放后该块才重新可用。</p>
 </div>
 
 <div class="card card-s">
-<h3>vLLM Recomputation 策略</h3>
-<p>知道 swapping 后，重计算就好理解了：对于某些任务（比如 parallel sampling 中并行采样数 n=1 的任务），被抢占时可以<strong>不做 swap，而是直接释放它们的物理块</strong>，把请求重新放回等待队列，等资源充足时<strong>从 prefill 阶段重新开始推理</strong>。</p>
-<div class="qa-summary">Swapping 用"空间换时间"（KV 搬到 CPU 再搬回），Recomputation 用"时间换空间"（丢掉 KV 重新算）。vLLM 根据请求特征选择更划算的一种。</div>
+<h3>早期换出策略和重算的成本</h3>
+<p>换出把 KV 从设备搬到主机，恢复时再搬回，成本取决于字节量、主机容量以及可用链路带宽。重算则消耗模型执行时间。估算比较时要扣除可复用的前缀，并考虑传输能否重叠。上面的 V1 抢占路径使用重算，不能根据早期换出设计假定它会自动比较两种代价。</p>
 </div>
 
 <div class="qa" onclick="this.classList.toggle('open')">
@@ -59,5 +47,5 @@
 
 <div class="qa" onclick="this.classList.toggle('open')">
 <div class="qa-q">Q: vLLM swapping 和 recomputation 怎么选？</div>
-<div class="qa-a"><p>Swapping 把被抢占请求的全部 KV block（all-or-nothing）搬到 CPU 内存，恢复时再搬回 GPU，适合 KV 较大、重算代价高的情况。Recomputation 直接丢弃 KV，把请求放回等待队列从 prefill 重算，适合 KV 较小、重算便宜的情况（如 n=1 的采样）。本质是空间换时间 vs 时间换空间的权衡。</p></div>
+<div class="qa-a"><p>若需要搬出再搬回 1 GiB 状态，单向有效带宽 25 GB/s，完全串行的两次传输约 86 ms。拿这个时间和未命中部分的重算时间比较，才能判断哪种方案划算。还要先确认部署版本和后端实际支持哪条路径。</p></div>
 </div>
